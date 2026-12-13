@@ -1,170 +1,111 @@
-//using Unity.VisualScripting;
+/*
+La razon por usar el "if (animator)" antes de cada animator.SetBool:
+- La cápsula que usamos como jugador NO tiene componente Animator, así que GetComponentInChildren<Animator>() devuelve null.
+- Si llamamos a animator.SetBool(...) sobre algo null, Unity lanza un error
+- Con "if (animator)" solo tocamos las animaciones si el Animator existe.
+- Así el MISMO script sirve para la cápsula (sin animaciones) y para un
+personaje animado (con Animator), sin errores en ninguno de los dos casos.
+ */
+
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.Rendering;
-using UnityEngine.Rendering.Universal;
-using UnityEngine.UIElements.Experimental;
-
 
 public class PlayerInputController : MonoBehaviour
 {
-
-    Vector2 move = new Vector2(0, 0);  //Vector que guarda la dirección en la que movemos 
-    Vector3 direction = new Vector3(0, 0, 0); //Recibe la dirección de move, convierte estos valores en una dirección 3D
-
+    Vector2 move = new Vector2(0, 0);       // Dirección en la que movemos (teclado/mando)
+    Vector3 direction = new Vector3(0, 0, 0); // Esa dirección convertida a 3D
 
     [SerializeField]
-    float speed = 5f; //Velocidad de movimiento
+    float speed = 5f;                       // Velocidad de movimiento
+
+    [SerializeField]
+    float ThrustForce = 15000f;             // Fuerza del salto (ajústala en el Inspector)
 
     bool jump;
     bool isGround;
-    bool attack;    
 
-    Rigidbody rb; //Se añade para que tenga físicas nuestro pesonaje
+    Rigidbody rb;                           // Para que el jugador tenga físicas
+    Animator animator;                      // Puede no existir (la cápsula no tiene)
 
-    [SerializeField]
-    float ThrustForce = 500f; //Esto es la fuerza del salto
-
-    [SerializeField]
-    Animator animator;
-
-
-
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-
-        rb = GetComponent<Rigidbody>(); //Guarda la referencia a rigidbody de unity en rb
+        rb = GetComponent<Rigidbody>();
         animator = GetComponentInChildren<Animator>();
-        
-        // Inicializamos las variables
+
         move = Vector2.zero;
         jump = false;
-        attack = false;
 
-        // Inicializamos las animaciones
-        animator.SetBool("IsWalking", false);
-        animator.SetBool("Jump", false);
-        animator.ResetTrigger("Hello");
-
+        if (animator)
+        {
+            animator.SetBool("IsWalking", false);
+            animator.SetBool("Jump", false);
+        }
     }
 
-
-    // Update is called once per frame
     void Update()
     {
-        
         Move();
 
         if (jump)
         {
             Jump();
-            jump=false;
+            jump = false;
         }
-
-        if (attack)
-        {
-            attack = false;
-        }
-
     }
 
-
-
-
-
-
-    //Creamos dos funciones para mover
-    //  OnMove: Detecta cuando se están pulsando las teclas y las almacena en move
-    //  Move: Ejecuta el movimiento con los datos que le llegan de OnMove
+    // ---------- MOVIMIENTO ----------
+    // OnMove: recibe las teclas pulsadas y las guarda en move
+    // Move: ejecuta el movimiento con esos datos
 
     public void OnMove(InputValue value)
     {
         move = value.Get<Vector2>();
-        bool walking = move.sqrMagnitude > 0.01f;
-        animator.SetBool("IsWalking", walking);
 
-        Debug.Log("IsWalking: " + walking);
-
+        if (animator)
+            animator.SetBool("IsWalking", move.sqrMagnitude > 0.01f);
     }
 
-
-    public void Move()
+    void Move()
     {
         direction.x = move.x;
         direction.y = 0;
         direction.z = move.y;
 
-        /*transform.Translate(
-            direction * speed * Time.deltaTime,
-            Space.World);*/
-
-            transform.Translate(direction.x * speed * Time.deltaTime, 0, direction.z *   Time.deltaTime * speed);
-        
+        transform.Translate(direction.x * speed * Time.deltaTime, 0, direction.z * speed * Time.deltaTime);
     }
 
-
-
-
-
-    //Creamos dos funciones para mover
-    //  OnJump: Detecta cuando se están pulsando las teclas
-    //  Jump: Ejecuta el movimiento con los datos que le llegan de OnJump
-
+    // ---------- SALTO ----------
+    // OnJump: detecta cuándo se pulsa SPACE (solo si estamos en el suelo)
+    // Jump: da un "empujón" hacia arriba al Rigidbody
 
     public void OnJump(InputValue value)
     {
-
         if (value.isPressed && isGround)
         {
             jump = true;
-            animator.SetBool("Jump", true);
             isGround = false;
 
-
+            if (animator)
+                animator.SetBool("Jump", true);
         }
-
     }
 
-
-
-    private void Jump()
+    void Jump()
     {
-        //Debug.Log("Jumping!"); //Para que se vea en la ventana de comandos 
-
         rb.AddRelativeForce(Vector3.up * ThrustForce * Time.fixedDeltaTime);
-        // Vector3.up = (0,1,0) al multiplicar por la fuerza nos queda el vector de movimiento del salto
-        //es decir, por ejemplo, (0,100,0)
-        //jump = false;
     }
 
+    // ---------- SUELO ----------
+    // Al tocar algo con el tag "Ground" volvemos a poder saltar
 
-
-
-    private void OnAttack(InputValue value)
-    {
-        //Detecta cuando pulso el botón de atacar
-        if (value.isPressed)
-        {
-            animator.SetTrigger("Hello");
-            Debug.Log("Saludando ");
-        }
-    }
-
-
-
-
-
-    private void OnCollisionEnter(Collision collision)
+    void OnCollisionEnter(Collision collision)
     {
         if (collision.gameObject.CompareTag("Ground"))
         {
             isGround = true;
-            animator.SetBool("Jump", false);
+
+            if (animator)
+                animator.SetBool("Jump", false);
         }
     }
-
-
-
-
 }
