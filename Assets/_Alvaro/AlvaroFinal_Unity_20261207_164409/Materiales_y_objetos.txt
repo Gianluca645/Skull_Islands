@@ -1,0 +1,40 @@
+Mallas exportadas:
+head
+mouth
+eyebrows
+hair
+body
+eyes
+shirt
+shorts
+Alvaro_Mechones_V4
+Alvaro_Parpados_V7
+Beltran_Zapatillas_V11_I
+Beltran_Zapatillas_V11_D
+Jose_Barba_V2
+Jose_Barba_V2.001
+Jose_Barba_V2.002
+
+Mallas excluidas:
+slippers
+
+Materiales y texturas:
+UV0: head -> Alvaro_Rostro
+UV0: shirt -> Beltran_UV
+Alvaro_Pelo
+Alvaro_Piel_Parpados_V7.002
+Alvaro_Rostro_Sin_Barba
+  Alvaro_Rostro_Sin_Barba.png
+Beltran_Camiseta_V10
+  Beltran_Camiseta_V10_Textura.png
+Beltran_Zapatillas_V11_Blanco
+Beltran_Zapatillas_V11_Cordones
+Beltran_Zapatillas_V11_Logo
+  Beltran_Zapatillas_V11_Logo.png
+Beltran_Zapatillas_V11_Negro
+Beltran_Zapatillas_V11_Suela
+Jose_Barba_V2_Marron.004
+puppet material
+  base_texture_01.png
+puppet material secondary
+  base_texture_01.png

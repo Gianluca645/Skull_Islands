@@ -1,0 +1,33 @@
+JOSE FINAL - PAQUETE DE PREPARACIÓN PARA UNITY
+================================================
+
+Contenido:
+- JoseFinal.blend: archivo original.
+- Textures/: texturas PNG recuperadas de los datos empaquetados del .blend.
+- EXPORTAR_JOSE_A_UNITY.py: script para ejecutar dentro de Blender.
+- Materiales_y_objetos.txt: inventario de objetos y texturas detectados.
+
+IMPORTANTE
+----------
+Este ZIP incluye el .blend y las texturas recuperadas, pero todavía NO incluye
+JoseFinal.fbx. No voy a incluir un FBX vacío o inventado: para generarlo hay que
+ejecutar el exportador de Blender. El script incluido hace esa exportación.
+
+CÓMO GENERAR EL FBX
+-------------------
+1. Descomprime el ZIP.
+2. Abre JoseFinal.blend en Blender.
+3. Ve al espacio de trabajo Scripting.
+4. En el editor de texto, pulsa Open y selecciona EXPORTAR_JOSE_A_UNITY.py.
+5. Pulsa Run Script.
+6. El script creará JoseFinal.fbx en esta misma carpeta y actualizará
+   Materiales_y_objetos.txt. Las texturas se guardan en Textures/.
+
+IMPORTAR EN UNITY
+-----------------
+Copia la carpeta JoseFinal_Unity dentro de Assets de tu proyecto Unity.
+Espera a que Unity termine de importar el FBX y las texturas.
+Revisa las pestañas Model, Rig y Materials del FBX.
+
+Si Blender muestra un error al ejecutar el script, envíame una captura de la
+Console de Blender y lo adapto a tu versión.
