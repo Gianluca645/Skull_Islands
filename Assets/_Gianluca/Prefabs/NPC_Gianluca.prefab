@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 437169598986028513}
   - component: {fileID: 2800328593586645820}
   - component: {fileID: 7826313232008093844}
+  - component: {fileID: 8847329738765455715}
   m_Layer: 0
   m_Name: NPC_Gianluca
   m_TagString: Untagged
@@ -79,6 +80,24 @@ NavMeshAgent:
   m_BaseOffset: 0
   m_WalkableMask: 4294967295
   m_ObstacleAvoidanceType: 4
+--- !u!114 &8847329738765455715
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2014365979611134808}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b85f59c77b1cf894196d22c4b651ce44, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPC_Controller
+  umbral_deteccion: 7
+  umbral_interaccion: 2
+  radio_isla: 6
+  puntoHuida: {fileID: 0}
+  tiempo_descanso: 8
+  probar_despedida: 0
 --- !u!1001 &1264416277151110999
 PrefabInstance:
   m_ObjectHideFlags: 0
