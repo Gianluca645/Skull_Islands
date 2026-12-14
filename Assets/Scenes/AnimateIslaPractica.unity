@@ -809,7 +809,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e42afa5d61a92df499499e430f0feb7e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.37
+      value: -1.41
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e42afa5d61a92df499499e430f0feb7e, type: 3}
       propertyPath: m_LocalPosition.z
@@ -866,7 +866,13 @@ PrefabInstance:
       addedObject: {fileID: 344822754}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e42afa5d61a92df499499e430f0feb7e, type: 3}
       insertIndex: -1
+      addedObject: {fileID: 344822756}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e42afa5d61a92df499499e430f0feb7e, type: 3}
+      insertIndex: -1
       addedObject: {fileID: 344822755}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e42afa5d61a92df499499e430f0feb7e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 344822757}
   m_SourcePrefab: {fileID: 100100000, guid: e42afa5d61a92df499499e430f0feb7e, type: 3}
 --- !u!4 &344822751 stripped
 Transform:
@@ -883,24 +889,7 @@ Animator:
   m_CorrespondingSourceObject: {fileID: 5866666021909216657, guid: e42afa5d61a92df499499e430f0feb7e, type: 3}
   m_PrefabInstance: {fileID: 344822750}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &344822754
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 344822752}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 309cb8e62cbdf68488816f310f12ce8b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BotController
-  animator: {fileID: 344822753}
-  speed: 2
-  agent: {fileID: 0}
-  changeTime: 4
-  moveDistance: 5
---- !u!195 &344822755
+--- !u!195 &344822754
 NavMeshAgent:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -922,6 +911,71 @@ NavMeshAgent:
   m_BaseOffset: 0
   m_WalkableMask: 4294967295
   m_ObstacleAvoidanceType: 4
+--- !u!135 &344822755
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 344822752}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 2.93
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &344822756
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 344822752}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 309cb8e62cbdf68488816f310f12ce8b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BotController
+  animator: {fileID: 344822753}
+  speed: 5
+  agent: {fileID: 344822754}
+  changeTime: 4
+  moveDistance: 5
+--- !u!54 &344822757
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 344822752}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1001 &382586835
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1029,7 +1083,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 437169598986028513, guid: 7d6407ee4acd518469c56912dffe8558, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 5.478
+      value: 5.37
       objectReference: {fileID: 0}
     - target: {fileID: 437169598986028513, guid: 7d6407ee4acd518469c56912dffe8558, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1190,8 +1244,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 414761251}
-  - component: {fileID: 414761253}
-  - component: {fileID: 414761252}
   m_Layer: 0
   m_Name: "BOT \xC1lvaro"
   m_TagString: Untagged
@@ -1215,54 +1267,6 @@ Transform:
   - {fileID: 344822751}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!65 &414761252
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 414761250}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 9.35, y: 4.25, z: 5.93}
-  m_Center: {x: 1.21, y: -0.15, z: -2.34}
---- !u!54 &414761253
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 414761250}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 1
-  m_IsKinematic: 1
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
 --- !u!1001 &419742960
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1862,6 +1866,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8616685848737228372, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1584670175}
+    - targetCorrespondingSourceObject: {fileID: 8616685848737228372, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1584670182}
   m_SourcePrefab: {fileID: 100100000, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
 --- !u!4 &594960411 stripped
 Transform:
@@ -3392,6 +3399,7 @@ GameObject:
   - component: {fileID: 1226958238}
   - component: {fileID: 1226958240}
   - component: {fileID: 1226958239}
+  - component: {fileID: 1226958241}
   m_Layer: 3
   m_Name: Terrain_Lite
   m_TagString: Ground
@@ -3475,6 +3483,38 @@ Terrain:
   m_EnableTreesAndDetailsRayTracing: 0
   m_EnableHeightmapLODFrustumCulling: 1
   m_TreeMotionVectorModeOverride: 3
+--- !u!114 &1226958241
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1226958237}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a5ac11cc976e418e8d13136b07e1f52, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshSurface
+  m_SerializedVersion: 0
+  m_AgentTypeID: 0
+  m_CollectObjects: 1
+  m_Size: {x: 14.05, y: 11.68, z: 12.78}
+  m_Center: {x: 25.7, y: 2, z: 23.8}
+  m_LayerMask:
+    serializedVersion: 2
+    m_Bits: 8
+  m_UseGeometry: 0
+  m_DefaultArea: 0
+  m_GenerateLinks: 0
+  m_IgnoreNavMeshAgent: 1
+  m_IgnoreNavMeshObstacle: 1
+  m_OverrideTileSize: 0
+  m_TileSize: 256
+  m_OverrideVoxelSize: 0
+  m_VoxelSize: 0.16666667
+  m_MinRegionArea: 0.06
+  m_NavMeshData: {fileID: 23800000, guid: d6456ae4e4a399440af7c33c582c9469, type: 2}
+  m_BuildHeightMesh: 0
 --- !u!1001 &1244965377
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4012,6 +4052,29 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CameraController
   _thirdPersonCamera: {fileID: 1933304806}
+--- !u!136 &1584670182
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1584670168}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 2.71
+  m_Height: 1
+  m_Direction: 1
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &1601665845
 GameObject:
   m_ObjectHideFlags: 0
@@ -5020,7 +5083,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 38866815768619578, guid: 78e4a02bf384a49a199820acb4fab124, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 7.27
+      value: 6.74
       objectReference: {fileID: 0}
     - target: {fileID: 38866815768619578, guid: 78e4a02bf384a49a199820acb4fab124, type: 3}
       propertyPath: m_LocalPosition.z
@@ -5495,8 +5558,48 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2018607421450943341, guid: eb9f1af2e1992904bb50f02dc63f1efb, type: 3}
       insertIndex: -1
       addedObject: {fileID: 450183384}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2944894277288908359, guid: eb9f1af2e1992904bb50f02dc63f1efb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8317977190468711273}
   m_SourcePrefab: {fileID: 100100000, guid: eb9f1af2e1992904bb50f02dc63f1efb, type: 3}
+--- !u!1 &8317977190468711272 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2944894277288908359, guid: eb9f1af2e1992904bb50f02dc63f1efb, type: 3}
+  m_PrefabInstance: {fileID: 8317977190468711271}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &8317977190468711273
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8317977190468711272}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a5ac11cc976e418e8d13136b07e1f52, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshSurface
+  m_SerializedVersion: 0
+  m_AgentTypeID: 0
+  m_CollectObjects: 1
+  m_Size: {x: 7.04, y: 10, z: 10}
+  m_Center: {x: 0, y: 2, z: 0}
+  m_LayerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_UseGeometry: 0
+  m_DefaultArea: 0
+  m_GenerateLinks: 0
+  m_IgnoreNavMeshAgent: 1
+  m_IgnoreNavMeshObstacle: 1
+  m_OverrideTileSize: 0
+  m_TileSize: 256
+  m_OverrideVoxelSize: 0
+  m_VoxelSize: 0.16666667
+  m_MinRegionArea: 2
+  m_NavMeshData: {fileID: 23800000, guid: dc67cdac09b54a1488052065b2e28d40, type: 2}
+  m_BuildHeightMesh: 0
 --- !u!1001 &8318498256614129836
 PrefabInstance:
   m_ObjectHideFlags: 0
