@@ -66,3 +66,5 @@ crashlytics-build.properties
 .DS_Store
 Thumbs.db
 desktop.ini
+**/Demo_Village_Nature.unity
+**/Demo_Village_Nature.unity.meta
