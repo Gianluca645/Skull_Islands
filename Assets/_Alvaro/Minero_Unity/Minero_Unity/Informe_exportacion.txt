@@ -1,0 +1,84 @@
+MINERO FINAL — PAQUETE UNITY
+
+Origen: minero.blend enviado por el usuario. No es la versión reconstruida.
+IMPORTACIÓN
+1. Descomprime Minero_Unity dentro de Assets. Mantén juntos FBX y Textures.
+2. Selecciona Minero.fbx > Rig > Animation Type: Humanoid > Avatar Definition: Create From This Model > Apply. Revisa Configure. Para las animaciones propias también puedes usar Generic.
+3. En Materials activa Import Materials. Si hace falta extrae materiales en Materials. En URP usa Universal Render Pipeline/Lit, conservando el Base Map de puppet material y puppet material secondary.
+4. La textura original utilizada es base_texture_01.png (256 × 256). Si los materiales puppet aparecen grises, asigna la imagen al Base Map y deja el color base blanco. Los demás materiales son colores sólidos; Materiales.json contiene los valores RGB lineales, metal, rugosidad y emisión (lámpara).
+5. Revisa la pestaña Animation. Si el personaje se desplaza mediante NavMeshAgent, desactiva Apply Root Motion en el Animator.
+
+CONTENIDO
+Rig: Puppet Kid Armature (30 huesos).
+6 acciones originales: Idle, Jump, RigTest, Run, TPose, Walk.
+40 mallas visibles, todas vinculadas al esqueleto. Se conservaron los pesos originales de botas, cuerpo, ropa y accesorios. Se vincularon los párpados sueltos a Head y se añadieron UV por proximidad a la cara.
+No se cambió el .blend original. No se exportaron cámaras ni mallas ocultas.
+Verificación: reimportación FBX en Blender 5.3.1; 30 huesos, 40 mallas skinned, 6 acciones de esqueleto y 6 de shape keys; textura cargada. Se probó el desplazamiento del casco, barba, peto y botas al rotar los huesos. No se probó en Unity.
+
+MALLAS EXPORTADAS:
+Vaquero_Peinado_Clasico
+Sheriff_Bota_I_Cuero
+Sheriff_Bota_I_Suela
+Sheriff_Bota_I_Tacon
+Sheriff_Bota_I_Ribete
+Sheriff_Bota_I_Costura
+Sheriff_Bota_D_Cuero
+Sheriff_Bota_D_Suela
+Sheriff_Bota_D_Tacon
+Sheriff_Bota_D_Ribete
+Sheriff_Bota_D_Costura
+Minero_Casco_Cupula
+Minero_Casco_Visera
+Minero_Casco_Cinta
+Minero_Casco_Soporte
+Minero_Casco_Lampara
+Minero_Casco_Bisel
+Minero_Casco_Lente
+Minero_Peto_Pechera
+Minero_Peto_Espalda.001
+Minero_Peto_Cintura
+Minero_Peto_Tirante_I
+Minero_Peto_Tirante_D
+Minero_Peto_Bolsillo
+Minero_Peto_Costura_Bolsillo.001
+Minero_Peto_Costura_I.001
+Minero_Peto_Boton_I
+Minero_Peto_Costura_D.001
+Minero_Peto_Boton_D
+Minero_Peto_Pantalones
+Minero_Barba_Mandibula.001
+Minero_Barba_Bigote.001
+head
+mouth
+body
+eyes
+shirt
+CHAQUETA_PIRATA
+Parpado_Izquierdo
+Parpado_Derecho
+
+MALLAS EXCLUIDAS (ocultas):
+hair
+slippers
+shorts
+PEINADO_GIANLUCA
+
+MATERIALES Y TEXTURAS:
+Vaquero_Pelo_Castano — color sólido
+Sheriff_Botas_Cuero — color sólido
+Sheriff_Botas_Suela — color sólido
+Sheriff_Botas_Costura — color sólido
+Minero_Casco_Ocre — color sólido
+Minero_Cinta_Cuero — color sólido
+Minero_Lampara_Metal — color sólido
+Minero_Lampara_Laton — color sólido
+Minero_Lente_Ambar — color sólido
+Minero_Denim — color sólido
+Minero_Tirantes — color sólido
+Minero_Bolsillo — color sólido
+Minero_Hilo — color sólido
+Minero_Botones_Laton — color sólido
+Minero_Barba_Castana — color sólido
+puppet material — Textures/base_texture_01.png
+puppet material secondary — Textures/base_texture_01.png
+Cuero_Marron_Pirata — color sólido

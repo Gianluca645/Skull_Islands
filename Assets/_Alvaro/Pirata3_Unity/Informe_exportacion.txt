@@ -1,0 +1,53 @@
+PIRATA3 — PAQUETE UNITY
+
+IMPORTACIÓN
+1. Descomprime la carpeta Pirata3_Unity dentro de Assets. Mantén juntos FBX y Textures.
+2. Selecciona Pirata3.fbx > Rig > Animation Type: Humanoid > Avatar Definition: Create From This Model > Apply. Revisa Configure. Para las animaciones propias también puedes usar Generic.
+3. En Materials activa Import Materials. Si hace falta extrae materiales en Materials. En URP usa Universal Render Pipeline/Lit, conservando el Base Map de puppet material y puppet material secondary.
+4. La única textura original utilizada es base_texture_01.png (256 × 256); conserva los UV. Si los materiales puppet aparecen grises, asigna la imagen al Base Map y deja el color base blanco. Los demás materiales son colores sólidos; Materiales.json contiene los valores RGB lineales, metal y rugosidad de Blender.
+5. Revisa la pestaña Animation. Si el personaje se desplaza mediante NavMeshAgent, desactiva Apply Root Motion en el Animator.
+
+CONTENIDO
+Rig: Puppet Kid Armature (30 huesos).
+12 acciones originales: Idle, Jump, RigTest, RigTest.001, RigTest.002, RigTest.003, RigTest.004, RigTest.005, RigTest.006, Run, TPose, Walk. Se conservaron también las variantes RigTest.
+21 mallas visibles, todas vinculadas al esqueleto. Se conservaron los pesos originales de slippers (calzado), cuerpo y ropa. Las piezas sueltas de la cabeza se vincularon rígidamente a Head. Las dos curvas se convirtieron a malla y se añadieron UV a los párpados por proximidad a la cara.
+No se cambió el .blend original. No se exportaron cámaras ni los dos peinados ocultos.
+Verificación: reimportación FBX en Blender 5.3.1; 30 huesos, 21 mallas skinned, 12 acciones de esqueleto y 12 de shape keys; textura cargada. Se probó el desplazamiento del parche, cresta, pañuelo, perilla y calzado al rotar los huesos. No se probó en Unity.
+
+MALLAS EXPORTADAS:
+head
+mouth
+body
+slippers
+eyes
+shirt
+shorts
+MOSTACHO
+CHAQUETA_PIRATA
+Parpado_Izquierdo
+Parpado_Derecho
+Banda_Roja
+Nudo_Panuelo
+Cola_Panuelo
+Cola_Panuelo.001
+Cresta_Mohicana
+Bigote_Perilla
+Bigote_Perilla.001
+Punta_Perilla
+Parche_Negro
+Correa_Parche
+
+MALLAS EXCLUIDAS (ocultas):
+hair
+PEINADO_GIANLUCA
+
+MATERIALES Y TEXTURAS:
+puppet material — Textures/base_texture_01.png
+puppet material secondary — Textures/base_texture_01.png
+Mostacho_Negro — color sólido
+Cuero_Marron_Pirata — color sólido
+Tela_Roja_Pirata — color sólido
+Pelo_Mohicano_Negro — color sólido
+Barba_Negra_Pirata — color sólido
+Tela_Parche_Negro — color sólido
+Correa_Cuero — color sólido
