@@ -10,6 +10,9 @@ using StarterAssets;
 
 public class NPC_Controller : MonoBehaviour
 {
+
+    [SerializeField] GameObject panelDialogo;         // El canvas con las opciones
+
     [SerializeField] float umbral_deteccion = 8f;     // A partir de aquí viene hacia mí
     [SerializeField] float umbral_interaccion = 2.5f; // A partir de aquí interactúa
 
@@ -19,7 +22,11 @@ public class NPC_Controller : MonoBehaviour
     //////////////////////////////////////////////
     [SerializeField] float tiempo_descanso = 8f;      // Segundos que ignora al jugador al llegar
 
-    [SerializeField] bool probar_despedida;           // Marcar en Play para probar walk_away. Cuando tenga el menu de opciones esto lo quitaré
+    [SerializeField] float duracion_baile = 5.05f;   // Duración del Hip Hop Dancing
+    [SerializeField] float fuerza_salto = 5f;     // Velocidad hacia arriba al saltar
+    [SerializeField] float gravedad = -12f;       // Lo que le tira hacia abajo
+    [SerializeField] float duracion_impulso = 0.5f;   // Duración del clip Jumping, coger impulso
+
 
     NavMeshAgent _navMeshAgent;
     Animator _animator;
@@ -28,6 +35,14 @@ public class NPC_Controller : MonoBehaviour
     Vector3 posicionInicial;   // Centro de la "zona" del NPC
     bool seVa;                 // true = criterio de walk_away activo
     float descanso;            // Tiempo de descanso que queda
+
+    bool enConversacion;
+
+    float baile;          // Tiempo de baile que queda
+    bool saltando;        // true = está en el aire
+    float velocidadY;     // Velocidad vertical del salto
+    float alturaSuelo;    // baseOffset normal del agente. baseOffset es es la altura del NavMeshAgent. Lo subo y bajo
+    float impulso;        // Tiempo de impulso que queda
 
     void Awake()
     {
@@ -39,19 +54,50 @@ public class NPC_Controller : MonoBehaviour
     {
         _player = FindAnyObjectByType<FirstPersonController>(); 
         posicionInicial = transform.position;
+        panelDialogo.SetActive(false);
+        alturaSuelo = _navMeshAgent.baseOffset;
     }
 
     void Update()
     {
         if (!_player) return;
 
-        // Botón de prueba temporal. Quiero meter un menu de opciones asi que lo quitare cuando meta eso
-        if (probar_despedida)
+        // JUMP, coge impulso //
+        if (impulso > 0)
         {
-            probar_despedida = false;
-            Despedirse();
+            impulso -= Time.deltaTime;
+            if (impulso <= 0)                          // Salta
+            {
+                saltando = true;
+                velocidadY = fuerza_salto;
+                _animator.SetBool("EnSuelo", false);   // Ya no toca el suelo, in_air
+            }
+            return;
         }
 
+        // IN_AIR //
+        if (saltando)
+        {
+            velocidadY += gravedad * Time.deltaTime;                    // La gravedad lo frena
+            _navMeshAgent.baseOffset += velocidadY * Time.deltaTime;    // Sube y baja el modelo
+
+            if (_navMeshAgent.baseOffset <= alturaSuelo)                // Ha tocado el suelo
+            {
+                _navMeshAgent.baseOffset = alturaSuelo;
+                saltando = false;
+                _animator.SetBool("EnSuelo", true);                     // in_air -> land
+            }
+            return;
+        }
+
+        // BAILE //
+        if (baile > 0)
+        {
+            baile -= Time.deltaTime;
+            Parar();
+            return;
+        }
+        
         // WALK_AWAY //
         // Mientras el criterio se cumpla (no ha llegado a su punto), no sale de aquí
         if (seVa)
@@ -102,7 +148,7 @@ public class NPC_Controller : MonoBehaviour
         }
     }
 
-    // Activa el criterio de walk_away, luego quiero meter un botón que diga adiós para indicar que se vaya.
+    // Activa el criterio de walk_away
     public void Despedirse()
     {
         seVa = true;
@@ -114,6 +160,8 @@ public class NPC_Controller : MonoBehaviour
         _animator.SetBool("WalkToPlayer", walkToPlayer);
         _animator.SetBool("Interact", interact);
         _animator.SetBool("WalkAway", walkAway);
+        panelDialogo.SetActive(interact); // El canvas se esconde hasta que esté en el estado de interact
+        enConversacion = interact;
     }
 
     // Se queda quieto, su destino pasa a ser donde ya está //
@@ -128,5 +176,29 @@ public class NPC_Controller : MonoBehaviour
         Vector3 objetivo = _player.transform.position;
         objetivo.y = transform.position.y;
         transform.LookAt(objetivo);
+    }
+
+    public void ElegirOpcion(int opcion)
+    {
+        if (!enConversacion || impulso > 0 || saltando || baile > 0) return;   // Solo está hablando o ocupado haciendo algo
+
+        switch (opcion)
+        {
+            case 1: Saltar(); break;
+            case 2: Bailar(); break;
+            case 3: Despedirse(); break;   // walk_away
+        }
+    }
+
+    void Saltar()
+    {
+        impulso = duracion_impulso;
+        _animator.Play("jump", 0, 0f);      // lanza una animación desde código
+    }
+
+    void Bailar()
+    {
+        baile = duracion_baile;
+        _animator.Play("Baile", 0, 0f);
     }
 }
