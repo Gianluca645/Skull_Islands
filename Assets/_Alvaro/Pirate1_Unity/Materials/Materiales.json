@@ -1,0 +1,149 @@
+{
+  "puppet material": {
+    "base_color_linear": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.699999988079071,
+    "textures": [
+      "Textures/base_texture_01.png"
+    ]
+  },
+  "puppet material secondary": {
+    "base_color_linear": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.699999988079071,
+    "textures": [
+      "Textures/base_texture_01.png"
+    ]
+  },
+  "Jose_Barba_V2_Marron.005": {
+    "base_color_linear": [
+      0.0021241612266749144,
+      0.0021241612266749144,
+      0.0021241612266749144,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.8999999761581421,
+    "textures": []
+  },
+  "Mostacho_Negro": {
+    "base_color_linear": [
+      0.0298309326171875,
+      0.029327392578125,
+      0.030181884765625,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5,
+    "textures": []
+  },
+  "Cuero_Marron_Pirata": {
+    "base_color_linear": [
+      0.11999999731779099,
+      0.04500000178813934,
+      0.017999999225139618,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.75,
+    "textures": []
+  },
+  "Cabello_Pirata.001": {
+    "base_color_linear": [
+      0.00508880615234375,
+      0.00571441650390625,
+      0.006015777587890625,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5,
+    "textures": []
+  },
+  "Tela negra pirata": {
+    "base_color_linear": [
+      0.017999999225139618,
+      0.012000000104308128,
+      0.008999999612569809,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.3799999952316284,
+    "textures": []
+  },
+  "Adornos dorados": {
+    "base_color_linear": [
+      0.8299999833106995,
+      0.47999998927116394,
+      0.09000000357627869,
+      1.0
+    ],
+    "metallic": 0.6499999761581421,
+    "roughness": 0.3799999952316284,
+    "textures": []
+  },
+  "Negro_Cejas_Gruesas.001": {
+    "base_color_linear": [
+      0.009999999776482582,
+      0.004999999888241291,
+      0.003000000026077032,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.6499999761581421,
+    "textures": []
+  },
+  "Cuero_Cinturon": {
+    "base_color_linear": [
+      0.8000156879425049,
+      0.03406244143843651,
+      0.007460985332727432,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5,
+    "textures": []
+  },
+  "Hebilla_Oro": {
+    "base_color_linear": [
+      0.8000315427780151,
+      0.7503929734230042,
+      0.019311856478452682,
+      1.0
+    ],
+    "metallic": 1.0,
+    "roughness": 0.5,
+    "textures": []
+  },
+  "Cuero_Marron_Oscuro": {
+    "base_color_linear": [
+      0.054999999701976776,
+      0.02199999988079071,
+      0.008999999612569809,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.550000011920929,
+    "textures": []
+  },
+  "Hebillas_Doradas": {
+    "base_color_linear": [
+      0.800000011920929,
+      0.47999998927116394,
+      0.10000000149011612,
+      1.0
+    ],
+    "metallic": 0.6499999761581421,
+    "roughness": 0.550000011920929,
+    "textures": []
+  }
+}

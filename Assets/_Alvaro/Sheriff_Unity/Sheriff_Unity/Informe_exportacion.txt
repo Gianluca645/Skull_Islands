@@ -1,0 +1,64 @@
+SHERIFF FINAL — PAQUETE UNITY
+
+IMPORTACIÓN
+1. Descomprime la carpeta Sheriff_Unity dentro de Assets. Mantén juntos FBX y Textures.
+2. Selecciona Sheriff.fbx > Rig > Animation Type: Humanoid > Avatar Definition: Create From This Model > Apply. Revisa Configure. Para las animaciones propias también puedes usar Generic.
+3. En Materials activa Import Materials. Si hace falta extrae materiales en Materials. En URP usa Universal Render Pipeline/Lit, conservando el Base Map de puppet material y puppet material secondary.
+4. La única textura original utilizada es base_texture_01.png (256 × 256); conserva los UV. Si los materiales puppet aparecen grises, asigna la imagen al Base Map y deja el color base blanco. Los demás materiales son colores sólidos; Materiales.json contiene los valores RGB lineales, metal y rugosidad de Blender.
+5. Revisa la pestaña Animation. Si el personaje se desplaza mediante NavMeshAgent, desactiva Apply Root Motion en el Animator.
+
+CONTENIDO
+Rig: Puppet Kid Armature (30 huesos).
+6 acciones originales: Idle, Jump, RigTest, Run, TPose, Walk.
+27 mallas visibles, todas vinculadas al esqueleto. Se conservaron los pesos originales de botas, cuerpo, ropa y accesorios. Se vincularon los párpados sueltos a Head y se añadieron UV por proximidad a la cara.
+No se cambió el .blend original. No se exportaron cámaras ni mallas ocultas.
+Verificación: reimportación FBX en Blender 5.3.1; 30 huesos, 27 mallas skinned, 6 acciones de esqueleto y 6 de shape keys; textura cargada. Se probó el desplazamiento del sombrero, pelo, bigote, chaleco y botas al rotar los huesos. No se probó en Unity.
+
+MALLAS EXPORTADAS:
+Sheriff_Sombrero_Ala
+Sheriff_Sombrero_Copa
+Sheriff_Sombrero_Cinta
+Sheriff_Sombrero_Estrella
+Vaquero_Peinado_Clasico
+Sheriff_Bigote_Clasico
+Sheriff_Bota_I_Cuero
+Sheriff_Bota_I_Suela
+Sheriff_Bota_I_Tacon
+Sheriff_Bota_I_Ribete
+Sheriff_Bota_I_Costura
+Sheriff_Bota_D_Cuero
+Sheriff_Bota_D_Suela
+Sheriff_Bota_D_Tacon
+Sheriff_Bota_D_Ribete
+Sheriff_Bota_D_Costura
+Sheriff_Chaleco
+Sheriff_Placa_Pecho
+head
+mouth
+body
+eyes
+shirt
+shorts
+CHAQUETA_PIRATA
+Parpado_Izquierdo
+Parpado_Derecho
+
+MALLAS EXCLUIDAS (ocultas):
+hair
+slippers
+PEINADO_GIANLUCA
+
+MATERIALES Y TEXTURAS:
+Sheriff_Fieltro — color sólido
+Sheriff_Cinta_Cuero — color sólido
+Sheriff_Estrella_Dorada — color sólido
+Vaquero_Pelo_Castano — color sólido
+Sheriff_Bigote_Marron — color sólido
+Sheriff_Botas_Cuero — color sólido
+Sheriff_Botas_Suela — color sólido
+Sheriff_Botas_Costura — color sólido
+Sheriff_Cuero_Chaleco — color sólido
+Sheriff_Placa_Oro — color sólido
+puppet material — Textures/base_texture_01.png
+puppet material secondary — Textures/base_texture_01.png
+Cuero_Marron_Pirata — color sólido

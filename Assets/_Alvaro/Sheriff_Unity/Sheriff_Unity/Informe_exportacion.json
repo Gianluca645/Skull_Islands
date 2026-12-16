@@ -1,0 +1,71 @@
+{
+  "meshes": 27,
+  "bones": 30,
+  "mesh_names": [
+    "Sheriff_Sombrero_Ala",
+    "Sheriff_Sombrero_Copa",
+    "Sheriff_Sombrero_Cinta",
+    "Sheriff_Sombrero_Estrella",
+    "Vaquero_Peinado_Clasico",
+    "Sheriff_Bigote_Clasico",
+    "Sheriff_Bota_I_Cuero",
+    "Sheriff_Bota_I_Suela",
+    "Sheriff_Bota_I_Tacon",
+    "Sheriff_Bota_I_Ribete",
+    "Sheriff_Bota_I_Costura",
+    "Sheriff_Bota_D_Cuero",
+    "Sheriff_Bota_D_Suela",
+    "Sheriff_Bota_D_Tacon",
+    "Sheriff_Bota_D_Ribete",
+    "Sheriff_Bota_D_Costura",
+    "Sheriff_Chaleco",
+    "Sheriff_Placa_Pecho",
+    "head",
+    "mouth",
+    "body",
+    "eyes",
+    "shirt",
+    "shorts",
+    "CHAQUETA_PIRATA",
+    "Parpado_Izquierdo",
+    "Parpado_Derecho"
+  ],
+  "reconstruction_scripts": [],
+  "excluded_hidden": [
+    "hair",
+    "slippers",
+    "PEINADO_GIANLUCA"
+  ],
+  "new_skin": {
+    "Parpado_Izquierdo": "Head",
+    "Parpado_Derecho": "Head"
+  },
+  "uv_repairs": [
+    "Parpado_Izquierdo",
+    "Parpado_Derecho"
+  ],
+  "unweighted_vertices": [],
+  "source_actions": [
+    "Idle",
+    "Jump",
+    "RigTest",
+    "Run",
+    "TPose",
+    "Walk"
+  ],
+  "materials": [
+    "Sheriff_Fieltro",
+    "Sheriff_Cinta_Cuero",
+    "Sheriff_Estrella_Dorada",
+    "Vaquero_Pelo_Castano",
+    "Sheriff_Bigote_Marron",
+    "Sheriff_Botas_Cuero",
+    "Sheriff_Botas_Suela",
+    "Sheriff_Botas_Costura",
+    "Sheriff_Cuero_Chaleco",
+    "Sheriff_Placa_Oro",
+    "puppet material",
+    "puppet material secondary",
+    "Cuero_Marron_Pirata"
+  ]
+}

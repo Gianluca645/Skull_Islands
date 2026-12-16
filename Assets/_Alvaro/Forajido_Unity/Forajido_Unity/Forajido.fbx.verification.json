@@ -1,0 +1,37 @@
+{
+  "rigs": 1,
+  "bones": 30,
+  "meshes": 35,
+  "skinned": 35,
+  "actions": [
+    "Key|Puppet Kid Armature|Idle",
+    "Key|Puppet Kid Armature|Jump",
+    "Key|Puppet Kid Armature|RigTest",
+    "Key|Puppet Kid Armature|Run",
+    "Key|Puppet Kid Armature|TPose",
+    "Key|Puppet Kid Armature|Walk",
+    "Puppet Kid Armature|Puppet Kid Armature|Idle",
+    "Puppet Kid Armature|Puppet Kid Armature|Jump",
+    "Puppet Kid Armature|Puppet Kid Armature|RigTest",
+    "Puppet Kid Armature|Puppet Kid Armature|Run",
+    "Puppet Kid Armature|Puppet Kid Armature|TPose",
+    "Puppet Kid Armature|Puppet Kid Armature|Walk"
+  ],
+  "images": [
+    [
+      "base_texture_01.png",
+      [
+        256,
+        256
+      ]
+    ]
+  ],
+  "motion_tests": {
+    "Head / Forajido_Sombrero_Copa": 0.43682949753112543,
+    "Head / Forajido_Panuelo_Tela": 0.24323500130855105,
+    "Spine1 / Forajido_Cartuchera_Correa_Cruzada": 0.1433476167788915,
+    "Spine1 / Forajido_Cartuchera_Bolsa": 0.01717949622979859,
+    "LeftFoot / Sheriff_Bota_I_Cuero": 0.102677654904006,
+    "RightFoot / Sheriff_Bota_D_Cuero": 0.10267708804081015
+  }
+}
