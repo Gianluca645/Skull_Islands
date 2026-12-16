@@ -1117,9 +1117,73 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1589031813797320058, guid: 7d6407ee4acd518469c56912dffe8558, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2014365979611134808, guid: 7d6407ee4acd518469c56912dffe8558, type: 3}
       propertyPath: m_Name
       value: NPC_Gianluca
+      objectReference: {fileID: 0}
+    - target: {fileID: 5411897487846027093, guid: 7d6407ee4acd518469c56912dffe8558, type: 3}
+      propertyPath: m_fontSize
+      value: 36
+      objectReference: {fileID: 0}
+    - target: {fileID: 5411897487846027093, guid: 7d6407ee4acd518469c56912dffe8558, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 5411897487846027093, guid: 7d6407ee4acd518469c56912dffe8558, type: 3}
+      propertyPath: m_fontSizeMax
+      value: 72
+      objectReference: {fileID: 0}
+    - target: {fileID: 5411897487846027093, guid: 7d6407ee4acd518469c56912dffe8558, type: 3}
+      propertyPath: m_fontSizeMin
+      value: 18
+      objectReference: {fileID: 0}
+    - target: {fileID: 5411897487846027093, guid: 7d6407ee4acd518469c56912dffe8558, type: 3}
+      propertyPath: m_isOrthographic
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5411897487846027093, guid: 7d6407ee4acd518469c56912dffe8558, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 5411897487846027093, guid: 7d6407ee4acd518469c56912dffe8558, type: 3}
+      propertyPath: m_TextWrappingMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5411897487846027093, guid: 7d6407ee4acd518469c56912dffe8558, type: 3}
+      propertyPath: m_TextStyleHashCode
+      value: -1183493901
+      objectReference: {fileID: 0}
+    - target: {fileID: 5411897487846027093, guid: 7d6407ee4acd518469c56912dffe8558, type: 3}
+      propertyPath: 'm_ActiveFontFeatures.Array.data[0]'
+      value: 1801810542
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097795234369842213, guid: 7d6407ee4acd518469c56912dffe8558, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 200
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097795234369842213, guid: 7d6407ee4acd518469c56912dffe8558, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 6097795234369842213, guid: 7d6407ee4acd518469c56912dffe8558, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7577289892946077325, guid: 7d6407ee4acd518469c56912dffe8558, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7602264023535328958, guid: 7d6407ee4acd518469c56912dffe8558, type: 3}
+      propertyPath: m_AdditionalShaderChannelsFlag
+      value: 25
+      objectReference: {fileID: 0}
+    - target: {fileID: 8847329738765455715, guid: 7d6407ee4acd518469c56912dffe8558, type: 3}
+      propertyPath: gravedad
+      value: -12
       objectReference: {fileID: 0}
     - target: {fileID: 8847329738765455715, guid: 7d6407ee4acd518469c56912dffe8558, type: 3}
       propertyPath: puntoHuida
@@ -1130,8 +1194,24 @@ PrefabInstance:
       value: 6.5
       objectReference: {fileID: 0}
     - target: {fileID: 8847329738765455715, guid: 7d6407ee4acd518469c56912dffe8558, type: 3}
+      propertyPath: fuerza_salto
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 8847329738765455715, guid: 7d6407ee4acd518469c56912dffe8558, type: 3}
+      propertyPath: panelDialogo
+      value: 
+      objectReference: {fileID: 1667009774}
+    - target: {fileID: 8847329738765455715, guid: 7d6407ee4acd518469c56912dffe8558, type: 3}
+      propertyPath: duracion_impulso
+      value: 0.18
+      objectReference: {fileID: 0}
+    - target: {fileID: 8847329738765455715, guid: 7d6407ee4acd518469c56912dffe8558, type: 3}
       propertyPath: umbral_deteccion
       value: 6.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8847329738765455715, guid: 7d6407ee4acd518469c56912dffe8558, type: 3}
+      propertyPath: umbral_interaccion
+      value: 4
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1869,6 +1949,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8616685848737228372, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1584670182}
+    - targetCorrespondingSourceObject: {fileID: 8616685848737228372, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1584670184}
   m_SourcePrefab: {fileID: 100100000, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
 --- !u!4 &594960411 stripped
 Transform:
@@ -4075,6 +4158,18 @@ CapsuleCollider:
   m_Height: 1
   m_Direction: 1
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1584670184
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1584670168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c292c8d1548e8504596071308c1f78f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoInput
 --- !u!1 &1601665845
 GameObject:
   m_ObjectHideFlags: 0
@@ -4261,6 +4356,11 @@ NavMeshObstacle:
   m_CarveOnlyStationary: 1
   m_Center: {x: 0, y: 0, z: 0}
   m_TimeToStationary: 0.5
+--- !u!1 &1667009774 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8236857902960265692, guid: 7d6407ee4acd518469c56912dffe8558, type: 3}
+  m_PrefabInstance: {fileID: 386690541}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1673560265 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6200491160025657898, guid: 3d6ee73ce0cc2f34fb0943aee27b056a, type: 3}
