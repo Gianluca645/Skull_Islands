@@ -1,0 +1,294 @@
+{
+  "Vaquero_Pelo_Castano": {
+    "base_color_linear": [
+      0.07500000298023224,
+      0.03500000014901161,
+      0.012000000104308128,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.7799999713897705,
+    "textures": [],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  "Sheriff_Botas_Cuero": {
+    "base_color_linear": [
+      0.11999999731779099,
+      0.04500000178813934,
+      0.014999999664723873,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5699999928474426,
+    "textures": [],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  "Sheriff_Botas_Suela": {
+    "base_color_linear": [
+      0.03500000014901161,
+      0.01600000075995922,
+      0.00800000037997961,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.7799999713897705,
+    "textures": [],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  "Sheriff_Botas_Costura": {
+    "base_color_linear": [
+      0.47999998927116394,
+      0.25999999046325684,
+      0.09000000357627869,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.8199999928474426,
+    "textures": [],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  "Minero_Denim": {
+    "base_color_linear": [
+      0.1942138671875,
+      0.10894775390625,
+      0.08447265625,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.8199999928474426,
+    "textures": [],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  "Minero_Hilo": {
+    "base_color_linear": [
+      0.550000011920929,
+      0.2800000011920929,
+      0.08500000089406967,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.8199999928474426,
+    "textures": [],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  "Forajido_Fieltro_Negro": {
+    "base_color_linear": [
+      0.017999999225139618,
+      0.01600000075995922,
+      0.014000000432133675,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.8199999928474426,
+    "textures": [],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  "Forajido_Cinta_Cuero": {
+    "base_color_linear": [
+      0.03500000014901161,
+      0.02199999988079071,
+      0.017000000923871994,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.550000011920929,
+    "textures": [],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  "Forajido_Tela_Burdeos": {
+    "base_color_linear": [
+      0.3199999928474426,
+      0.017999999225139618,
+      0.026000000536441803,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.8799999952316284,
+    "textures": [],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  "Forajido_Tela_Nudo": {
+    "base_color_linear": [
+      0.23999999463558197,
+      0.012000000104308128,
+      0.017999999225139618,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.8799999952316284,
+    "textures": [],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  "Forajido_Cartuchera_Cuero": {
+    "base_color_linear": [
+      0.10499999672174454,
+      0.04500000178813934,
+      0.01899999938905239,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.7200000286102295,
+    "textures": [],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  "Forajido_Cartuchera_Borde": {
+    "base_color_linear": [
+      0.0430000014603138,
+      0.01899999938905239,
+      0.008999999612569809,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.7200000286102295,
+    "textures": [],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  "Forajido_Cartuchera_Laton": {
+    "base_color_linear": [
+      0.47999998927116394,
+      0.3199999928474426,
+      0.11999999731779099,
+      1.0
+    ],
+    "metallic": 0.6499999761581421,
+    "roughness": 0.4300000071525574,
+    "textures": [],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  },
+  "puppet material": {
+    "base_color_linear": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.699999988079071,
+    "textures": [
+      "Textures/base_texture_01.png"
+    ],
+    "emission_color_linear": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "emission_strength": 1.0
+  },
+  "puppet material secondary": {
+    "base_color_linear": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.699999988079071,
+    "textures": [
+      "Textures/base_texture_01.png"
+    ],
+    "emission_color_linear": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "emission_strength": 1.0
+  },
+  "Cuero_Marron_Pirata": {
+    "base_color_linear": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.75,
+    "textures": [],
+    "emission_color_linear": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "emission_strength": 0.0
+  }
+}

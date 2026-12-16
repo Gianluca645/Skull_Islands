@@ -1,0 +1,105 @@
+{
+  "puppet material": {
+    "base_color_linear": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.699999988079071,
+    "textures": [
+      "Textures/base_texture_01.png"
+    ]
+  },
+  "puppet material secondary": {
+    "base_color_linear": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.699999988079071,
+    "textures": [
+      "Textures/base_texture_01.png"
+    ]
+  },
+  "Mostacho_Negro": {
+    "base_color_linear": [
+      0.0298309326171875,
+      0.029327392578125,
+      0.030181884765625,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5,
+    "textures": []
+  },
+  "Cuero_Marron_Pirata": {
+    "base_color_linear": [
+      0.12000340223312378,
+      0.036679234355688095,
+      0.010653089731931686,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.75,
+    "textures": []
+  },
+  "Tela_Roja_Pirata": {
+    "base_color_linear": [
+      0.3799999952316284,
+      0.012000000104308128,
+      0.02500000037252903,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.5,
+    "textures": []
+  },
+  "Pelo_Mohicano_Negro": {
+    "base_color_linear": [
+      0.012000000104308128,
+      0.00800000037997961,
+      0.006000000052154064,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.47999998927116394,
+    "textures": []
+  },
+  "Barba_Negra_Pirata": {
+    "base_color_linear": [
+      0.02500000037252903,
+      0.012000000104308128,
+      0.00800000037997961,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.6499999761581421,
+    "textures": []
+  },
+  "Tela_Parche_Negro": {
+    "base_color_linear": [
+      0.00800000037997961,
+      0.006000000052154064,
+      0.004999999888241291,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.6000000238418579,
+    "textures": []
+  },
+  "Correa_Cuero": {
+    "base_color_linear": [
+      0.054999999701976776,
+      0.02199999988079071,
+      0.008999999612569809,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.6000000238418579,
+    "textures": []
+  }
+}

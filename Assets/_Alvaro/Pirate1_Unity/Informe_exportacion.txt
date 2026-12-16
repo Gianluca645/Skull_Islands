@@ -1,0 +1,128 @@
+PIRATE1 — PAQUETE UNITY
+
+IMPORTACIÓN
+1. Descomprime Pirate1_Unity.zip dentro de Assets (conserva la estructura de subcarpetas).
+2. Selecciona Pirate1.fbx > Rig > Animation Type: Humanoid > Avatar Definition: Create From This Model > Apply. Revisa Configure. Si necesitas preservar exclusivamente las animaciones originales puedes usar Generic.
+3. En Materials activa Import Materials (Material Creation Mode distinto de None). Si es necesario usa Extract Materials y guarda en Materials. En URP usa Universal Render Pipeline/Lit, conservando el Base Map de puppet material y puppet material secondary.
+4. La única textura original utilizada es Textures/base_texture_01.png, una paleta de color de 256 × 256. Mantén sus UV originales; no es una textura para proyectar sobre toda la superficie. Si aparecen grises, asigna esta imagen al Base Map de esos dos materiales, con Base Color blanco. Los demás materiales son colores sólidos y sus valores están en Materiales.json (RGB lineal).
+5. Revisa las animaciones en la pestaña Animation, y desactiva Apply Root Motion en el Animator si mueves el NPC mediante NavMeshAgent.
+
+CONTENIDO
+Rig: Puppet Kid Armature (30 huesos).
+Animaciones: Idle, Jump, RigTest, Run, TPose, Walk.
+92 mallas; todas con un armature. No se exportaron cámaras ni luces.
+Se convirtió a malla el pelo hecho con curvas y otros detalles. Se vinculó el sombrero, el pelo, las cejas y el bigote a Head; el cinturón a Hips; las botas a los huesos de pierna/pie correspondientes, con pesos interpolados en el tobillo. Se asignaron UV a los párpados por proximidad a la cara.
+Se conservó la posición de reposo de la geometría (diferencia máxima de límites ~0,00000036 unidades). No se modificó el archivo .blend original.
+Verificación: reimportación FBX en Blender 5.3.1: 1 armature, 30 huesos, 92 mallas con modificador Armature, seis acciones esqueléticas y seis correspondientes a shape keys. La textura se carga. Se comprobó el movimiento de ambas punteras y el sombrero con sus huesos. No se ha probado directamente en Unity.
+
+MALLAS EXPORTADAS:
+head
+mouth
+body
+eyes
+shirt
+shorts
+Jose_Barba_V2
+MOSTACHO
+CHAQUETA_PIRATA
+Pirata_Mechon_00
+Pirata_Mechon_01
+Pirata_Mechon_02
+Pirata_Mechon_03
+Pirata_Mechon_04
+Pirata_Mechon_05
+Pirata_Mechon_06
+Pirata_Mechon_07
+Pirata_Mechon_08
+Pirata_Mechon_09
+Pirata_Mechon_10
+Pirata_Mechon_11
+Pirata_Mechon_12
+Pirata_Mechon_13
+Pirata_Mechon_14
+Pirata_Mechon_15
+Pirata_Mechon_16
+Pirata_Mechon_17
+Pirata_Mechon_18
+Pirata_Mechon_19
+Pirata_Mechon_26
+Pirata_Mechon_27
+Pirata_Mechon_28
+Pirata_Mechon_29
+Pirata_Mechon_04.001
+Pirata_Mechon_05.001
+Pirata_Mechon_04.002
+Pirata_Mechon_05.002
+Pirata_Mechon_04.003
+Pirata_Mechon_05.003
+Pirata_Mechon_08.001
+Pirata_Mechon_10.001
+Pirata_Mechon_11.001
+Pirata_Mechon_06.001
+Pirata_Mechon_07.001
+Pirata_Mechon_08.002
+Pirata_Mechon_00.001
+Pirata_Mechon_01.001
+Pirata_Mechon_03.001
+Pirata_Mechon_03.002
+Pirata_Mechon_03.003
+Pirata_Mechon_03.004
+Pirata_Mechon_03.005
+Pirata_Mechon_03.006
+Pirata_Mechon_03.007
+Pirata_Mechon_05.004
+Pirata_Mechon_05.005
+Pirata_Mechon_05.006
+Pirata_Mechon_09.001
+Pirata_Mechon_09.002
+Pirata_Mechon_05.007
+Pirata_Mechon_04.004
+Pirata_Mechon_17.001
+Pirata_Mechon_28.001
+Pirata_Mechon_28.002
+Pirata_Mechon_03.008
+Pirata_Mechon_03.009
+Pirata_Mechon_05.008
+Pirata_Mechon_05.009
+Pirata_Mechon_05.010
+Ala_Tricornio
+Copa_Sombrero
+Banda_Dorada
+Ribete_Dorado
+Hebilla_Pirata
+Ceja_Izquierda
+Ceja_Derecha
+Parpado_Izquierdo
+Parpado_Derecho
+Correa_Cuero
+Hebilla_Superior
+Hebilla_Inferior
+Hebilla_Izquierda
+Hebilla_Derecha
+Hebilla_Centro
+Bota_0_Cana
+Bota_0_Puntera
+Bota_0_Dobladillo
+Bota_0_Hebilla
+Bota_1_Cana
+Bota_1_Puntera
+Bota_1_Dobladillo
+Bota_1_Hebilla
+
+MALLAS EXCLUIDAS (ocultas en original):
+hair
+
+MATERIALES Y TEXTURAS:
+puppet material — Textures/base_texture_01.png
+puppet material secondary — Textures/base_texture_01.png
+Jose_Barba_V2_Marron.005 — color sólido
+Mostacho_Negro — color sólido
+Cuero_Marron_Pirata — color sólido
+Cabello_Pirata.001 — color sólido
+Tela negra pirata — color sólido
+Adornos dorados — color sólido
+Negro_Cejas_Gruesas.001 — color sólido
+Cuero_Cinturon — color sólido
+Hebilla_Oro — color sólido
+Cuero_Marron_Oscuro — color sólido
+Hebillas_Doradas — color sólido

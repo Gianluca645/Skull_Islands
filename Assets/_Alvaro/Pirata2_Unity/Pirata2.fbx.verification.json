@@ -1,0 +1,37 @@
+{
+  "rigs": 1,
+  "bones": 30,
+  "meshes": 16,
+  "skinned": 16,
+  "actions": [
+    "Key|Puppet Kid Armature|Idle",
+    "Key|Puppet Kid Armature|Jump",
+    "Key|Puppet Kid Armature|RigTest",
+    "Key|Puppet Kid Armature|Run",
+    "Key|Puppet Kid Armature|TPose",
+    "Key|Puppet Kid Armature|Walk",
+    "Puppet Kid Armature|Puppet Kid Armature|Idle",
+    "Puppet Kid Armature|Puppet Kid Armature|Jump",
+    "Puppet Kid Armature|Puppet Kid Armature|RigTest",
+    "Puppet Kid Armature|Puppet Kid Armature|Run",
+    "Puppet Kid Armature|Puppet Kid Armature|TPose",
+    "Puppet Kid Armature|Puppet Kid Armature|Walk"
+  ],
+  "images": [
+    [
+      "base_texture_01.png",
+      [
+        256,
+        256
+      ]
+    ]
+  ],
+  "motion_tests": {
+    "Head / Pirata2_Peinado_Corto": 0.4040644802449168,
+    "Head / MOSTACHO": 0.22250325113043257,
+    "Head / Banda_Roja": 0.3574845748896473,
+    "Head / Nudo_Panuelo": 0.3961207926094293,
+    "LeftFoot / slippers": 0.09703889623232786,
+    "RightFoot / slippers": 0.097251505311182
+  }
+}

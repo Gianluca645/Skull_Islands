@@ -1,0 +1,49 @@
+{
+  "rigs": 1,
+  "bones": 30,
+  "meshes": 21,
+  "skinned": 21,
+  "actions": [
+    "Key|Puppet Kid Armature|Idle",
+    "Key|Puppet Kid Armature|Jump",
+    "Key|Puppet Kid Armature|RigTest",
+    "Key|Puppet Kid Armature|RigTest.001",
+    "Key|Puppet Kid Armature|RigTest.002",
+    "Key|Puppet Kid Armature|RigTest.003",
+    "Key|Puppet Kid Armature|RigTest.004",
+    "Key|Puppet Kid Armature|RigTest.005",
+    "Key|Puppet Kid Armature|RigTest.006",
+    "Key|Puppet Kid Armature|Run",
+    "Key|Puppet Kid Armature|TPose",
+    "Key|Puppet Kid Armature|Walk",
+    "Puppet Kid Armature|Puppet Kid Armature|Idle",
+    "Puppet Kid Armature|Puppet Kid Armature|Jump",
+    "Puppet Kid Armature|Puppet Kid Armature|RigTest",
+    "Puppet Kid Armature|Puppet Kid Armature|RigTest.001",
+    "Puppet Kid Armature|Puppet Kid Armature|RigTest.002",
+    "Puppet Kid Armature|Puppet Kid Armature|RigTest.003",
+    "Puppet Kid Armature|Puppet Kid Armature|RigTest.004",
+    "Puppet Kid Armature|Puppet Kid Armature|RigTest.005",
+    "Puppet Kid Armature|Puppet Kid Armature|RigTest.006",
+    "Puppet Kid Armature|Puppet Kid Armature|Run",
+    "Puppet Kid Armature|Puppet Kid Armature|TPose",
+    "Puppet Kid Armature|Puppet Kid Armature|Walk"
+  ],
+  "images": [
+    [
+      "base_texture_01.png",
+      [
+        256,
+        256
+      ]
+    ]
+  ],
+  "motion_tests": {
+    "Head / Parche_Negro": 0.2697014823926764,
+    "Head / Cresta_Mohicana": 0.40768907145746747,
+    "Head / Banda_Roja": 0.3574845748896473,
+    "Head / Punta_Perilla": 0.1273960040872049,
+    "LeftFoot / slippers": 0.09703889623232786,
+    "RightFoot / slippers": 0.097251505311182
+  }
+}
