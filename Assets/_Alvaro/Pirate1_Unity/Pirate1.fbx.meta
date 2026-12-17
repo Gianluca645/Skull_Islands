@@ -1,0 +1,896 @@
+fileFormatVersion: 2
+guid: 278a9e45f02c9a74ea37cac8622f1662
+ModelImporter:
+  serializedVersion: 24600
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 0
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human:
+    - boneName: Hips
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: LeftUpLeg
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: RightUpLeg
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: LeftLeg
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: RightLeg
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: LeftFoot
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: RightFoot
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Spine
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Spine1
+      humanName: Chest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Neck
+      humanName: Neck
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Head
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: LeftArm
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: RightArm
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: LeftForeArm
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: RightForeArm
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: LeftHand
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: RightHand
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: LeftToeBase
+      humanName: LeftToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: RightToeBase
+      humanName: RightToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Spine2
+      humanName: UpperChest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: Pirate1(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Ala_Tricornio
+      parentName: Pirate1(Clone)
+      position: {x: -0.0010177948, y: -0.3073997, z: 0.09361783}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 67, y: 78, z: 100}
+    - name: Banda_Dorada
+      parentName: Pirate1(Clone)
+      position: {x: -0.002193286, y: -0.29934937, z: 0.06662665}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 105.99999, y: 108.00001, z: 100}
+    - name: body
+      parentName: Pirate1(Clone)
+      position: {x: -0.000000004984031, y: 0.000000059168087, z: 5.9770827e-10}
+      rotation: {x: 0.00000014064122, y: 4.1967887e-11, z: 1.2551049e-10, w: 1}
+      scale: {x: 99.99999, y: 99.99999, z: 99.99999}
+    - name: Bota_0_Cana
+      parentName: Pirate1(Clone)
+      position: {x: 0.10785891, y: 0.12212304, z: 0.015559763}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 116.49924, z: 100}
+    - name: Bota_0_Dobladillo
+      parentName: Pirate1(Clone)
+      position: {x: 0.10785891, y: 0.2115878, z: 0.015559763}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 11.015554, y: 14.720247, z: 2.0805755}
+    - name: Bota_0_Hebilla
+      parentName: Pirate1(Clone)
+      position: {x: 0.09980582, y: 0.15958585, z: 0.12656876}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Bota_0_Puntera
+      parentName: Pirate1(Clone)
+      position: {x: 0.10768479, y: 0.034861904, z: 0.11442355}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 12.9594755, y: 16.305504, z: 5.2014394}
+    - name: Bota_1_Cana
+      parentName: Pirate1(Clone)
+      position: {x: -0.10462075, y: 0.12212304, z: 0.014720619}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 99.83167, z: 100}
+    - name: Bota_1_Dobladillo
+      parentName: Pirate1(Clone)
+      position: {x: -0.10462075, y: 0.2115878, z: 0.014720619}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 12.854674, y: 14.720247, z: 2.0805755}
+    - name: Bota_1_Hebilla
+      parentName: Pirate1(Clone)
+      position: {x: -0.10542241, y: 0.15522653, z: 0.12460446}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Bota_1_Puntera
+      parentName: Pirate1(Clone)
+      position: {x: -0.09850408, y: 0.032466266, z: 0.089954235}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 15.123147, y: 16.305504, z: 5.2014394}
+    - name: Ceja_Derecha
+      parentName: Pirate1(Clone)
+      position: {x: 0.05970527, y: -0.12422448, z: -0.11913614}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Ceja_Izquierda
+      parentName: Pirate1(Clone)
+      position: {x: -0.07246509, y: -0.1303082, z: -0.12162912}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: CHAQUETA_PIRATA
+      parentName: Pirate1(Clone)
+      position: {x: -0.000000004984031, y: 0.000000059168087, z: 5.9770827e-10}
+      rotation: {x: 0.00000014064122, y: 4.1967887e-11, z: 1.2551049e-10, w: 1}
+      scale: {x: 99.99999, y: 99.99999, z: 99.99999}
+    - name: Copa_Sombrero
+      parentName: Pirate1(Clone)
+      position: {x: 0.00038431046, y: -0.31739965, z: 0.053468484}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 108.99999, z: 100}
+    - name: Correa_Cuero
+      parentName: Pirate1(Clone)
+      position: {x: -0, y: 0.5198006, z: 0.021393903}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 28.042793, y: 22.821781, z: 59.411316}
+    - name: eyes
+      parentName: Pirate1(Clone)
+      position: {x: 0.0014585677, y: 0.00000007449184, z: -0.010378318}
+      rotation: {x: 0.00000014064122, y: 4.1967887e-11, z: 1.2551049e-10, w: 1}
+      scale: {x: 99.99999, y: 99.99999, z: 99.99999}
+    - name: head
+      parentName: Pirate1(Clone)
+      position: {x: -0.000000004984031, y: 0.000000059168087, z: 5.9770827e-10}
+      rotation: {x: 0.00000014064122, y: 4.1967887e-11, z: 1.2551049e-10, w: 1}
+      scale: {x: 99.99999, y: 99.99999, z: 99.99999}
+    - name: Hebilla_Centro
+      parentName: Pirate1(Clone)
+      position: {x: 0.0022926175, y: 0.51685375, z: 0.2704042}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Hebilla_Derecha
+      parentName: Pirate1(Clone)
+      position: {x: -0.074152716, y: 0.51685375, z: 0.25700802}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Hebilla_Inferior
+      parentName: Pirate1(Clone)
+      position: {x: 0.0022926175, y: 0.4820237, z: 0.25700802}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Hebilla_Izquierda
+      parentName: Pirate1(Clone)
+      position: {x: 0.07873795, y: 0.51685375, z: 0.25700802}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Hebilla_Pirata
+      parentName: Pirate1(Clone)
+      position: {x: 0.007896081, y: -0.27231434, z: 0.037851945}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Hebilla_Superior
+      parentName: Pirate1(Clone)
+      position: {x: 0.0022926175, y: 0.55168384, z: 0.25700802}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Jose_Barba_V2
+      parentName: Pirate1(Clone)
+      position: {x: -0.019408043, y: 0.11233396, z: 0.02270243}
+      rotation: {x: 0.00000014064119, y: 4.1967582e-11, z: 1.2551038e-10, w: 1}
+      scale: {x: 99.99999, y: 99.99999, z: 99.99999}
+    - name: MOSTACHO
+      parentName: Pirate1(Clone)
+      position: {x: -0.0024171527, y: 0.974661, z: 0.41439655}
+      rotation: {x: 0.000000049531085, y: 0.6560589, z: 0.7547097, w: 0.000000056978983}
+      scale: {x: -73, y: -50.999996, z: -39}
+    - name: mouth
+      parentName: Pirate1(Clone)
+      position: {x: 0.05520914, y: -0.037515838, z: -0.009527205}
+      rotation: {x: 0.00000014064122, y: 4.1967887e-11, z: 1.2551049e-10, w: 1}
+      scale: {x: 99.99999, y: 99.99999, z: 99.99999}
+    - name: Parpado_Derecho
+      parentName: Pirate1(Clone)
+      position: {x: -0.2344878, y: -0.007599099, z: -0.13604888}
+      rotation: {x: -0.6830126, y: 0.13492234, z: 0.18301268, w: 0.69411534}
+      scale: {x: 52.999996, y: 115.00001, z: 104.000015}
+    - name: Parpado_Izquierdo
+      parentName: Pirate1(Clone)
+      position: {x: -0.17701851, y: 0.053708352, z: 0.08085663}
+      rotation: {x: -0.7344718, y: 0.064257964, z: -0.058881573, w: 0.67301935}
+      scale: {x: 66, y: 99.99999, z: 99.99999}
+    - name: Pirata_Mechon_00
+      parentName: Pirate1(Clone)
+      position: {x: 0.2811588, y: 0.044021495, z: 0.011314034}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_00.001
+      parentName: Pirate1(Clone)
+      position: {x: 0.3346142, y: 0.07106738, z: 0.11855854}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_01
+      parentName: Pirate1(Clone)
+      position: {x: 0.23111182, y: 0.02487945, z: 0.07130132}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_01.001
+      parentName: Pirate1(Clone)
+      position: {x: 0.2845672, y: 0.051925328, z: 0.17854583}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_02
+      parentName: Pirate1(Clone)
+      position: {x: 0.22729188, y: 0.16632457, z: 0.080836505}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_03
+      parentName: Pirate1(Clone)
+      position: {x: 0.34678555, y: -0.05424556, z: -0.086599775}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_03.001
+      parentName: Pirate1(Clone)
+      position: {x: 0.34678555, y: -0.05424556, z: -0.086599775}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_03.002
+      parentName: Pirate1(Clone)
+      position: {x: 0.29477933, y: -0.08866999, z: -0.029931277}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_03.003
+      parentName: Pirate1(Clone)
+      position: {x: 0.22169013, y: -0.08356516, z: -0.0011513084}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_03.004
+      parentName: Pirate1(Clone)
+      position: {x: 0.18486626, y: -0.086699806, z: 0.0260352}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_03.005
+      parentName: Pirate1(Clone)
+      position: {x: 0.24124923, y: -0.045645755, z: -0.05018343}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_03.006
+      parentName: Pirate1(Clone)
+      position: {x: 0.23751637, y: 0.063684374, z: 0.13278268}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_03.007
+      parentName: Pirate1(Clone)
+      position: {x: 0.2192231, y: 0.062303413, z: 0.17959996}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_03.008
+      parentName: Pirate1(Clone)
+      position: {x: 0.2577267, y: 0.028653912, z: 0.09535008}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_03.009
+      parentName: Pirate1(Clone)
+      position: {x: 0.39075488, y: -0.056449335, z: -0.13771181}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_04
+      parentName: Pirate1(Clone)
+      position: {x: 0.60376966, y: -0.06664434, z: -0.02523304}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_04.001
+      parentName: Pirate1(Clone)
+      position: {x: 0.44540364, y: -0.04026836, z: -0.03767483}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_04.002
+      parentName: Pirate1(Clone)
+      position: {x: 0.38128516, y: -0.034675375, z: -0.06479221}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_04.003
+      parentName: Pirate1(Clone)
+      position: {x: 0.24429616, y: -0.033117488, z: -0.08079229}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_04.004
+      parentName: Pirate1(Clone)
+      position: {x: 0.28968975, y: -0.046146147, z: -0.106662184}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_05
+      parentName: Pirate1(Clone)
+      position: {x: 0.53224605, y: -0.056579683, z: 0.038386453}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_05.001
+      parentName: Pirate1(Clone)
+      position: {x: 0.43072703, y: -0.1410408, z: 0.0547255}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_05.002
+      parentName: Pirate1(Clone)
+      position: {x: 0.36351624, y: -0.072608665, z: 0.0036152955}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_05.003
+      parentName: Pirate1(Clone)
+      position: {x: 0.1829657, y: -0.08702555, z: -0.028772516}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_05.004
+      parentName: Pirate1(Clone)
+      position: {x: 0.25262627, y: -0.09020527, z: -0.03853201}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_05.005
+      parentName: Pirate1(Clone)
+      position: {x: 0.34480265, y: -0.09140584, z: -0.043568525}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_05.006
+      parentName: Pirate1(Clone)
+      position: {x: 0.477886, y: -0.08613152, z: 0.0011648227}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_05.007
+      parentName: Pirate1(Clone)
+      position: {x: 0.43762186, y: -0.085689686, z: -0.031132504}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_05.008
+      parentName: Pirate1(Clone)
+      position: {x: 0.34480265, y: -0.09140584, z: -0.043568525}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_05.009
+      parentName: Pirate1(Clone)
+      position: {x: 0.30326566, y: -0.089188, z: -0.03632308}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_05.010
+      parentName: Pirate1(Clone)
+      position: {x: 0.3862859, y: -0.0847524, z: -0.051119097}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_06
+      parentName: Pirate1(Clone)
+      position: {x: 0.4511573, y: -0.09380684, z: 0.103885375}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_06.001
+      parentName: Pirate1(Clone)
+      position: {x: 0.5976647, y: 0.0073868325, z: 0.34022605}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_07
+      parentName: Pirate1(Clone)
+      position: {x: 0.3192003, y: -0.1138722, z: 0.14721772}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_07.001
+      parentName: Pirate1(Clone)
+      position: {x: 0.5215585, y: 0.023391386, z: 0.40967095}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_08
+      parentName: Pirate1(Clone)
+      position: {x: 0.19817424, y: -0.06920071, z: 0.18036243}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_08.001
+      parentName: Pirate1(Clone)
+      position: {x: 0.2924374, y: 0.03510136, z: 0.33686754}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_08.002
+      parentName: Pirate1(Clone)
+      position: {x: 0.40178725, y: 0.030778086, z: 0.4316291}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_09
+      parentName: Pirate1(Clone)
+      position: {x: 0.11842272, y: -0.122559935, z: 0.14241402}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_09.001
+      parentName: Pirate1(Clone)
+      position: {x: 0.1374446, y: -0.13279422, z: 0.21506284}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_09.002
+      parentName: Pirate1(Clone)
+      position: {x: 0.13200508, y: -0.122559935, z: 0.19531417}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_10
+      parentName: Pirate1(Clone)
+      position: {x: -0.022253124, y: -0.12448604, z: 0.21990305}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_10.001
+      parentName: Pirate1(Clone)
+      position: {x: 0.070755236, y: 0.017100818, z: 0.38759476}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_11
+      parentName: Pirate1(Clone)
+      position: {x: -0.086802244, y: 0.014326319, z: 0.25504705}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_11.001
+      parentName: Pirate1(Clone)
+      position: {x: -0.019791557, y: 0.018649627, z: 0.41403407}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_12
+      parentName: Pirate1(Clone)
+      position: {x: -0.21543227, y: 0.0069511514, z: 0.13829795}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_13
+      parentName: Pirate1(Clone)
+      position: {x: -0.23482394, y: 0.0056639556, z: 0.16962028}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_14
+      parentName: Pirate1(Clone)
+      position: {x: -0.21725316, y: 0.0049378225, z: 0.10043155}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_15
+      parentName: Pirate1(Clone)
+      position: {x: -0.2678139, y: 0.057377882, z: 0.033832677}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_16
+      parentName: Pirate1(Clone)
+      position: {x: -0.264366, y: 0.054827765, z: -0.034599185}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_17
+      parentName: Pirate1(Clone)
+      position: {x: -0.19448623, y: 0.039527003, z: -0.05578999}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_17.001
+      parentName: Pirate1(Clone)
+      position: {x: -0.14170888, y: 0.014648957, z: -0.092200115}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_18
+      parentName: Pirate1(Clone)
+      position: {x: -0.1493784, y: 0.02805144, z: -0.12948471}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_19
+      parentName: Pirate1(Clone)
+      position: {x: 0.0001058358, y: -0.022752542, z: -0.18916453}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_26
+      parentName: Pirate1(Clone)
+      position: {x: 0.117574535, y: 0.025073284, z: -0.10088522}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_27
+      parentName: Pirate1(Clone)
+      position: {x: 0.16154584, y: 0.027966376, z: -0.074164376}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_28
+      parentName: Pirate1(Clone)
+      position: {x: 0.2615797, y: 0.038574338, z: -0.053395636}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_28.001
+      parentName: Pirate1(Clone)
+      position: {x: 0.30553934, y: 0.00074063987, z: 0.0013943687}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_28.002
+      parentName: Pirate1(Clone)
+      position: {x: 0.18151435, y: -0.046551555, z: -0.19150504}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Pirata_Mechon_29
+      parentName: Pirate1(Clone)
+      position: {x: 0.269141, y: 0.03471693, z: -0.0055130273}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Puppet Kid Armature
+      parentName: Pirate1(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000014106499, y: -0, z: -0, w: 1}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Hips
+      parentName: Puppet Kid Armature
+      position: {x: -0, y: 0.003969944, z: 0.00017252986}
+      rotation: {x: -0.011163191, y: 9.648888e-11, z: 0.0000000021166933, w: 0.9999377}
+      scale: {x: 1, y: 1.0000106, z: 1.0000107}
+    - name: Hips.LeftDummy
+      parentName: Hips
+      position: {x: 3.0075337e-12, y: 0.00062293425, z: 0}
+      rotation: {x: 0.0022787421, y: -0.000000038723215, z: 0.6499576, w: 0.7599671}
+      scale: {x: 1.000015, y: 1.0000275, z: 0.99999774}
+    - name: Hips.RightDummy
+      parentName: Hips
+      position: {x: -2.0377377e-13, y: 0.00062293425, z: 0}
+      rotation: {x: 0.0023377487, y: -0.00000004244864, z: -0.6482944, w: 0.7613862}
+      scale: {x: 1.0000056, y: 1.0000068, z: 0.99999774}
+    - name: LeftUpLeg
+      parentName: Hips
+      position: {x: -0.0010457754, y: 0.00032151915, z: -0.000009103314}
+      rotation: {x: 0.00001752347, y: -0.0032846667, z: 0.99998045, w: 0.005332633}
+      scale: {x: 1.0000247, y: 1.000029, z: 0.9999991}
+    - name: LeftLeg
+      parentName: LeftUpLeg
+      position: {x: 6.635673e-11, y: 0.0017179013, z: 3.7252902e-11}
+      rotation: {x: -0.006008795, y: -0.000036596466, z: 0.005387841, w: 0.99996746}
+      scale: {x: 1.0000253, y: 1.0000324, z: 1.0000002}
+    - name: LeftFoot
+      parentName: LeftLeg
+      position: {x: 9.022187e-11, y: 0.0015966768, z: 5.5879353e-11}
+      rotation: {x: 0.5336888, y: -0.022764437, z: -0.025812553, w: 0.84498036}
+      scale: {x: 1.0000046, y: 0.9999922, z: 1.0000182}
+    - name: LeftToeBase
+      parentName: LeftFoot
+      position: {x: -6.984919e-12, y: 0.0017536426, z: -2.4214386e-10}
+      rotation: {x: 0.2206181, y: -0.07052775, z: 0.014013657, w: 0.97270614}
+      scale: {x: 1.000028, y: 1.0008831, z: 0.9991779}
+    - name: LeftToe_End
+      parentName: LeftToeBase
+      position: {x: 1.8626451e-11, y: 0.0005025393, z: -1.2805686e-10}
+      rotation: {x: -0.017559377, y: -0.0025684757, z: -0.06621538, w: 0.9976475}
+      scale: {x: 0.9999768, y: 1.0000719, z: 1.0000013}
+    - name: RightUpLeg
+      parentName: Hips
+      position: {x: 0.0010457907, y: 0.0003210238, z: 0.000012678084}
+      rotation: {x: -0.00004756941, y: -0.008853724, z: 0.99994665, w: -0.0053330674}
+      scale: {x: 1.0000249, y: 1.0000368, z: 0.9999963}
+    - name: RightLeg
+      parentName: RightUpLeg
+      position: {x: 1.0011717e-10, y: 0.001717705, z: -1.862645e-10}
+      rotation: {x: -0.0031123613, y: 0.00011854373, z: -0.005388728, w: 0.9999807}
+      scale: {x: 1.000074, y: 1.0000824, z: 1.0000072}
+    - name: RightFoot
+      parentName: RightLeg
+      position: {x: -9.487849e-11, y: 0.0015966677, z: 5.5879353e-11}
+      rotation: {x: 0.53654283, y: 0.0226696, z: 0.025954278, w: 0.8431692}
+      scale: {x: 1.0000101, y: 1.000004, z: 1.000022}
+    - name: RightToeBase
+      parentName: RightFoot
+      position: {x: -6.0535965e-11, y: 0.0017589662, z: -1.4901161e-10}
+      rotation: {x: 0.21992701, y: 0.070459284, z: -0.014068827, w: 0.9728667}
+      scale: {x: 0.9999884, y: 1.0015827, z: 0.99844044}
+    - name: RightToe_End
+      parentName: RightToeBase
+      position: {x: -2.7939677e-11, y: 0.00050253846, z: 2.3283063e-11}
+      rotation: {x: -0.017558886, y: 0.0025683416, z: 0.066215545, w: 0.9976475}
+      scale: {x: 0.9999885, y: 1.0001177, z: 1.0000025}
+    - name: Spine
+      parentName: Hips
+      position: {x: -0, y: 0.0006380379, z: -0.000016707778}
+      rotation: {x: -0.004457731, y: -8.815131e-11, z: 3.7248563e-10, w: 0.9999901}
+      scale: {x: 1, y: 0.9999933, z: 0.9999934}
+    - name: Spine1
+      parentName: Spine
+      position: {x: -2.0372681e-11, y: 0.0011559216, z: -4.1582095e-11}
+      rotation: {x: -0.0013082353, y: -2.699973e-10, z: -0.0000000028865934, w: 0.9999992}
+      scale: {x: 1.0000001, y: 0.9999963, z: 0.9999965}
+    - name: Spine2
+      parentName: Spine1
+      position: {x: -2.1536835e-11, y: 0.0012190033, z: 1.200533e-11}
+      rotation: {x: -0.012134488, y: 2.9598463e-10, z: 0.0000000014817357, w: 0.99992645}
+      scale: {x: 0.9999996, y: 1.0000011, z: 1.0000006}
+    - name: LeftShoulder
+      parentName: Spine2
+      position: {x: -0.0006815186, y: 0.00073555, z: -0.000002778542}
+      rotation: {x: 0.59750634, y: -0.377048, z: 0.60756373, w: 0.36288762}
+      scale: {x: 1.0000073, y: 1.0000131, z: 1.0000067}
+    - name: LeftArm
+      parentName: LeftShoulder
+      position: {x: 6.984919e-12, y: 0.0010204692, z: 1.5950377e-10}
+      rotation: {x: -0.20273666, y: 0.004651604, z: -0.006325451, w: 0.97920185}
+      scale: {x: 1.0000191, y: 1.0000014, z: 1.0000131}
+    - name: LeftForeArm
+      parentName: LeftArm
+      position: {x: -0, y: 0.0020556997, z: 7.0780515e-10}
+      rotation: {x: -0.015526746, y: 0.002326429, z: -0.03449951, w: 0.9992814}
+      scale: {x: 0.9999954, y: 1.0000135, z: 1.0000035}
+    - name: LeftHand
+      parentName: LeftForeArm
+      position: {x: -7.4505804e-11, y: 0.0014882289, z: 0.0000000030174852}
+      rotation: {x: 0.032172065, y: -0.0024441874, z: -0.075713694, w: 0.9966075}
+      scale: {x: 1.0000399, y: 1.0000204, z: 1.0000335}
+    - name: LeftHand.Dummy
+      parentName: LeftHand
+      position: {x: 7.4505804e-11, y: 0.0008683992, z: -0.0000000010058283}
+      rotation: {x: 0.04556003, y: -0.00000012433152, z: 0.09649286, w: 0.9942904}
+      scale: {x: 1.0000437, y: 1.0000561, z: 1.0000465}
+    - name: Neck
+      parentName: Spine2
+      position: {x: 7.783819e-10, y: 0.00089298986, z: 0.000005464143}
+      rotation: {x: -0.20401062, y: 0.000000105992136, z: -0.00000016699656, w: 0.9789687}
+      scale: {x: 1.0000108, y: 1.0000005, z: 1.0000002}
+    - name: Head
+      parentName: Neck
+      position: {x: -8.294592e-12, y: 0.000014365315, z: -9.34815e-10}
+      rotation: {x: 0.08193846, y: 0, z: 0, w: 0.9966374}
+      scale: {x: 0.9999998, y: 0.99997467, z: 1.0000218}
+    - name: HeadTop_End
+      parentName: Head
+      position: {x: -1.2223608e-10, y: 0.009499954, z: 7.2308465e-10}
+      rotation: {x: 0.009989646, y: 8.7927376e-10, z: -0.000000015180543, w: 0.9999502}
+      scale: {x: 1.0000018, y: 1.000001, z: 1.0000014}
+    - name: RightShoulder
+      parentName: Spine2
+      position: {x: 0.00068152905, y: 0.0007354789, z: -0.000002778179}
+      rotation: {x: -0.5975063, y: -0.37704802, z: 0.60756373, w: -0.36288762}
+      scale: {x: 1.0000062, y: 1.0000057, z: 1.0000012}
+    - name: RightArm
+      parentName: RightShoulder
+      position: {x: -2.7939677e-11, y: 0.0010204695, z: -2.5203917e-10}
+      rotation: {x: -0.20251982, y: -0.0021950144, z: 0.010754936, w: 0.9792167}
+      scale: {x: 1.0000322, y: 1.0000421, z: 1.0000409}
+    - name: RightForeArm
+      parentName: RightArm
+      position: {x: 1.11758706e-10, y: 0.0020554594, z: 1.5366822e-10}
+      rotation: {x: -0.015897766, y: -0.0040788734, z: 0.031166056, w: 0.9993795}
+      scale: {x: 1.0000129, y: 1.0000179, z: 1.0000103}
+    - name: RightHand
+      parentName: RightForeArm
+      position: {x: -9.5024e-11, y: 0.0014880925, z: -0.0000000036507843}
+      rotation: {x: -0.030139819, y: -0.0024201272, z: -0.080002084, w: -0.996336}
+      scale: {x: 0.9999938, y: 1.0000074, z: 1.0000048}
+    - name: RightHand.Dummy
+      parentName: RightHand
+      position: {x: -5.5879353e-11, y: 0.00085769995, z: 4.656613e-10}
+      rotation: {x: -0.04812913, y: 0.0055832295, z: 0.101583, w: -0.9936465}
+      scale: {x: 1.0000212, y: 0.99994034, z: 1.0000031}
+    - name: Spine2.Dummy
+      parentName: Spine2
+      position: {x: 6.883056e-11, y: 0.0007991034, z: -1.1459633e-10}
+      rotation: {x: -0.68625957, y: 0.000000001395889, z: -0.0000000018171822, w: 0.7273568}
+      scale: {x: 1.0000108, y: 0.9999852, z: 0.9999832}
+    - name: Ribete_Dorado
+      parentName: Pirate1(Clone)
+      position: {x: -0.0010177948, y: -0.31739968, z: 0.09361783}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 66.99999, y: 79, z: 100}
+    - name: shirt
+      parentName: Pirate1(Clone)
+      position: {x: -0.000000004984031, y: 0.000000059168087, z: 5.9770827e-10}
+      rotation: {x: 0.00000014064122, y: 4.1967887e-11, z: 1.2551049e-10, w: 1}
+      scale: {x: 99.99999, y: 99.99999, z: 99.99999}
+    - name: shorts
+      parentName: Pirate1(Clone)
+      position: {x: -0.000000004984031, y: 0.000000059168087, z: 5.9770827e-10}
+      rotation: {x: 0.00000014064122, y: 4.1967887e-11, z: 1.2551049e-10, w: 1}
+      scale: {x: 99.99999, y: 99.99999, z: 99.99999}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 3
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

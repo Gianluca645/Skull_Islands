@@ -1,0 +1,460 @@
+{
+  "meshes": 92,
+  "bones": 30,
+  "mesh_names": [
+    "head",
+    "mouth",
+    "body",
+    "eyes",
+    "shirt",
+    "shorts",
+    "Jose_Barba_V2",
+    "MOSTACHO",
+    "CHAQUETA_PIRATA",
+    "Pirata_Mechon_00",
+    "Pirata_Mechon_01",
+    "Pirata_Mechon_02",
+    "Pirata_Mechon_03",
+    "Pirata_Mechon_04",
+    "Pirata_Mechon_05",
+    "Pirata_Mechon_06",
+    "Pirata_Mechon_07",
+    "Pirata_Mechon_08",
+    "Pirata_Mechon_09",
+    "Pirata_Mechon_10",
+    "Pirata_Mechon_11",
+    "Pirata_Mechon_12",
+    "Pirata_Mechon_13",
+    "Pirata_Mechon_14",
+    "Pirata_Mechon_15",
+    "Pirata_Mechon_16",
+    "Pirata_Mechon_17",
+    "Pirata_Mechon_18",
+    "Pirata_Mechon_19",
+    "Pirata_Mechon_26",
+    "Pirata_Mechon_27",
+    "Pirata_Mechon_28",
+    "Pirata_Mechon_29",
+    "Pirata_Mechon_04.001",
+    "Pirata_Mechon_05.001",
+    "Pirata_Mechon_04.002",
+    "Pirata_Mechon_05.002",
+    "Pirata_Mechon_04.003",
+    "Pirata_Mechon_05.003",
+    "Pirata_Mechon_08.001",
+    "Pirata_Mechon_10.001",
+    "Pirata_Mechon_11.001",
+    "Pirata_Mechon_06.001",
+    "Pirata_Mechon_07.001",
+    "Pirata_Mechon_08.002",
+    "Pirata_Mechon_00.001",
+    "Pirata_Mechon_01.001",
+    "Pirata_Mechon_03.001",
+    "Pirata_Mechon_03.002",
+    "Pirata_Mechon_03.003",
+    "Pirata_Mechon_03.004",
+    "Pirata_Mechon_03.005",
+    "Pirata_Mechon_03.006",
+    "Pirata_Mechon_03.007",
+    "Pirata_Mechon_05.004",
+    "Pirata_Mechon_05.005",
+    "Pirata_Mechon_05.006",
+    "Pirata_Mechon_09.001",
+    "Pirata_Mechon_09.002",
+    "Pirata_Mechon_05.007",
+    "Pirata_Mechon_04.004",
+    "Pirata_Mechon_17.001",
+    "Pirata_Mechon_28.001",
+    "Pirata_Mechon_28.002",
+    "Pirata_Mechon_03.008",
+    "Pirata_Mechon_03.009",
+    "Pirata_Mechon_05.008",
+    "Pirata_Mechon_05.009",
+    "Pirata_Mechon_05.010",
+    "Ala_Tricornio",
+    "Copa_Sombrero",
+    "Banda_Dorada",
+    "Ribete_Dorado",
+    "Hebilla_Pirata",
+    "Ceja_Izquierda",
+    "Ceja_Derecha",
+    "Parpado_Izquierdo",
+    "Parpado_Derecho",
+    "Correa_Cuero",
+    "Hebilla_Superior",
+    "Hebilla_Inferior",
+    "Hebilla_Izquierda",
+    "Hebilla_Derecha",
+    "Hebilla_Centro",
+    "Bota_0_Cana",
+    "Bota_0_Puntera",
+    "Bota_0_Dobladillo",
+    "Bota_0_Hebilla",
+    "Bota_1_Cana",
+    "Bota_1_Puntera",
+    "Bota_1_Dobladillo",
+    "Bota_1_Hebilla"
+  ],
+  "converted_curves": [
+    "MOSTACHO",
+    "Pirata_Mechon_00",
+    "Pirata_Mechon_01",
+    "Pirata_Mechon_02",
+    "Pirata_Mechon_03",
+    "Pirata_Mechon_04",
+    "Pirata_Mechon_05",
+    "Pirata_Mechon_06",
+    "Pirata_Mechon_07",
+    "Pirata_Mechon_08",
+    "Pirata_Mechon_09",
+    "Pirata_Mechon_10",
+    "Pirata_Mechon_11",
+    "Pirata_Mechon_12",
+    "Pirata_Mechon_13",
+    "Pirata_Mechon_14",
+    "Pirata_Mechon_15",
+    "Pirata_Mechon_16",
+    "Pirata_Mechon_17",
+    "Pirata_Mechon_18",
+    "Pirata_Mechon_19",
+    "Pirata_Mechon_26",
+    "Pirata_Mechon_27",
+    "Pirata_Mechon_28",
+    "Pirata_Mechon_29",
+    "Pirata_Mechon_04.001",
+    "Pirata_Mechon_05.001",
+    "Pirata_Mechon_04.002",
+    "Pirata_Mechon_05.002",
+    "Pirata_Mechon_04.003",
+    "Pirata_Mechon_05.003",
+    "Pirata_Mechon_08.001",
+    "Pirata_Mechon_10.001",
+    "Pirata_Mechon_11.001",
+    "Pirata_Mechon_06.001",
+    "Pirata_Mechon_07.001",
+    "Pirata_Mechon_08.002",
+    "Pirata_Mechon_00.001",
+    "Pirata_Mechon_01.001",
+    "Pirata_Mechon_03.001",
+    "Pirata_Mechon_03.002",
+    "Pirata_Mechon_03.003",
+    "Pirata_Mechon_03.004",
+    "Pirata_Mechon_03.005",
+    "Pirata_Mechon_03.006",
+    "Pirata_Mechon_03.007",
+    "Pirata_Mechon_05.004",
+    "Pirata_Mechon_05.005",
+    "Pirata_Mechon_05.006",
+    "Pirata_Mechon_09.001",
+    "Pirata_Mechon_09.002",
+    "Pirata_Mechon_05.007",
+    "Pirata_Mechon_04.004",
+    "Pirata_Mechon_17.001",
+    "Pirata_Mechon_28.001",
+    "Pirata_Mechon_28.002",
+    "Pirata_Mechon_03.008",
+    "Pirata_Mechon_03.009",
+    "Pirata_Mechon_05.008",
+    "Pirata_Mechon_05.009",
+    "Pirata_Mechon_05.010",
+    "Banda_Dorada",
+    "Ribete_Dorado",
+    "Hebilla_Pirata",
+    "Ceja_Izquierda",
+    "Ceja_Derecha"
+  ],
+  "excluded_hidden": [
+    "hair"
+  ],
+  "new_skin": {
+    "MOSTACHO": [
+      "Head"
+    ],
+    "Pirata_Mechon_00": [
+      "Head"
+    ],
+    "Pirata_Mechon_01": [
+      "Head"
+    ],
+    "Pirata_Mechon_02": [
+      "Head"
+    ],
+    "Pirata_Mechon_03": [
+      "Head"
+    ],
+    "Pirata_Mechon_04": [
+      "Head"
+    ],
+    "Pirata_Mechon_05": [
+      "Head"
+    ],
+    "Pirata_Mechon_06": [
+      "Head"
+    ],
+    "Pirata_Mechon_07": [
+      "Head"
+    ],
+    "Pirata_Mechon_08": [
+      "Head"
+    ],
+    "Pirata_Mechon_09": [
+      "Head"
+    ],
+    "Pirata_Mechon_10": [
+      "Head"
+    ],
+    "Pirata_Mechon_11": [
+      "Head"
+    ],
+    "Pirata_Mechon_12": [
+      "Head"
+    ],
+    "Pirata_Mechon_13": [
+      "Head"
+    ],
+    "Pirata_Mechon_14": [
+      "Head"
+    ],
+    "Pirata_Mechon_15": [
+      "Head"
+    ],
+    "Pirata_Mechon_16": [
+      "Head"
+    ],
+    "Pirata_Mechon_17": [
+      "Head"
+    ],
+    "Pirata_Mechon_18": [
+      "Head"
+    ],
+    "Pirata_Mechon_19": [
+      "Head"
+    ],
+    "Pirata_Mechon_26": [
+      "Head"
+    ],
+    "Pirata_Mechon_27": [
+      "Head"
+    ],
+    "Pirata_Mechon_28": [
+      "Head"
+    ],
+    "Pirata_Mechon_29": [
+      "Head"
+    ],
+    "Pirata_Mechon_04.001": [
+      "Head"
+    ],
+    "Pirata_Mechon_05.001": [
+      "Head"
+    ],
+    "Pirata_Mechon_04.002": [
+      "Head"
+    ],
+    "Pirata_Mechon_05.002": [
+      "Head"
+    ],
+    "Pirata_Mechon_04.003": [
+      "Head"
+    ],
+    "Pirata_Mechon_05.003": [
+      "Head"
+    ],
+    "Pirata_Mechon_08.001": [
+      "Head"
+    ],
+    "Pirata_Mechon_10.001": [
+      "Head"
+    ],
+    "Pirata_Mechon_11.001": [
+      "Head"
+    ],
+    "Pirata_Mechon_06.001": [
+      "Head"
+    ],
+    "Pirata_Mechon_07.001": [
+      "Head"
+    ],
+    "Pirata_Mechon_08.002": [
+      "Head"
+    ],
+    "Pirata_Mechon_00.001": [
+      "Head"
+    ],
+    "Pirata_Mechon_01.001": [
+      "Head"
+    ],
+    "Pirata_Mechon_03.001": [
+      "Head"
+    ],
+    "Pirata_Mechon_03.002": [
+      "Head"
+    ],
+    "Pirata_Mechon_03.003": [
+      "Head"
+    ],
+    "Pirata_Mechon_03.004": [
+      "Head"
+    ],
+    "Pirata_Mechon_03.005": [
+      "Head"
+    ],
+    "Pirata_Mechon_03.006": [
+      "Head"
+    ],
+    "Pirata_Mechon_03.007": [
+      "Head"
+    ],
+    "Pirata_Mechon_05.004": [
+      "Head"
+    ],
+    "Pirata_Mechon_05.005": [
+      "Head"
+    ],
+    "Pirata_Mechon_05.006": [
+      "Head"
+    ],
+    "Pirata_Mechon_09.001": [
+      "Head"
+    ],
+    "Pirata_Mechon_09.002": [
+      "Head"
+    ],
+    "Pirata_Mechon_05.007": [
+      "Head"
+    ],
+    "Pirata_Mechon_04.004": [
+      "Head"
+    ],
+    "Pirata_Mechon_17.001": [
+      "Head"
+    ],
+    "Pirata_Mechon_28.001": [
+      "Head"
+    ],
+    "Pirata_Mechon_28.002": [
+      "Head"
+    ],
+    "Pirata_Mechon_03.008": [
+      "Head"
+    ],
+    "Pirata_Mechon_03.009": [
+      "Head"
+    ],
+    "Pirata_Mechon_05.008": [
+      "Head"
+    ],
+    "Pirata_Mechon_05.009": [
+      "Head"
+    ],
+    "Pirata_Mechon_05.010": [
+      "Head"
+    ],
+    "Ala_Tricornio": [
+      "Head"
+    ],
+    "Copa_Sombrero": [
+      "Head"
+    ],
+    "Banda_Dorada": [
+      "Head"
+    ],
+    "Ribete_Dorado": [
+      "Head"
+    ],
+    "Hebilla_Pirata": [
+      "Head"
+    ],
+    "Ceja_Izquierda": [
+      "Head"
+    ],
+    "Ceja_Derecha": [
+      "Head"
+    ],
+    "Parpado_Izquierdo": [
+      "Head"
+    ],
+    "Parpado_Derecho": [
+      "Head"
+    ],
+    "Correa_Cuero": [
+      "Hips"
+    ],
+    "Hebilla_Superior": [
+      "Hips"
+    ],
+    "Hebilla_Inferior": [
+      "Hips"
+    ],
+    "Hebilla_Izquierda": [
+      "Hips"
+    ],
+    "Hebilla_Derecha": [
+      "Hips"
+    ],
+    "Hebilla_Centro": [
+      "Hips"
+    ],
+    "Bota_0_Cana": [
+      "RightLeg",
+      "RightFoot"
+    ],
+    "Bota_0_Puntera": [
+      "RightLeg",
+      "RightFoot"
+    ],
+    "Bota_0_Dobladillo": [
+      "RightLeg",
+      "RightFoot"
+    ],
+    "Bota_0_Hebilla": [
+      "RightLeg",
+      "RightFoot"
+    ],
+    "Bota_1_Cana": [
+      "LeftLeg",
+      "LeftFoot"
+    ],
+    "Bota_1_Puntera": [
+      "LeftLeg",
+      "LeftFoot"
+    ],
+    "Bota_1_Dobladillo": [
+      "LeftLeg",
+      "LeftFoot"
+    ],
+    "Bota_1_Hebilla": [
+      "LeftLeg",
+      "LeftFoot"
+    ]
+  },
+  "uv_repairs": [
+    "Parpado_Izquierdo",
+    "Parpado_Derecho"
+  ],
+  "rest_bounds_max_delta_m": 3.5762786865234375e-07,
+  "unweighted_vertices": [],
+  "source_actions": [
+    "Idle",
+    "Jump",
+    "RigTest",
+    "Run",
+    "TPose",
+    "Walk"
+  ],
+  "materials": [
+    "puppet material",
+    "puppet material secondary",
+    "Jose_Barba_V2_Marron.005",
+    "Mostacho_Negro",
+    "Cuero_Marron_Pirata",
+    "Cabello_Pirata.001",
+    "Tela negra pirata",
+    "Adornos dorados",
+    "Negro_Cejas_Gruesas.001",
+    "Cuero_Cinturon",
+    "Hebilla_Oro",
+    "Cuero_Marron_Oscuro",
+    "Hebillas_Doradas"
+  ]
+}

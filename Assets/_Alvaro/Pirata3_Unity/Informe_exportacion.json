@@ -1,0 +1,81 @@
+{
+  "meshes": 21,
+  "bones": 30,
+  "mesh_names": [
+    "head",
+    "mouth",
+    "body",
+    "slippers",
+    "eyes",
+    "shirt",
+    "shorts",
+    "MOSTACHO",
+    "CHAQUETA_PIRATA",
+    "Parpado_Izquierdo",
+    "Parpado_Derecho",
+    "Banda_Roja",
+    "Nudo_Panuelo",
+    "Cola_Panuelo",
+    "Cola_Panuelo.001",
+    "Cresta_Mohicana",
+    "Bigote_Perilla",
+    "Bigote_Perilla.001",
+    "Punta_Perilla",
+    "Parche_Negro",
+    "Correa_Parche"
+  ],
+  "converted_curves": [
+    "MOSTACHO",
+    "Correa_Parche"
+  ],
+  "excluded_hidden": [
+    "hair",
+    "PEINADO_GIANLUCA"
+  ],
+  "new_skin": {
+    "MOSTACHO": "Head",
+    "Parpado_Izquierdo": "Head",
+    "Parpado_Derecho": "Head",
+    "Banda_Roja": "Head",
+    "Nudo_Panuelo": "Head",
+    "Cola_Panuelo": "Head",
+    "Cola_Panuelo.001": "Head",
+    "Cresta_Mohicana": "Head",
+    "Bigote_Perilla": "Head",
+    "Bigote_Perilla.001": "Head",
+    "Punta_Perilla": "Head",
+    "Parche_Negro": "Head",
+    "Correa_Parche": "Head"
+  },
+  "uv_repairs": [
+    "Parpado_Izquierdo",
+    "Parpado_Derecho"
+  ],
+  "rest_bounds_max_delta_m": 2.384185791015625e-07,
+  "unweighted_vertices": [],
+  "source_actions": [
+    "Idle",
+    "Jump",
+    "RigTest",
+    "RigTest.001",
+    "RigTest.002",
+    "RigTest.003",
+    "RigTest.004",
+    "RigTest.005",
+    "RigTest.006",
+    "Run",
+    "TPose",
+    "Walk"
+  ],
+  "materials": [
+    "puppet material",
+    "puppet material secondary",
+    "Mostacho_Negro",
+    "Cuero_Marron_Pirata",
+    "Tela_Roja_Pirata",
+    "Pelo_Mohicano_Negro",
+    "Barba_Negra_Pirata",
+    "Tela_Parche_Negro",
+    "Correa_Cuero"
+  ]
+}

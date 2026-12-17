@@ -1,0 +1,60 @@
+{
+  "meshes": 16,
+  "bones": 30,
+  "mesh_names": [
+    "Pirata2_Peinado_Corto",
+    "head",
+    "mouth",
+    "body",
+    "slippers",
+    "eyes",
+    "shirt",
+    "shorts",
+    "MOSTACHO",
+    "CHAQUETA_PIRATA",
+    "Parpado_Izquierdo",
+    "Parpado_Derecho",
+    "Banda_Roja",
+    "Nudo_Panuelo",
+    "Cola_Panuelo",
+    "Cola_Panuelo.001"
+  ],
+  "converted_curves": [
+    "MOSTACHO"
+  ],
+  "excluded_hidden": [
+    "hair",
+    "PEINADO_GIANLUCA"
+  ],
+  "new_skin": {
+    "MOSTACHO": "Head",
+    "Parpado_Izquierdo": "Head",
+    "Parpado_Derecho": "Head",
+    "Banda_Roja": "Head",
+    "Nudo_Panuelo": "Head",
+    "Cola_Panuelo": "Head",
+    "Cola_Panuelo.001": "Head"
+  },
+  "uv_repairs": [
+    "Parpado_Izquierdo",
+    "Parpado_Derecho"
+  ],
+  "rest_bounds_max_delta_m": 2.384185791015625e-07,
+  "unweighted_vertices": [],
+  "source_actions": [
+    "Idle",
+    "Jump",
+    "RigTest",
+    "Run",
+    "TPose",
+    "Walk"
+  ],
+  "materials": [
+    "Pirata2_Pelo_Marron",
+    "puppet material",
+    "puppet material secondary",
+    "Mostacho_Negro",
+    "Cuero_Marron_Pirata",
+    "Tela_Roja_Pirata"
+  ]
+}
