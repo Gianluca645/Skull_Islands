@@ -6,22 +6,25 @@ public class PlayerHealth : MonoBehaviour
 {
 
     [SerializeField]
-    Image[] liveBar;
-    [Range(0, 8)]
-    public int lives;
+    Slider slider;
 
     LevelController levelController;
 
-    [SerializeField]
-    GameObject bloodParticles;
+    [SerializeField] GameObject bloodParticles;
 
-
+    [SerializeField] float maxHealth = 100f;
+    [SerializeField] float damage = 20f;
+    private float currentHealth;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         levelController = FindAnyObjectByType<LevelController>();
+
+        currentHealth = maxHealth;
+        slider.maxValue = maxHealth;
+
         updateLiveBar();
     }
 
@@ -29,43 +32,43 @@ public class PlayerHealth : MonoBehaviour
     void Update()
     {
 
+        updateLiveBar();
+
     }
 
     void updateLiveBar()
     {
 
-        for (int i = 0; i < liveBar.Length; i++)
-        {
+        slider.value = currentHealth;
 
-            if (i < lives)
-            {
-                liveBar[i].gameObject.SetActive(true);
-            }
-            else
-            {
-                liveBar[i].gameObject.SetActive(false);
-            }
-
-
-        }
     }
 
 
 
     public void TakeDamage()
     {
-        if (lives > 0)
-        {
-            lives--;
-            updateLiveBar();
-            Instantiate(bloodParticles, transform.position + Vector3.up, Quaternion.identity);
+        currentHealth -= damage;
 
+        currentHealth = Mathf.Clamp(currentHealth, 0, maxHealth);
+
+        updateLiveBar();
+
+        if (currentHealth <= 0)
+        {
+            Debug.Log("Jugador muerto");
+            //REINICIO NIVEL
         }
 
-        if (lives <= 0)
+    }
+
+    void OnTriggerEnter(Collider other)
+    {
+        if (other.CompareTag("Rocket"))
         {
-            levelController.TriggerReloadLevel();
-            //Destroy(this.gameObject);
+            TakeDamage();
+            Destroy(other.gameObject);
         }
     }
+
+
 }
