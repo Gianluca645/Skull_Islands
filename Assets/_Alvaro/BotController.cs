@@ -128,7 +128,7 @@ public class BotController : MonoBehaviour
 }*/
 
 
-
+/*
 using StarterAssets;
 using UnityEngine;
 using UnityEngine.AI;
@@ -313,3 +313,4 @@ public class BotController : MonoBehaviour
     }
 }
 
+*/

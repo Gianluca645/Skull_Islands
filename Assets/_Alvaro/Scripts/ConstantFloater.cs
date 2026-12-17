@@ -1,0 +1,33 @@
+using UnityEditor.Experimental.GraphView;
+using UnityEngine;
+
+public class ConstantFloater : MonoBehaviour
+{
+
+    [SerializeField]
+    float amplitude = 2f;
+
+    [SerializeField]
+    float frecuency = 2f;
+
+    Vector3 startPos;
+
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        startPos = transform.localPosition;
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+
+        float newY = startPos.y + Mathf.Sin(Time.time * frecuency) * amplitude;
+        transform.localPosition = new Vector3(startPos.x, newY, startPos.z);
+
+    }
+
+
+
+}

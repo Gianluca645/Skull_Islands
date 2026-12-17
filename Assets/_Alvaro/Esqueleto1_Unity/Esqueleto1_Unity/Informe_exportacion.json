@@ -1,0 +1,22 @@
+{
+  "source": "Esqueleto1.blend",
+  "meshes": 4,
+  "bones": 28,
+  "mesh_names": [
+    "body_torso",
+    "body_head",
+    "body_legs",
+    "body_arms"
+  ],
+  "excluded_hidden": [],
+  "unweighted_vertices": [],
+  "not_skinned": [],
+  "source_actions": [],
+  "materials": [
+    "mini simple material primary",
+    "mini simple material secondary"
+  ],
+  "textures": {
+    "Mini Simple Characters_texture.png": "Textures/Mini Simple Characters_texture.png"
+  }
+}

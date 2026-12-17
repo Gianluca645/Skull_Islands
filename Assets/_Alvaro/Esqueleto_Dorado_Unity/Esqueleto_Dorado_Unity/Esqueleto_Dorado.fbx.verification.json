@@ -1,0 +1,15 @@
+{
+  "rigs": 1,
+  "bones": 28,
+  "meshes": 18,
+  "skinned": 18,
+  "images": [],
+  "motion_tests": {
+    "Head/body_head": 0.3190118500537848,
+    "LeftFoot/body_legs": 0.05114978820354352,
+    "Head/ReyEsqueleto_Corona_Cuerpo": 0.4232421881161255,
+    "Spine2/ReyEsqueleto_Capa": 0.11019987044159314,
+    "Hips/ReyEsqueleto_Capa": 0.21509755272006809
+  },
+  "actions": []
+}
