@@ -1,0 +1,28 @@
+{
+  "mini simple material primary": {
+    "base_color_linear": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 1.0,
+    "textures": [
+      "Textures/Mini Simple Characters_texture.png"
+    ]
+  },
+  "mini simple material secondary": {
+    "base_color_linear": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 1.0,
+    "textures": [
+      "Textures/Mini Simple Characters_texture.png"
+    ]
+  }
+}

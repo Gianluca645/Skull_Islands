@@ -1,0 +1,190 @@
+using UnityEngine;
+using UnityEngine.AI;
+
+public class EnemyNavigator : MonoBehaviour
+{
+    NavMeshAgent agent;
+    PlayerImputController player;
+
+    [SerializeField] Animator animator;
+
+    // Movimiento aleatorio
+    public float changeTime = 4f;
+    public float moveDistance = 5f;
+
+    // Detección del jugador
+    public float detectionRange = 10f;
+    public float attackRange = 5f;
+
+    // Disparos
+    public GameObject rocket;
+    public Transform RocketSpawnPoint;
+    public float fireRate = 2f;
+
+    private float timer;
+    private float fireTimer;
+
+
+
+
+    void Start()
+    {
+        agent = GetComponent<NavMeshAgent>();
+        player = FindAnyObjectByType<PlayerImputController>();
+        animator = GetComponentInChildren<Animator>();
+
+        timer = changeTime;
+    }
+
+    void Update()
+    {
+
+        fireTimer += Time.deltaTime;
+
+        if (player != null)
+        {
+            float distance = Vector3.Distance(
+                transform.position,
+                player.transform.position
+            );
+
+            if (distance <= detectionRange)
+            {
+                if (distance <= attackRange)
+                {
+                    Atacar();
+                }
+                else
+                {
+                    Perseguir();
+                }
+            }
+            else
+            {
+                Patrullar();
+            }
+        }
+        else
+        {
+            Patrullar();
+        }
+
+        animator.SetBool("IsWalking",
+            agent.velocity.sqrMagnitude > 0.05f);
+    }
+
+
+
+
+
+    void Patrullar()
+    {
+        agent.isStopped = false;
+
+        timer += Time.deltaTime;
+
+        if (timer >= changeTime)
+        {
+            timer = 0f;
+            MoveRandomly();
+        }
+    }
+
+
+
+
+
+    void Perseguir()
+    {
+        agent.isStopped = false;
+        agent.SetDestination(player.transform.position);
+
+        timer = changeTime;
+    }
+
+
+
+
+    void Atacar()
+    {
+        agent.isStopped = true;
+
+        MirarAlJugador();
+
+        if (fireTimer >= fireRate)
+        {
+            fireTimer = 0f;
+            //Disparar();
+        }
+    }
+
+
+
+
+    /*void Disparar()
+     {
+         Vector3 objetivo = player.transform.position
+             + Vector3.up;
+
+         Vector3 direccion =
+             objetivo - RocketSpawnPoint.position;
+
+         Instantiate(
+             rocket,
+             RocketSpawnPoint.position,
+             Quaternion.LookRotation(direccion)
+         );
+
+         animator.SetTrigger("Shoot");
+     }*/
+
+
+
+
+
+    void MirarAlJugador()
+    {
+        Vector3 objetivo = player.transform.position;
+        objetivo.y = transform.position.y;
+
+        transform.LookAt(objetivo);
+    }
+
+
+
+
+    void MoveRandomly()
+    {
+        Vector2 direction =
+            Random.insideUnitCircle.normalized;
+
+        Vector3 target = transform.position +
+            new Vector3(direction.x, 0, direction.y)
+            * moveDistance;
+
+        if (NavMesh.SamplePosition(
+            target, out NavMeshHit hit, 3f, agent.areaMask))
+        {
+            NavMeshPath path = new NavMeshPath();
+
+            if (agent.CalculatePath(hit.position, path) &&
+                path.status == NavMeshPathStatus.PathComplete)
+            {
+                agent.SetDestination(hit.position);
+            }
+        }
+    }
+
+
+
+
+    /*
+        void OnDrawGizmosSelected()
+        {
+            Gizmos.color = Color.yellow;
+            Gizmos.DrawWireSphere(transform.position, detectionRange);
+
+            Gizmos.color = Color.red;
+            Gizmos.DrawWireSphere(transform.position, attackRange);
+        }*/
+}

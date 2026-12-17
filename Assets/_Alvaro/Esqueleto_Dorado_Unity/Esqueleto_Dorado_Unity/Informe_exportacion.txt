@@ -1,0 +1,41 @@
+PAQUETE UNITY — Esqueleto_Dorado
+Origen: Esqueleto_Dorado(1).blend.
+Descomprime la carpeta dentro de Assets. Mantén juntos FBX y Textures.
+En Rig selecciona Humanoid y Create From This Model, revisa Configure. Generic es otra posibilidad.
+En Materials, importa materiales y para URP usa Universal Render Pipeline/Lit.
+Los valores originales de color lineal, metal y rugosidad se guardan en Materials/Materiales.json; Unity puede requerir ajustar el metallic y smoothness (1-rugosidad) tras importar.
+El modelo dorado utiliza materiales sólidos, no la textura para los colores activos. Se incluye la paleta original como recurso adicional.
+
+Mallas: 18; huesos: 28; todos los vértices tienen peso de deformación.
+No contiene clips de animación: no estaban en el .blend original.
+Comprobado al reimportar el FBX en Blender; todas las mallas siguen el rig. No se ha probado en Unity.
+No se han modificado los archivos .blend originales.
+
+MALLAS EXPORTADAS:
+body_torso
+body_head
+body_legs
+body_arms
+ReyEsqueleto_Corona_Cuerpo
+ReyEsqueleto_Corona_Base_Oro
+ReyEsqueleto_Corona_Borde_Puntas
+ReyEsqueleto_Corona_Rubi_1
+ReyEsqueleto_Corona_Rubi_2
+ReyEsqueleto_Corona_Rubi_3
+ReyEsqueleto_Capa
+ReyEsqueleto_Capa_Ribete_I
+ReyEsqueleto_Capa_Ribete_D
+ReyEsqueleto_Capa_Ribete_Inferior
+ReyEsqueleto_Capa_Cierre_I
+ReyEsqueleto_Capa_Broche_I
+ReyEsqueleto_Capa_Cierre_D
+ReyEsqueleto_Capa_Broche_D
+
+MATERIALES:
+Oro envejecido — color sólido
+Oro oscuro - detalles — color sólido
+ReyEsqueleto_Metal_negro — color sólido
+ReyEsqueleto_Ribete_oro — color sólido
+ReyEsqueleto_Rubi — color sólido
+ReyEsqueleto_Terciopelo_granate — color sólido
+ReyEsqueleto_Forro_burdeos — color sólido
