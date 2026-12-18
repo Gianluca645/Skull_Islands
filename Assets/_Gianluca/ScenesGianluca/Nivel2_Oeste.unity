@@ -46661,6 +46661,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5371757908337418288}
   - component: {fileID: 9192464439954409377}
+  - component: {fileID: 9192464439954409378}
   m_Layer: 2
   m_Name: ZonaBoss
   m_TagString: Untagged
@@ -67319,6 +67320,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5041060619469561000}
   - component: {fileID: 1023506228813496815}
+  - component: {fileID: 7846571441589374172}
   m_Layer: 2
   m_Name: ZonaHorda
   m_TagString: Untagged
@@ -67326,6 +67328,19 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!114 &7846571441589374172
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7846571441589374171}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61313a0a3a8f2c849ac48dc546719c1a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ZonaCombate
+  jugadorDentro: 0
 --- !u!1 &7849574430504527126
 GameObject:
   m_ObjectHideFlags: 0
@@ -72193,6 +72208,19 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 24, y: 8, z: 24}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &9192464439954409378
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 989036994702213864}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61313a0a3a8f2c849ac48dc546719c1a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ZonaCombate
+  jugadorDentro: 0
 --- !u!33 &9220835284199496247
 MeshFilter:
   m_ObjectHideFlags: 0

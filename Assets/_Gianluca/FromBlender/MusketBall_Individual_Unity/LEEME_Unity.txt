@@ -1,0 +1,26 @@
+MUSKET BALL INDIVIDUAL - FBX para Unity (URP)
+
+1. Descomprime el ZIP y copia MusketBall_Individual_Unity dentro de Assets.
+2. El FBX incluye BaseColor y Normal embebidas; tambien estan en Textures.
+3. Si Unity no importa bien el material, crea un Material URP/Lit (Metallic workflow):
+   Base Map: BaseColor.jpg (sRGB activado).
+   Normal Map: Normal.jpg (Texture Type: Normal map; Fix Now si aparece).
+   Metallic Map: MetallicSmoothness_URP.png (sRGB desactivado,
+     Alpha Source: Input Texture Alpha).
+   Smoothness Source: Metallic Alpha; Smoothness: 1.
+   Occlusion Map: Occlusion.png (sRGB desactivado; Strength: 1).
+   Base Color: blanco.
+   Asigna el material al modelo.
+4. MetallicRoughness.jpg y Occlusion_RGB.jpg son los mapas originales
+   del GLB; el primero usa B=metal y G=roughness. La variante URP usa
+   R=metal y A=1-roughness.
+5. GroundAO_Original.jpeg es un mapa adicional del ZIP original no enlazado
+   al material del GLB.
+6. La escala de la bola seleccionada se ha conservado; el pivote se ha centrado. El modelo es una
+   sola malla (486 vertices, 768 triangulos, 1 UV).
+   Ajusta la escala de la instancia si lo necesitas para tu juego.
+
+Se ha reimportado el FBX en Blender para verificar malla, UV, dimensiones,
+material, BaseColor y Normal. No se ha probado dentro de Unity.
+
+La geometria y las UV de la bola coinciden con el archivo editado de Blender 5.0.
