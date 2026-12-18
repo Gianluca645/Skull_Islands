@@ -34,12 +34,12 @@ public class RocketMover : MonoBehaviour
     {
         //Debug.Log("¡Jugador alcanzado!");
 
-        if (other.gameObject.CompareTag("Player"))
+        /*if (other.gameObject.CompareTag("Player"))
         {
             //Debug.Log("¡Jugador muerto!");
             playerHealth.TakeDamage();
             Destroy(this.gameObject);
-        }
+        }*/
 
         if (other.gameObject.CompareTag("Enemy"))
         {
