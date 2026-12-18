@@ -12,13 +12,21 @@ public class EnemyHealth : MonoBehaviour
     [SerializeField]
     GameObject bloodParticles;
 
+
+    [SerializeField]
+    GameObject doblon;
+
+    Animator animator;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        animator = GetComponentInChildren<Animator>();
         barController = GetComponentInChildren<BarController>();
         //Porque BarController no está en Eneny, si no en su hijo Slider
 
         barController.UpdateBar(health);
+        animator.SetBool("Die", false);
 
     }
 
@@ -38,7 +46,22 @@ public class EnemyHealth : MonoBehaviour
 
         if (health <= 0)
         {
+
+
+            // Detener el movimiento y los ataques
+            GetComponent<EnemyNavigator>().enabled = false;
+            GetComponent<UnityEngine.AI.NavMeshAgent>().isStopped = true;
+
+
+
+            animator.SetBool("IsWalking", false);
+            animator.SetBool("Die", true);
+
+            //Porque doblon es hijo de enemy, si destruyo enemy destruyo doblon
             Destroy(this.gameObject);
+
+            Instantiate(doblon, transform.position + Vector3.up, Quaternion.identity);
+
         }
     }
 

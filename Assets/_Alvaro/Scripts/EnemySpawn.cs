@@ -47,10 +47,11 @@ public class EnemySpawn : MonoBehaviour
 
 using UnityEngine;
 using System.Collections;
+using StarterAssets;
 
 public class EnemySpawn : MonoBehaviour
 {
-    PlayerImputController player;
+    FirstPersonController player;
 
     public GameObject Enemy;
     public Transform EnemySpawnPoint;
@@ -60,7 +61,7 @@ public class EnemySpawn : MonoBehaviour
 
     void Start()
     {
-        player = FindAnyObjectByType<PlayerImputController>();
+        player = FindAnyObjectByType<FirstPersonController>();
         StartCoroutine(SpawnRoutine());
     }
 
