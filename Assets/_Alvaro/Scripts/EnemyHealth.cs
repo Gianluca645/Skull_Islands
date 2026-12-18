@@ -16,6 +16,9 @@ public class EnemyHealth : MonoBehaviour
     [SerializeField]
     GameObject doblon;
 
+
+    [SerializeField]
+    Slider slider;
     Animator animator;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -43,9 +46,12 @@ public class EnemyHealth : MonoBehaviour
         barController.UpdateBar(health);
 
         Instantiate(bloodParticles, transform.position + Vector3.up, Quaternion.identity);
+        Destroy(bloodParticles, 2f);
 
         if (health <= 0)
         {
+
+            Instantiate(doblon, transform.position + Vector3.up, doblon.transform.rotation);
 
 
             // Detener el movimiento y los ataques
@@ -58,9 +64,9 @@ public class EnemyHealth : MonoBehaviour
             animator.SetBool("Die", true);
 
             //Porque doblon es hijo de enemy, si destruyo enemy destruyo doblon
-            Destroy(this.gameObject);
+            Destroy(this.gameObject, 5f);
 
-            Instantiate(doblon, transform.position + Vector3.up, Quaternion.identity);
+
 
         }
     }

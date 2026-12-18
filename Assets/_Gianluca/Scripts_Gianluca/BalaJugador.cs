@@ -11,6 +11,9 @@ public class BalaJugador : MonoBehaviour
     [SerializeField] float _lifeTime = 3f;
     [SerializeField] float _damage = 25f;       // 4 disparos mata a un enemigo de 100 de vida
 
+    BotController botController;
+
+
     void Awake()
     {
         _rigidbody = GetComponent<Rigidbody>();
@@ -19,6 +22,7 @@ public class BalaJugador : MonoBehaviour
     void Start()
     {
         _rigidbody.linearVelocity = transform.forward * _speed;
+        botController = GetComponent<BotController>();
         Destroy(this.gameObject, _lifeTime);       // se rompe sola a los 3 segundos
     }
 
@@ -40,6 +44,14 @@ public class BalaJugador : MonoBehaviour
         {
             Destroy(this.gameObject);              // choca con cualquier otra cosa y se rompe
         }
+
+
+        if (other.CompareTag("Bot"))
+        {
+            BotController botController = other.GetComponentInParent<BotController>();
+            botController.Huir();
+        }
+
     }
 
     // true si el enemigo está dentro de alguna zona de pelea y el jugador NO está dentro de esa zona

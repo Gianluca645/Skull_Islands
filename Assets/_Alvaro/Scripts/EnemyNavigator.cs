@@ -26,6 +26,10 @@ public class EnemyNavigator : MonoBehaviour
     private float fireTimer;
 
 
+    [SerializeField] BalaJugador bala;
+    [SerializeField] public Transform RocketSpawnPoint;
+
+
 
 
 
@@ -35,6 +39,7 @@ public class EnemyNavigator : MonoBehaviour
         agent = GetComponent<NavMeshAgent>();
         player = FindAnyObjectByType<FirstPersonController>();
         animator = GetComponentInChildren<Animator>();
+        bala = FindAnyObjectByType<BalaJugador>();
 
         timer = changeTime;
     }
@@ -110,25 +115,21 @@ public class EnemyNavigator : MonoBehaviour
     }
 
 
-    /*
 
-        void Disparar()
-        {
-            Vector3 objetivo = player.transform.position
-                + Vector3.up;
 
-            Vector3 direccion =
-                objetivo - RocketSpawnPoint.position;
+    void Disparar()
+    {
+        animator.SetTrigger("Shoot");
 
-            Instantiate(
-                rocket,
-                RocketSpawnPoint.position,
-                Quaternion.LookRotation(direccion)
-            );
+        Vector3 objetivo = player.transform.position + Vector3.up;
 
-            animator.SetTrigger("Shoot");
-        }
-    */
+        Vector3 direccion = objetivo - RocketSpawnPoint.position;
+
+        Instantiate(bala, RocketSpawnPoint.position, Quaternion.LookRotation(direccion));
+
+
+    }
+
 
     void Atacar()
     {

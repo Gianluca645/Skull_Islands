@@ -6,6 +6,9 @@ TagManager:
   tags:
   - Ground
   - CinemachineTarget
+  - BalaJugador
+  - Enemy
+  - Bot
   layers:
   - Default
   - TransparentFX

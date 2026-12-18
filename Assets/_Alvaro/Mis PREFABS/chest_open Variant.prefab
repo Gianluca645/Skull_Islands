@@ -277,6 +277,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe0b0625509a8434e8f66d97ca8613be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ConstantFloater
-  amplitude: 2
+  amplitude: 0.2
   frecuency: 2
-  speed: 2
+  speed: 40
