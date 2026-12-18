@@ -1,0 +1,6 @@
+Doblón de oro — Skull Islands
+FBX de una moneda vertical, con calavera en una cara y rosa de los vientos en la otra.
+Pivote centrado. Diámetro aproximado: 0,31 unidades. Escala ajustable.
+Textura de color incluida en el FBX y en Textures/Doblon_Albedo.png.
+Si Unity no importa el material, crea uno URP/Lit, asigna Doblon_Albedo.png a Base Map, color blanco, Metallic 0.7 y Smoothness 0.65.
+Modelo validado reimportando el FBX en Blender; no probado en Unity.

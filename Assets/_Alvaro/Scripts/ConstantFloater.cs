@@ -10,6 +10,9 @@ public class ConstantFloater : MonoBehaviour
     [SerializeField]
     float frecuency = 2f;
 
+    [SerializeField]
+    float speed = 2f;
+
     Vector3 startPos;
 
 
@@ -25,6 +28,7 @@ public class ConstantFloater : MonoBehaviour
 
         float newY = startPos.y + Mathf.Sin(Time.time * frecuency) * amplitude;
         transform.localPosition = new Vector3(startPos.x, newY, startPos.z);
+        transform.Rotate(0, 0, speed * Time.deltaTime);
 
     }
 

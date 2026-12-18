@@ -1,12 +1,13 @@
 using UnityEngine;
 using UnityEngine.AI;
+using StarterAssets;
 
 public class EnemyNavigator : MonoBehaviour
 {
     NavMeshAgent agent;
-    PlayerImputController player;
-
-    [SerializeField] Animator animator;
+    FirstPersonController player;
+    [SerializeField]
+    Animator animator;
 
     // Movimiento aleatorio
     public float changeTime = 4f;
@@ -17,8 +18,8 @@ public class EnemyNavigator : MonoBehaviour
     public float attackRange = 5f;
 
     // Disparos
-    public GameObject rocket;
-    public Transform RocketSpawnPoint;
+    //public GameObject rocket;
+    //public Transform RocketSpawnPoint;
     public float fireRate = 2f;
 
     private float timer;
@@ -27,10 +28,12 @@ public class EnemyNavigator : MonoBehaviour
 
 
 
+
+
     void Start()
     {
         agent = GetComponent<NavMeshAgent>();
-        player = FindAnyObjectByType<PlayerImputController>();
+        player = FindAnyObjectByType<FirstPersonController>();
         animator = GetComponentInChildren<Animator>();
 
         timer = changeTime;
@@ -38,6 +41,9 @@ public class EnemyNavigator : MonoBehaviour
 
     void Update()
     {
+
+        if (agent == null || !agent.isOnNavMesh)
+            return;
 
         fireTimer += Time.deltaTime;
 
@@ -98,12 +104,31 @@ public class EnemyNavigator : MonoBehaviour
     {
         agent.isStopped = false;
         agent.SetDestination(player.transform.position);
+        animator.SetBool("IsWalking", true);
 
         timer = changeTime;
     }
 
 
+    /*
 
+        void Disparar()
+        {
+            Vector3 objetivo = player.transform.position
+                + Vector3.up;
+
+            Vector3 direccion =
+                objetivo - RocketSpawnPoint.position;
+
+            Instantiate(
+                rocket,
+                RocketSpawnPoint.position,
+                Quaternion.LookRotation(direccion)
+            );
+
+            animator.SetTrigger("Shoot");
+        }
+    */
 
     void Atacar()
     {
@@ -117,28 +142,6 @@ public class EnemyNavigator : MonoBehaviour
             //Disparar();
         }
     }
-
-
-
-
-    /*void Disparar()
-     {
-         Vector3 objetivo = player.transform.position
-             + Vector3.up;
-
-         Vector3 direccion =
-             objetivo - RocketSpawnPoint.position;
-
-         Instantiate(
-             rocket,
-             RocketSpawnPoint.position,
-             Quaternion.LookRotation(direccion)
-         );
-
-         animator.SetTrigger("Shoot");
-     }*/
-
-
 
 
 
