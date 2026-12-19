@@ -1,0 +1,19 @@
+CRISTAL DE ALMAS - Skull Islands
+Recompensa low poly de los esqueletos pequeños.
+
+1. Descomprime el ZIP. Copia la carpeta Assets/SkullIslandsProps dentro
+   de Assets en el proyecto Unity (manteniendo las carpetas).
+2. Espera a que Unity termine de importar. Busca Cristal_de_Almas.prefab.
+3. Si no se ve la malla, ejecuta Tools > Skull Islands > Preparar Cristal de Almas.
+4. Arrastra el prefab al campo Doblon de EnemyHealth en el prefab del
+   esqueleto pequeño. Tu Instantiate existente puede crear este cristal.
+5. Configura el mismo Tag y lógica de recogida que tus otros drops.
+   No asignamos un Tag desconocido para no romper la importación.
+
+Incluye BoxCollider Trigger, Rigidbody cinemático, material morado emisivo,
+rotación en Y y flotación suave (script CristalDeAlmasFlotante).
+No añadas ConstantFloater a la vez; los dos scripts modificarían la posición.
+Para halo luminoso activa Bloom en un Volume de URP, si lo deseas.
+El tamaño aproximado es 0.6 metros; puedes cambiar la escala del prefab.
+Se incluye el FBX, textura PNG y fuente .blend editable.
+Vista_Previa.png es un render en Blender; prueba final en tu proyecto Unity.

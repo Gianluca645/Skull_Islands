@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 56790dda6b9b4ea391569789e59ed616
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable:
+  - first:
+      43: 4300000
+    second: Ballesta
+  externalObjects: {}
+  materials:
+    materialImportMode: 0
+  meshes:
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    fileIdsGeneration: 1
+    useFileScale: 1
+  animationType: 0
+  importAnimation: 0
