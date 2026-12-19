@@ -55,6 +55,7 @@ public class EnemySpawn : MonoBehaviour
 
     public GameObject Enemy;
     public Transform EnemySpawnPoint;
+    public ZonaCombate Zona; //(ZonaHorda, ZonaBoss): solo saca enemigos si el jugador está dentro
 
     [SerializeField]
     float SpawnRate = 10f;
@@ -73,6 +74,9 @@ public class EnemySpawn : MonoBehaviour
 
             if (player == null)
                 yield break;
+
+            if (Zona != null && !Zona.jugadorDentro) // Jugador fuera de la zona: no sale enemigo
+                continue;
 
             if (Enemy == null || EnemySpawnPoint == null)
             {

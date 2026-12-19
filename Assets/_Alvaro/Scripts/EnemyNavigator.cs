@@ -128,7 +128,8 @@ public class EnemyNavigator : MonoBehaviour
 
         Vector3 direccion = objetivo - RocketSpawnPoint.position;
 
-        Instantiate(bala, RocketSpawnPoint.position, Quaternion.LookRotation(direccion));
+        BalaJugador nuevaBala = Instantiate(bala, RocketSpawnPoint.position, Quaternion.LookRotation(direccion));
+        nuevaBala.esDelEnemigo = true; // para que no haga daño a otros enemigos
 
 
     }
