@@ -6845,11 +6845,6 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 8393102480229149325, guid: f6eccc183daa659438610efe1c63012a, type: 3}
---- !u!20 &306324262 stripped
-Camera:
-  m_CorrespondingSourceObject: {fileID: 6212814356024426207, guid: 810e9f43d32ee46ed8129b283bd4cb33, type: 3}
-  m_PrefabInstance: {fileID: 324748425}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &307683889
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7607,16 +7602,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 5041924297432219730, guid: 810e9f43d32ee46ed8129b283bd4cb33, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1665671604}
-    - targetCorrespondingSourceObject: {fileID: 5041924297432219730, guid: 810e9f43d32ee46ed8129b283bd4cb33, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1665671603}
-    - targetCorrespondingSourceObject: {fileID: 5041924297432219730, guid: 810e9f43d32ee46ed8129b283bd4cb33, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1665671613}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 810e9f43d32ee46ed8129b283bd4cb33, type: 3}
 --- !u!1 &325130476 stripped
 GameObject:
@@ -43709,59 +43695,28 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 8393102480229149325, guid: f6eccc183daa659438610efe1c63012a, type: 3}
---- !u!1 &1665671594 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5041924297432219730, guid: 810e9f43d32ee46ed8129b283bd4cb33, type: 3}
+--- !u!114 &1665671603 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6746307934828791768, guid: 810e9f43d32ee46ed8129b283bd4cb33, type: 3}
   m_PrefabInstance: {fileID: 324748425}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1665671603
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1665671594}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8408999ca1d5c45c28ca63e1b35e78d7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerWallet
-  _coins: 5000
---- !u!114 &1665671604
+--- !u!114 &1665671604 stripped
 MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
+  m_CorrespondingSourceObject: {fileID: 1226292562834952515, guid: 810e9f43d32ee46ed8129b283bd4cb33, type: 3}
+  m_PrefabInstance: {fileID: 324748425}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1665671594}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 6121f52fb070d4683b94def0da2bbfb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShopInteractor
-  _playerCamera: {fileID: 306324262}
-  _interactionDistance: 3
---- !u!114 &1665671613
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1665671594}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 98934cd122be84b04b430ca1b7445326, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerUpgrades
-  _damageLevel: 0
-  _fireRateLevel: 0
-  _armorLevel: 0
-  _ammoLevel: 0
-  _maxLevel: 5
-  _damageIncrease: 0.2
-  _fireRateIncrease: 0.15
-  _armorIncrease: 0.1
-  _ammoIncrease: 5
 --- !u!1 &1668249703 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8289765973601778053, guid: f6eccc183daa659438610efe1c63012a, type: 3}
