@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 34653a03095148d9a6c8df78a9dc1601
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable:
+  - first:
+      43: 4300000
+    second: Corona_Real
+  externalObjects: {}
+  materials:
+    materialImportMode: 0
+  meshes:
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    fileIdsGeneration: 1
+    useFileScale: 1
+  animationType: 0
+  importAnimation: 0

@@ -1,0 +1,9 @@
+CORONA REAL — Skull Islands
+Modelo original low poly para Unity 6.
+1. Descomprime y copia la carpeta Assets/SkullIslandsProps dentro de Assets (conserva los .meta).
+2. Espera a que termine la importación. Abre Assets/SkullIslandsProps/Corona_Real.
+3. Arrastra Corona_Real.prefab a la escena. El FBX y la textura están en la misma carpeta.
+4. Si Unity no resuelve la malla: Tools > Skull Islands > Preparar Corona Real.
+5. Usa el prefab como recompensa del jefe. Incluye BoxCollider trigger y Rigidbody cinemático, sin gravedad. Asigna tu tag de recogida y tu script ConstantFloater o GoldPicker según tu sistema. Si quieres usarla como accesorio en la cabeza, elimina el collider y Rigidbody y ajusta la escala.
+
+Los archivos de Fuente_Blender son opcionales; no los copies a Assets. Previsualización renderizada en Blender. FBX exportado y verificado en Blender; prefab preparado para Unity 6 URP, no probado en el editor de Unity.
