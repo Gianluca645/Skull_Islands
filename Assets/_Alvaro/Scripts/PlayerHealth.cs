@@ -4,9 +4,7 @@ using UnityEngine.UI;
 
 public class PlayerHealth : MonoBehaviour
 {
-
-    [SerializeField]
-    Slider slider;
+    [SerializeField] Slider slider;
 
     LevelController levelController;
 
@@ -14,52 +12,86 @@ public class PlayerHealth : MonoBehaviour
 
     [SerializeField] float maxHealth = 100f;
     [SerializeField] float damage;
+
     private float currentHealth;
 
+    // MEJORA: referencia a las mejoras del jugador
+    private PlayerUpgrades _upgrades;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    // MEJORA: consultar la vida desde otros scripts
+    public float CurrentHealth => currentHealth;
+    public float MaxHealth => maxHealth;
+
+    // MEJORA: comprobar si podemos curarnos
+    public bool CanHeal =>
+        currentHealth > 0 && currentHealth < maxHealth;
+
     void Start()
     {
         levelController = FindAnyObjectByType<LevelController>();
 
+        _upgrades = GetComponentInParent<PlayerUpgrades>();
+
         currentHealth = maxHealth;
-        slider.maxValue = maxHealth;
+
+        if (slider != null)
+            slider.maxValue = maxHealth;
 
         updateLiveBar();
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-
-        updateLiveBar();
-
     }
 
     void updateLiveBar()
     {
-
-        slider.value = currentHealth;
-
+        if (slider != null)
+            slider.value = currentHealth;
     }
-
-
 
     public void TakeDamage(float damage)
     {
-        currentHealth -= damage;
+        if (currentHealth <= 0 || damage <= 0)
+            return;
+
+        // MEJORA: obtener el porcentaje de defensa
+        float defense = 0f;
+
+        if (_upgrades != null)
+        {
+            defense = _upgrades.Defense;
+        }
+
+        // MEJORA: aplicar la reducción de daño
+        float finalDamage = damage * (1f - defense);
+
+        currentHealth -= finalDamage;
 
         currentHealth = Mathf.Clamp(currentHealth, 0, maxHealth);
 
         updateLiveBar();
 
+        Debug.Log("Daño recibido: " + finalDamage);
+
         if (currentHealth <= 0)
         {
             Debug.Log("Jugador muerto");
-            //REINICIO NIVEL
-        }
 
+            // REINICIO NIVEL
+        }
     }
 
+    // MEJORA: recuperar vida mediante botiquines
+    public bool TryHeal(float amount)
+    {
+        if (!CanHeal || amount <= 0)
+            return false;
 
+        currentHealth += amount;
+
+        currentHealth = Mathf.Clamp(currentHealth, 0, maxHealth);
+
+        updateLiveBar();
+
+        Debug.Log("Vida actual: " + currentHealth);
+
+        return true;
+    }
 }
