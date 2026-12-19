@@ -26,33 +26,60 @@ public class BalaJugador : MonoBehaviour
         Destroy(this.gameObject, _lifeTime);       // se rompe sola a los 3 segundos
     }
 
+
+
+
     void OnTriggerEnter(Collider other)
     {
+        // Impacto contra un enemigo
         if (other.CompareTag("Enemy"))
         {
             if (JugadorFueraDeLaZonaDe(other.transform.position))
             {
-                Destroy(this.gameObject);          // la bala se rompe y no hace daño
+                Destroy(gameObject);
                 return;
             }
 
-            EnemyHealth vida = other.GetComponentInParent<EnemyHealth>();   // esto es por si el collider está en un hijo
-            if (vida) vida.TakeDamage(_damage);
-            Destroy(this.gameObject);
+            EnemyHealth vida = other.GetComponentInParent<EnemyHealth>();
+
+            if (vida != null)
+                vida.TakeDamage(_damage);
+
+            Destroy(gameObject);
         }
-        else if (!other.CompareTag("Player") && !other.isTrigger)
+
+        // Impacto contra el jugador
+        else if (other.CompareTag("Player"))
         {
-            Destroy(this.gameObject);              // choca con cualquier otra cosa y se rompe
+            PlayerHealth vida = other.GetComponentInParent<PlayerHealth>();
+
+            if (vida != null)
+                vida.TakeDamage(_damage);
+
+            Destroy(gameObject);
         }
 
-
-        if (other.CompareTag("Bot"))
+        // Impacto contra un personaje amistoso
+        else if (other.CompareTag("Bot"))
         {
-            BotController botController = other.GetComponentInParent<BotController>();
-            botController.Huir();
+            BotController botController =
+                other.GetComponentInParent<BotController>();
+
+            if (botController != null)
+                botController.Huir();
+
+            Destroy(gameObject);
         }
 
+        // Impacto contra paredes, suelo, árboles, etc.
+        else if (!other.isTrigger)
+        {
+            Destroy(gameObject);
+        }
     }
+
+
+
 
     // true si el enemigo está dentro de alguna zona de pelea y el jugador NO está dentro de esa zona
     private bool JugadorFueraDeLaZonaDe(Vector3 posicionEnemigo)

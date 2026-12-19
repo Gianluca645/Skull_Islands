@@ -1,3 +1,4 @@
+using StarterAssets;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -21,6 +22,8 @@ public class EnemyHealth : MonoBehaviour
     Slider slider;
     Animator animator;
 
+    private bool muerto = false;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -41,35 +44,47 @@ public class EnemyHealth : MonoBehaviour
 
     public void TakeDamage(float damage)
     {
-        health = health - damage;
+        // Si ya está muerto, ignorar los disparos
+        if (muerto)
+        {
+            return;
+
+        }
+
+        health = Mathf.Max(0, health - damage);
 
         barController.UpdateBar(health);
 
-        Instantiate(bloodParticles, transform.position + Vector3.up, Quaternion.identity);
-        Destroy(bloodParticles, 2f);
+        // Generar partículas de sangre
+        GameObject sangre = Instantiate(
+            bloodParticles,
+            transform.position + Vector3.up,
+            Quaternion.identity
+        );
+
+        Destroy(sangre, 2f);
 
         if (health <= 0)
         {
+            muerto = true;
 
-            Instantiate(doblon, transform.position + Vector3.up, doblon.transform.rotation);
+            // Generar recompensa una única vez
+            Instantiate(doblon, transform.position + Vector3.up,
+                doblon.transform.rotation);
 
-
-            // Detener el movimiento y los ataques
+            // Detener movimiento y ataques
             GetComponent<EnemyNavigator>().enabled = false;
             GetComponent<UnityEngine.AI.NavMeshAgent>().isStopped = true;
 
-
-
+            // Animación de muerte
             animator.SetBool("IsWalking", false);
             animator.SetBool("Die", true);
 
-            //Porque doblon es hijo de enemy, si destruyo enemy destruyo doblon
-            Destroy(this.gameObject, 5f);
-
-
-
+            // Destruir enemigo después de la animación
+            Destroy(gameObject, 5f);
         }
     }
+
 
 
 }

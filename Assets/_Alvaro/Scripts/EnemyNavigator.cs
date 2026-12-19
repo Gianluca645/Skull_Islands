@@ -20,7 +20,7 @@ public class EnemyNavigator : MonoBehaviour
     // Disparos
     //public GameObject rocket;
     //public Transform RocketSpawnPoint;
-    public float fireRate = 2f;
+    public float fireRate = 4f;
 
     private float timer;
     private float fireTimer;
@@ -34,14 +34,17 @@ public class EnemyNavigator : MonoBehaviour
 
 
 
+
+
     void Start()
     {
         agent = GetComponent<NavMeshAgent>();
+
         player = FindAnyObjectByType<FirstPersonController>();
         animator = GetComponentInChildren<Animator>();
-        bala = FindAnyObjectByType<BalaJugador>();
-
         timer = changeTime;
+
+        agent.stoppingDistance = attackRange - 0.5f;
     }
 
     void Update()
@@ -140,10 +143,9 @@ public class EnemyNavigator : MonoBehaviour
         if (fireTimer >= fireRate)
         {
             fireTimer = 0f;
-            //Disparar();
+            Disparar();
         }
     }
-
 
 
     void MirarAlJugador()
