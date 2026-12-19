@@ -153,6 +153,12 @@ public class BotController : MonoBehaviour
     private float timer;
     private bool playerDetected = false;
 
+    bool run = false;
+
+    [SerializeField]
+    float runSpeed = 8f;
+
+
 
     void Start()
     {
@@ -210,6 +216,9 @@ public class BotController : MonoBehaviour
             timer = 0f;
             MoveRandomly();
         }
+
+        if (run)
+            return;
     }
 
 
@@ -266,6 +275,9 @@ public class BotController : MonoBehaviour
         // Saludar
         animator.ResetTrigger("Hello");
         animator.SetTrigger("Hello");
+
+
+
     }
 
 
@@ -311,5 +323,45 @@ public class BotController : MonoBehaviour
             );
         }
     }
+
+    public void Huir()
+    {
+        if (player == null)
+        {
+            player = FindAnyObjectByType<FirstPersonController>();
+        }
+
+        if (player == null || agent == null || !agent.isOnNavMesh)
+            return;
+
+        run = true;
+        playerDetected = false;
+
+        agent.isStopped = false;
+        agent.updateRotation = true;
+        agent.speed = runSpeed;
+
+        animator.ResetTrigger("Hello");
+        animator.SetBool("IsWalking", false);
+        animator.SetBool("run", true);
+
+        // Dirección contraria al jugador
+        Vector3 directionRun = transform.position - player.transform.position;
+
+        directionRun.y = 0;
+        directionRun.Normalize();
+
+        // Calcular destino de huida
+        Vector3 target = transform.position + directionRun * 15f;
+
+        if (NavMesh.SamplePosition(target, out NavMeshHit hit, 3f, agent.areaMask))
+        {
+            agent.SetDestination(hit.position);
+        }
+    }
+
+
+
+
 }
 

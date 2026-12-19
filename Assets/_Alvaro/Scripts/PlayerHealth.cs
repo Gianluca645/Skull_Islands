@@ -13,7 +13,7 @@ public class PlayerHealth : MonoBehaviour
     [SerializeField] GameObject bloodParticles;
 
     [SerializeField] float maxHealth = 100f;
-    [SerializeField] float damage = 20f;
+    [SerializeField] float damage;
     private float currentHealth;
 
 
@@ -45,7 +45,7 @@ public class PlayerHealth : MonoBehaviour
 
 
 
-    public void TakeDamage()
+    public void TakeDamage(float damage)
     {
         currentHealth -= damage;
 
@@ -59,15 +59,6 @@ public class PlayerHealth : MonoBehaviour
             //REINICIO NIVEL
         }
 
-    }
-
-    void OnTriggerEnter(Collider other)
-    {
-        if (other.CompareTag("Rocket"))
-        {
-            TakeDamage();
-            Destroy(other.gameObject);
-        }
     }
 
 

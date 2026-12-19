@@ -20,10 +20,16 @@ public class EnemyNavigator : MonoBehaviour
     // Disparos
     //public GameObject rocket;
     //public Transform RocketSpawnPoint;
-    public float fireRate = 2f;
+    public float fireRate = 4f;
 
     private float timer;
     private float fireTimer;
+
+
+    [SerializeField] BalaJugador bala;
+    [SerializeField] public Transform RocketSpawnPoint;
+
+
 
 
 
@@ -33,10 +39,12 @@ public class EnemyNavigator : MonoBehaviour
     void Start()
     {
         agent = GetComponent<NavMeshAgent>();
+
         player = FindAnyObjectByType<FirstPersonController>();
         animator = GetComponentInChildren<Animator>();
-
         timer = changeTime;
+
+        agent.stoppingDistance = attackRange - 0.5f;
     }
 
     void Update()
@@ -110,25 +118,21 @@ public class EnemyNavigator : MonoBehaviour
     }
 
 
-    /*
 
-        void Disparar()
-        {
-            Vector3 objetivo = player.transform.position
-                + Vector3.up;
 
-            Vector3 direccion =
-                objetivo - RocketSpawnPoint.position;
+    void Disparar()
+    {
+        animator.SetTrigger("Shoot");
 
-            Instantiate(
-                rocket,
-                RocketSpawnPoint.position,
-                Quaternion.LookRotation(direccion)
-            );
+        Vector3 objetivo = player.transform.position + Vector3.up;
 
-            animator.SetTrigger("Shoot");
-        }
-    */
+        Vector3 direccion = objetivo - RocketSpawnPoint.position;
+
+        Instantiate(bala, RocketSpawnPoint.position, Quaternion.LookRotation(direccion));
+
+
+    }
+
 
     void Atacar()
     {
@@ -139,10 +143,9 @@ public class EnemyNavigator : MonoBehaviour
         if (fireTimer >= fireRate)
         {
             fireTimer = 0f;
-            //Disparar();
+            Disparar();
         }
     }
-
 
 
     void MirarAlJugador()
