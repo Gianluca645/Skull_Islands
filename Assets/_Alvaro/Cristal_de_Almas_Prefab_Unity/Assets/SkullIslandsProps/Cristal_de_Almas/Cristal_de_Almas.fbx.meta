@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: dc737e623ae24dfd8600241439744724
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable:
+  - first:
+      43: 4300000
+    second: Cristal_de_Almas
+  externalObjects: {}
+  materials:
+    materialImportMode: 0
+  meshes:
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    fileIdsGeneration: 1
+    useFileScale: 1
+  animationType: 0
+  importAnimation: 0
