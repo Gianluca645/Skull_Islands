@@ -27064,32 +27064,6 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 8393102480229149325, guid: f6eccc183daa659438610efe1c63012a, type: 3}
---- !u!1 &1008600939 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5057085578232046505, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
-  m_PrefabInstance: {fileID: 1685581710}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1008600942
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1008600939}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 580846849f0b3442e85351107ae35065, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ShopItem
-  _itemName: "Munici\xF3n m\xE1xima"
-  _itemType: 4
-  _price: 100
-  _repeatable: 1
-  _priceIncrease: 50
-  _healAmount: 50
-  _onPurchase:
-    m_PersistentCalls:
-      m_Calls: []
 --- !u!1001 &1009475889
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -28609,7 +28583,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6896114081496154592, guid: 80ba057c6f09f7949b9d414b20ba3832, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -27.643528
+      value: -33.32
       objectReference: {fileID: 0}
     - target: {fileID: 6896114081496154592, guid: 80ba057c6f09f7949b9d414b20ba3832, type: 3}
       propertyPath: m_LocalRotation.w
@@ -29088,32 +29062,6 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 8393102480229149325, guid: f6eccc183daa659438610efe1c63012a, type: 3}
---- !u!1 &1087219142 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 198252077479638497, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
-  m_PrefabInstance: {fileID: 1685581710}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1087219145
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1087219142}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 580846849f0b3442e85351107ae35065, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ShopItem
-  _itemName: Armadura
-  _itemType: 3
-  _price: 100
-  _repeatable: 1
-  _priceIncrease: 50
-  _healAmount: 50
-  _onPurchase:
-    m_PersistentCalls:
-      m_Calls: []
 --- !u!1 &1089034486 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -1253103828578495764, guid: f6eccc183daa659438610efe1c63012a, type: 3}
@@ -44200,124 +44148,6 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 8393102480229149325, guid: f6eccc183daa659438610efe1c63012a, type: 3}
---- !u!1001 &1685581710
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 198252077479638497, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
-      propertyPath: m_Name
-      value: Mejora_armadura
-      objectReference: {fileID: 0}
-    - target: {fileID: 1838225811226316712, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -114.1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1838225811226316712, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -6.72
-      objectReference: {fileID: 0}
-    - target: {fileID: 1838225811226316712, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -24.61
-      objectReference: {fileID: 0}
-    - target: {fileID: 1838225811226316712, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.70155275
-      objectReference: {fileID: 0}
-    - target: {fileID: 1838225811226316712, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1838225811226316712, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0.7126175
-      objectReference: {fileID: 0}
-    - target: {fileID: 1838225811226316712, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1838225811226316712, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1838225811226316712, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: -90.897
-      objectReference: {fileID: 0}
-    - target: {fileID: 1838225811226316712, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2418910719828974361, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
-      propertyPath: m_Name
-      value: Botiquin
-      objectReference: {fileID: 0}
-    - target: {fileID: 4055303920818269472, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
-      propertyPath: m_Name
-      value: Mejora_cadencia
-      objectReference: {fileID: 0}
-    - target: {fileID: 5057085578232046505, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
-      propertyPath: m_Name
-      value: Mejora_municion
-      objectReference: {fileID: 0}
-    - target: {fileID: 5364578008432697363, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
-      propertyPath: m_Name
-      value: Tienda
-      objectReference: {fileID: 0}
-    - target: {fileID: 7990689795394550363, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
-      propertyPath: m_Name
-      value: "Mejora_Da\xF1o"
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 7990689795394550363, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1685581712}
-    - targetCorrespondingSourceObject: {fileID: 4055303920818269472, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1898614072}
-    - targetCorrespondingSourceObject: {fileID: 198252077479638497, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1087219145}
-    - targetCorrespondingSourceObject: {fileID: 5057085578232046505, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1008600942}
-    - targetCorrespondingSourceObject: {fileID: 2418910719828974361, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1814514148}
-  m_SourcePrefab: {fileID: 100100000, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
---- !u!1 &1685581711 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7990689795394550363, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
-  m_PrefabInstance: {fileID: 1685581710}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1685581712
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1685581711}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 580846849f0b3442e85351107ae35065, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ShopItem
-  _itemName: "Mejora de da\xF1o"
-  _itemType: 1
-  _price: 100
-  _repeatable: 1
-  _priceIncrease: 150
-  _healAmount: 50
-  _onPurchase:
-    m_PersistentCalls:
-      m_Calls: []
 --- !u!1 &1687046731 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5562690808868267227, guid: 494b9746f904893418afad8abeb4f84c, type: 3}
@@ -47549,32 +47379,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3472e9e6b9f3e40dc8113a97fd69dc21, type: 3}
---- !u!1 &1814514145 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2418910719828974361, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
-  m_PrefabInstance: {fileID: 1685581710}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1814514148
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1814514145}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 580846849f0b3442e85351107ae35065, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ShopItem
-  _itemName: Medkit
-  _itemType: 5
-  _price: 100
-  _repeatable: 1
-  _priceIncrease: 50
-  _healAmount: 50
-  _onPurchase:
-    m_PersistentCalls:
-      m_Calls: []
 --- !u!1 &1815766518
 GameObject:
   m_ObjectHideFlags: 0
@@ -49475,32 +49279,6 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 8393102480229149325, guid: f6eccc183daa659438610efe1c63012a, type: 3}
---- !u!1 &1898614070 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4055303920818269472, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
-  m_PrefabInstance: {fileID: 1685581710}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1898614072
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1898614070}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 580846849f0b3442e85351107ae35065, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ShopItem
-  _itemName: Mejora Cadencia
-  _itemType: 2
-  _price: 100
-  _repeatable: 1
-  _priceIncrease: 50
-  _healAmount: 50
-  _onPurchase:
-    m_PersistentCalls:
-      m_Calls: []
 --- !u!1 &1899894892 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3446306493145275241, guid: c4573e5d57bf942429cd238235a2dd72, type: 3}
@@ -56302,6 +56080,63 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 569f07c2fac344601b703ec547b3a82c, type: 3}
+--- !u!1001 &2674464206658972394
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 225009303423537544, guid: e442483c5ff4e4885a14d0952f946e8d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -114.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 225009303423537544, guid: e442483c5ff4e4885a14d0952f946e8d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -6.72
+      objectReference: {fileID: 0}
+    - target: {fileID: 225009303423537544, guid: e442483c5ff4e4885a14d0952f946e8d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -24.61
+      objectReference: {fileID: 0}
+    - target: {fileID: 225009303423537544, guid: e442483c5ff4e4885a14d0952f946e8d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.70155275
+      objectReference: {fileID: 0}
+    - target: {fileID: 225009303423537544, guid: e442483c5ff4e4885a14d0952f946e8d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 225009303423537544, guid: e442483c5ff4e4885a14d0952f946e8d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.7126175
+      objectReference: {fileID: 0}
+    - target: {fileID: 225009303423537544, guid: e442483c5ff4e4885a14d0952f946e8d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 225009303423537544, guid: e442483c5ff4e4885a14d0952f946e8d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 225009303423537544, guid: e442483c5ff4e4885a14d0952f946e8d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -90.897
+      objectReference: {fileID: 0}
+    - target: {fileID: 225009303423537544, guid: e442483c5ff4e4885a14d0952f946e8d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5831909869341277747, guid: e442483c5ff4e4885a14d0952f946e8d, type: 3}
+      propertyPath: m_Name
+      value: Tienda
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e442483c5ff4e4885a14d0952f946e8d, type: 3}
 --- !u!1001 &7214398806384901313
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -56491,7 +56326,7 @@ SceneRoots:
   - {fileID: 1339334433}
   - {fileID: 533171396}
   - {fileID: 1062273854}
-  - {fileID: 1685581710}
+  - {fileID: 2674464206658972394}
   - {fileID: 1129362228}
   - {fileID: 351984876}
   - {fileID: 324748425}
