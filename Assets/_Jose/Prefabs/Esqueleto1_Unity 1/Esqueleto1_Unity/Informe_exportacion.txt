@@ -1,0 +1,22 @@
+PAQUETE UNITY — Esqueleto1
+Origen: Esqueleto1.blend.
+Descomprime la carpeta dentro de Assets. Mantén juntos FBX y Textures.
+En Rig selecciona Humanoid y Create From This Model, revisa Configure. Generic es otra posibilidad.
+En Materials, importa materiales y para URP usa Universal Render Pipeline/Lit.
+Los valores originales de color lineal, metal y rugosidad se guardan en Materials/Materiales.json; Unity puede requerir ajustar el metallic y smoothness (1-rugosidad) tras importar.
+Asigna Mini Simple Characters_texture.png al Base Map de los dos materiales originales si la textura no se vincula automáticamente.
+
+Mallas: 4; huesos: 28; todos los vértices tienen peso de deformación.
+No contiene clips de animación: no estaban en el .blend original.
+Comprobado al reimportar el FBX en Blender; todas las mallas siguen el rig. No se ha probado en Unity.
+No se han modificado los archivos .blend originales.
+
+MALLAS EXPORTADAS:
+body_torso
+body_head
+body_legs
+body_arms
+
+MATERIALES:
+mini simple material primary — Textures/Mini Simple Characters_texture.png
+mini simple material secondary — Textures/Mini Simple Characters_texture.png
