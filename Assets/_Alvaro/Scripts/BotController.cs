@@ -1,242 +1,406 @@
-
-/*using StarterAssets;
 using UnityEngine;
 using UnityEngine.AI;
 using UnityEngine.InputSystem;
+using StarterAssets;
+using System.Collections;
 
 public class BotController : MonoBehaviour
 {
-    [SerializeField]
-    Animator animator;
+    NavMeshAgent agent;
     FirstPersonController player;
+    Animator animator;
 
-    Rigidbody rb;
-
-    [SerializeField]
-    float speed = 5f;
-
-    public NavMeshAgent agent;
-
+    // Patrullaje
     public float changeTime = 4f;
     public float moveDistance = 5f;
-
     private float timer;
+    private bool patrullando;
 
+    // Velocidades
+    public float walkSpeed = 2f;
+    public float runSpeed = 5f;
 
+    // Detección
+    public float detectionRange = 10f;
+    public float SpeakRange = 2f;
+
+    // Huida
+    public float fleeDistance = 15f;
+    public float fleeTime = 6f;
+    private float fleeTimer;
+    private bool huyendo;
+
+    // Burpee
+    private bool haciendoBurpee;
+    private bool ultimaAnimacion;
+    private bool esperandoRespuesta;
+
+    // Salto
+    public float jumpHeight = 1f;
+    public float jumpDuration = 0.8f;
+    private bool saltando;
+
+    // Menú
+    [SerializeField]
+    GameObject menuInteraccion;
 
 
     void Start()
     {
-        rb = GetComponent<Rigidbody>();
-
-        animator = GetComponentInChildren<Animator>();
         agent = GetComponent<NavMeshAgent>();
         player = FindAnyObjectByType<FirstPersonController>();
+        animator = GetComponentInChildren<Animator>();
 
-        // Configurar movimiento
-        agent.speed = speed;
+        timer = 0f;
 
-        // Evitar conflictos entre Rigidbody y NavMeshAgent
-        if (rb != null)
-        {
-            rb.isKinematic = true;
-        }
+        animator.SetBool("Run", false);
+        animator.SetBool("walk", false);
+        animator.SetBool("jump", false);
 
-        // Inicializar animaciones
-        animator.SetBool("IsWalking", false);
-        animator.SetTrigger("Hello");
-
-        timer = changeTime;
+        OcultarMenu();
     }
-
-
-
 
 
     void Update()
     {
-        if (!agent.isOnNavMesh)
+        if (player == null || agent == null || !agent.isOnNavMesh)
             return;
 
-        // Comprobar si el bot está caminando
-        bool walking = agent.velocity.sqrMagnitude > 0.05f;
+        // Mientras huye
+        if (huyendo)
+        {
+            fleeTimer -= Time.deltaTime;
 
-        animator.SetBool("IsWalking", walking);
+            animator.SetBool("walk", false);
 
-        // Cambiar dirección periódicamente
+            animator.SetBool("Run",
+                agent.velocity.sqrMagnitude > 0.05f);
+
+            if (fleeTimer <= 0f)
+            {
+                huyendo = false;
+
+                agent.ResetPath();
+
+                animator.SetBool("Run", false);
+            }
+
+            return;
+        }
+
+        // Mientras realiza el burpee
+        if (haciendoBurpee)
+        {
+            ComprobarBurpee();
+            return;
+        }
+
+        float distance = Vector3.Distance(
+            transform.position,
+            player.transform.position
+        );
+
+        // Esperar una nueva orden después del burpee
+        if (esperandoRespuesta)
+        {
+            if (distance <= SpeakRange)
+            {
+                Hablar();
+                return;
+            }
+            else if (distance <= detectionRange)
+            {
+                OcultarMenu();
+
+                agent.isStopped = true;
+
+                animator.SetBool("Run", false);
+                animator.SetBool("walk", false);
+
+                return;
+            }
+            else
+            {
+                esperandoRespuesta = false;
+            }
+        }
+
+        // Comportamiento normal
+        if (distance <= SpeakRange)
+        {
+            Hablar();
+        }
+        else if (distance <= detectionRange)
+        {
+            Perseguir();
+        }
+        else
+        {
+            Patrullar();
+        }
+    }
+
+
+    void Patrullar()
+    {
+        OcultarMenu();
+
+        if (!patrullando)
+        {
+            agent.ResetPath();
+            timer = 0f;
+            patrullando = true;
+        }
+
+        agent.isStopped = false;
+        agent.updateRotation = true;
+        agent.stoppingDistance = 0.1f;
+        agent.speed = walkSpeed;
+
         timer += Time.deltaTime;
 
         if (timer >= changeTime)
         {
             timer = 0f;
+
             MoveRandomly();
+        }
+
+        animator.SetBool("Run", false);
+
+        animator.SetBool("walk",
+            agent.velocity.sqrMagnitude > 0.05f);
+    }
+
+
+    void Perseguir()
+    {
+        OcultarMenu();
+
+        patrullando = false;
+
+        agent.isStopped = false;
+        agent.updateRotation = true;
+        agent.speed = walkSpeed;
+
+        agent.stoppingDistance =
+            Mathf.Max(0f, SpeakRange - 0.1f);
+
+        agent.SetDestination(player.transform.position);
+
+        animator.SetBool("Run", false);
+        animator.SetBool("walk", true);
+    }
+
+
+    void Hablar()
+    {
+        patrullando = false;
+
+        agent.isStopped = true;
+        agent.ResetPath();
+        agent.updateRotation = false;
+
+        MirarAlJugador();
+
+        animator.SetBool("Run", false);
+        animator.SetBool("walk", false);
+
+        if (menuInteraccion == null)
+            return;
+
+        menuInteraccion.SetActive(true);
+
+        if (Keyboard.current == null)
+            return;
+
+        // Pulsar 1 para hacer el burpee
+        if (Keyboard.current.digit1Key.wasPressedThisFrame)
+        {
+            HazBurpee();
+        }
+
+        // Pulsar 2 para que se vaya
+        else if (Keyboard.current.digit2Key.wasPressedThisFrame)
+        {
+            Huir();
         }
     }
 
-    void MoveRandomly()
+
+    public void HazBurpee()
     {
-        Vector2 direction = Random.insideUnitCircle.normalized;
+        if (haciendoBurpee || huyendo)
+            return;
 
-        Vector3 target = transform.position +
-            new Vector3(direction.x, 0, direction.y) * moveDistance;
+        haciendoBurpee = true;
+        ultimaAnimacion = false;
+        esperandoRespuesta = false;
 
-        NavMeshHit hit;
+        agent.isStopped = true;
+        agent.ResetPath();
 
-        if (NavMesh.SamplePosition(
-            target,
-            out hit,
-            3f,
-            agent.areaMask))
+        OcultarMenu();
+
+        animator.SetBool("Run", false);
+        animator.SetBool("walk", false);
+        animator.SetBool("jump", true);
+    }
+
+
+    void ComprobarBurpee()
+    {
+        AnimatorStateInfo estado =
+            animator.GetCurrentAnimatorStateInfo(0);
+
+        // Desactivar jump para evitar que se repita
+        if (estado.shortNameHash ==
+            Animator.StringToHash("jump"))
         {
-            NavMeshPath path = new NavMeshPath();
+            animator.SetBool("jump", false);
+        }
 
-            if (agent.CalculatePath(hit.position, path) &&
-                path.status == NavMeshPathStatus.PathComplete)
+        // Saltar durante la última animación
+        if (estado.shortNameHash ==
+            Animator.StringToHash("4jump") &&
+            !ultimaAnimacion)
+        {
+            ultimaAnimacion = true;
+
+            StartCoroutine(Saltar());
+        }
+
+        // Finalización del burpee
+        if (ultimaAnimacion &&
+            estado.shortNameHash ==
+            Animator.StringToHash("idle") &&
+            !saltando)
+        {
+            haciendoBurpee = false;
+            esperandoRespuesta = true;
+
+            agent.isStopped = true;
+            agent.ResetPath();
+
+            animator.SetBool("Run", false);
+            animator.SetBool("walk", false);
+        }
+    }
+
+
+    IEnumerator Saltar()
+    {
+        saltando = true;
+
+        // El NavMesh deja de controlar la posición
+        agent.updatePosition = false;
+
+        Vector3 startPos = transform.position;
+        float tiempo = 0f;
+
+        while (tiempo < jumpDuration)
+        {
+            tiempo += Time.deltaTime;
+
+            float progreso =
+                Mathf.Clamp01(tiempo / jumpDuration);
+
+            float altura =
+                Mathf.Sin(progreso * Mathf.PI) * jumpHeight;
+
+            transform.position =
+                startPos + Vector3.up * altura;
+
+            yield return null;
+        }
+
+        transform.position = startPos;
+
+        agent.nextPosition = startPos;
+        agent.updatePosition = true;
+
+        saltando = false;
+    }
+    public void Huir()
+    {
+        if (player == null || !agent.isOnNavMesh || haciendoBurpee)
+            return;
+
+        Vector3 direccion =
+            transform.position - player.transform.position;
+
+        direccion.y = 0f;
+        direccion.Normalize();
+
+        for (int angulo = -80; angulo <= 80; angulo += 20)
+        {
+            Vector3 direccionHuida =
+                Quaternion.Euler(0, angulo, 0) * direccion;
+
+            for (float distancia = fleeDistance;
+                 distancia >= 1f; distancia--)
             {
-                agent.SetDestination(hit.position);
+                Vector3 target =
+                    transform.position + direccionHuida * distancia;
+
+                if (NavMesh.SamplePosition(
+                    target, out NavMeshHit hit, 2f, agent.areaMask))
+                {
+                    NavMeshPath path = new NavMeshPath();
+
+                    if (Vector3.Dot(hit.position - transform.position,
+                        direccion) > 0.5f &&
+                        agent.CalculatePath(hit.position, path) &&
+                        path.status == NavMeshPathStatus.PathComplete &&
+                        agent.SetPath(path))
+                    {
+                        huyendo = true;
+                        esperandoRespuesta = false;
+                        patrullando = false;
+                        fleeTimer = fleeTime;
+
+                        OcultarMenu();
+
+                        agent.isStopped = false;
+                        agent.updateRotation = true;
+                        agent.speed = runSpeed;
+                        agent.stoppingDistance = 0.1f;
+
+                        animator.SetBool("walk", false);
+                        animator.SetBool("Run", true);
+
+                        return;
+                    }
+                }
             }
         }
     }
 
 
-
-
-    void OnTriggerEnter(Collider other)
-    {
-        if (other.CompareTag("Player"))
-        {
-            MirarAlJugador();
-            animator.SetTrigger("Hello");
-        }
-    }
-
-
-    void OnCollisionEnter(Collision collision)
-    {
-        if (collision.gameObject.CompareTag("Ground"))
-        {
-            Debug.Log("Sueloo");
-        }
-    }
-
     void MirarAlJugador()
     {
         Vector3 objetivo = player.transform.position;
+
         objetivo.y = transform.position.y;
-        transform.LookAt(objetivo);
-    }
-}*/
 
-
-
-using StarterAssets;
-using UnityEngine;
-using UnityEngine.AI;
-
-public class BotController : MonoBehaviour
-{
-    [SerializeField]
-    Animator animator;
-
-    FirstPersonController player;
-
-    Rigidbody rb;
-
-    [SerializeField]
-    float speed = 5f;
-
-    public NavMeshAgent agent;
-
-    public float changeTime = 4f;
-    public float moveDistance = 5f;
-
-    private float timer;
-    private bool playerDetected = false;
-
-    bool run = false;
-
-    [SerializeField]
-    float runSpeed = 8f;
-
-
-
-    void Start()
-    {
-        rb = GetComponent<Rigidbody>();
-
-        animator = GetComponentInChildren<Animator>();
-        agent = GetComponent<NavMeshAgent>();
-
-        // Configurar movimiento
-        agent.speed = speed;
-
-        // Configurar Rigidbody
-        if (rb != null)
+        if (Vector3.Distance(objetivo, transform.position) > 0.01f)
         {
-            rb.isKinematic = true;
-            rb.useGravity = false;
+            transform.LookAt(objetivo);
         }
-
-        // El movimiento lo controla el NavMeshAgent
-        animator.applyRootMotion = false;
-
-        // Inicializar animaciones
-        animator.SetBool("IsWalking", false);
-        animator.ResetTrigger("Hello");
-
-        timer = changeTime;
-    }
-
-
-    void Update()
-    {
-        if (!agent.isOnNavMesh)
-            return;
-
-        // Si el jugador está cerca
-        if (playerDetected && player != null)
-        {
-            MirarAlJugador();
-
-            animator.SetBool("IsWalking", false);
-
-            return;
-        }
-
-        // Comprobar si está caminando
-        bool walking = agent.velocity.sqrMagnitude > 0.05f;
-
-        animator.SetBool("IsWalking", walking);
-
-        // Cambiar dirección periódicamente
-        timer += Time.deltaTime;
-
-        if (timer >= changeTime)
-        {
-            timer = 0f;
-            MoveRandomly();
-        }
-
-        if (run)
-            return;
     }
 
 
     void MoveRandomly()
     {
-        Vector2 direction = Random.insideUnitCircle.normalized;
+        Vector2 direction =
+            Random.insideUnitCircle.normalized;
 
         Vector3 target = transform.position +
             new Vector3(direction.x, 0, direction.y)
             * moveDistance;
 
-        NavMeshHit hit;
-
         if (NavMesh.SamplePosition(
-            target,
-            out hit,
-            3f,
-            agent.areaMask))
+            target, out NavMeshHit hit, 3f, agent.areaMask))
         {
             NavMeshPath path = new NavMeshPath();
 
@@ -249,119 +413,11 @@ public class BotController : MonoBehaviour
     }
 
 
-    // Detectar al jugador
-    void OnTriggerEnter(Collider other)
+    void OcultarMenu()
     {
-        FirstPersonController detectedPlayer =
-            other.GetComponentInParent<FirstPersonController>();
-
-        if (detectedPlayer == null || playerDetected)
-            return;
-
-        Debug.Log("Jugador detectado");
-
-        player = detectedPlayer;
-        playerDetected = true;
-
-        // Detener al bot
-        agent.isStopped = true;
-        agent.ResetPath();
-
-        // Evitar que el agente controle el giro
-        agent.updateRotation = false;
-
-        animator.SetBool("IsWalking", false);
-
-        // Saludar
-        animator.ResetTrigger("Hello");
-        animator.SetTrigger("Hello");
-
-
-
-    }
-
-
-    // Detectar cuando el jugador se marcha
-    void OnTriggerExit(Collider other)
-    {
-        FirstPersonController detectedPlayer =
-            other.GetComponentInParent<FirstPersonController>();
-
-        if (detectedPlayer == null || detectedPlayer != player)
-            return;
-
-        Debug.Log("Jugador fuera de la zona");
-
-        playerDetected = false;
-        player = null;
-
-        // Recuperar el control del movimiento
-        agent.updateRotation = true;
-        agent.isStopped = false;
-
-        timer = changeTime;
-    }
-
-
-    // Mirar al jugador
-    void MirarAlJugador()
-    {
-        Vector3 direction =
-            player.transform.position - transform.position;
-
-        direction.y = 0;
-
-        if (direction.sqrMagnitude > 0.001f)
+        if (menuInteraccion != null)
         {
-            Quaternion targetRotation =
-                Quaternion.LookRotation(direction);
-
-            transform.rotation = Quaternion.RotateTowards(
-                transform.rotation,
-                targetRotation,
-                360f * Time.deltaTime
-            );
+            menuInteraccion.SetActive(false);
         }
     }
-
-    public void Huir()
-    {
-        if (player == null)
-        {
-            player = FindAnyObjectByType<FirstPersonController>();
-        }
-
-        if (player == null || agent == null || !agent.isOnNavMesh)
-            return;
-
-        run = true;
-        playerDetected = false;
-
-        agent.isStopped = false;
-        agent.updateRotation = true;
-        agent.speed = runSpeed;
-
-        animator.ResetTrigger("Hello");
-        animator.SetBool("IsWalking", false);
-        animator.SetBool("run", true);
-
-        // Dirección contraria al jugador
-        Vector3 directionRun = transform.position - player.transform.position;
-
-        directionRun.y = 0;
-        directionRun.Normalize();
-
-        // Calcular destino de huida
-        Vector3 target = transform.position + directionRun * 15f;
-
-        if (NavMesh.SamplePosition(target, out NavMeshHit hit, 3f, agent.areaMask))
-        {
-            agent.SetDestination(hit.position);
-        }
-    }
-
-
-
-
 }
-
