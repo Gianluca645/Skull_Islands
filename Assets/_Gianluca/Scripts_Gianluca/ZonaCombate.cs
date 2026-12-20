@@ -1,31 +1,63 @@
 using UnityEngine;
 
-
-// Sabe si el jugador está dentro ( OnTriggerEnter / OnTriggerExit)
-// y si un punto (por ejemplo, un enemigo) está dentro de la zona.
 public class ZonaCombate : MonoBehaviour
 {
     public bool jugadorDentro;
-    private Collider _zona;
+
+    private Collider[] _zonas;
+    private int collidersDentro = 0;
 
     void Awake()
     {
-        _zona = GetComponent<Collider>();
+        _zonas = GetComponents<Collider>();
+        jugadorDentro = false;
     }
 
     void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag("Player")) jugadorDentro = true;
+        if (other.CompareTag("Player"))
+        {
+            collidersDentro++;
+            jugadorDentro = true;
+        }
     }
 
     void OnTriggerExit(Collider other)
     {
-        if (other.CompareTag("Player")) jugadorDentro = false;
+        if (other.CompareTag("Player"))
+        {
+            collidersDentro = Mathf.Max(0, collidersDentro - 1);
+
+            if (collidersDentro == 0)
+            {
+                jugadorDentro = false;
+            }
+        }
     }
 
-    // Para saber si esta "este punto" está dentro de la zona o no
+    // Comprueba si un punto está dentro de cualquiera
+    // de los colliders de la zona de combate.
     public bool Contiene(Vector3 punto)
     {
-        return _zona.bounds.Contains(punto + Vector3.up);
+        Vector3 posicion = punto + Vector3.up;
+
+        foreach (Collider zona in _zonas)
+        {
+            if (!zona.enabled || !zona.isTrigger)
+                continue;
+
+            if (zona.ClosestPoint(posicion) == posicion)
+            {
+                return true;
+            }
+        }
+
+        return false;
+    }
+
+    void OnDisable()
+    {
+        collidersDentro = 0;
+        jugadorDentro = false;
     }
 }

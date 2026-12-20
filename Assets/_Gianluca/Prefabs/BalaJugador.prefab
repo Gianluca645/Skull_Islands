@@ -75,8 +75,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BalaJugador
   _speed: 40
-  _lifeTime: 3
+  _lifeTime: 5
   _damage: 25
+  esDelEnemigo: 0
 --- !u!96 &4282638039960610724
 TrailRenderer:
   serializedVersion: 4

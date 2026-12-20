@@ -1,0 +1,41 @@
+{
+  "source": "Esqueleto_Dorado(1).blend",
+  "meshes": 18,
+  "bones": 28,
+  "mesh_names": [
+    "body_torso",
+    "body_head",
+    "body_legs",
+    "body_arms",
+    "ReyEsqueleto_Corona_Cuerpo",
+    "ReyEsqueleto_Corona_Base_Oro",
+    "ReyEsqueleto_Corona_Borde_Puntas",
+    "ReyEsqueleto_Corona_Rubi_1",
+    "ReyEsqueleto_Corona_Rubi_2",
+    "ReyEsqueleto_Corona_Rubi_3",
+    "ReyEsqueleto_Capa",
+    "ReyEsqueleto_Capa_Ribete_I",
+    "ReyEsqueleto_Capa_Ribete_D",
+    "ReyEsqueleto_Capa_Ribete_Inferior",
+    "ReyEsqueleto_Capa_Cierre_I",
+    "ReyEsqueleto_Capa_Broche_I",
+    "ReyEsqueleto_Capa_Cierre_D",
+    "ReyEsqueleto_Capa_Broche_D"
+  ],
+  "excluded_hidden": [],
+  "unweighted_vertices": [],
+  "not_skinned": [],
+  "source_actions": [],
+  "materials": [
+    "Oro envejecido",
+    "Oro oscuro - detalles",
+    "ReyEsqueleto_Metal_negro",
+    "ReyEsqueleto_Ribete_oro",
+    "ReyEsqueleto_Rubi",
+    "ReyEsqueleto_Terciopelo_granate",
+    "ReyEsqueleto_Forro_burdeos"
+  ],
+  "textures": {
+    "Mini Simple Characters_texture.png": "Textures/Mini Simple Characters_texture.png"
+  }
+}

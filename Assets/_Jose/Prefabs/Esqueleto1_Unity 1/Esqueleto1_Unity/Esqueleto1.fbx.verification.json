@@ -1,0 +1,20 @@
+{
+  "rigs": 1,
+  "bones": 28,
+  "meshes": 4,
+  "skinned": 4,
+  "images": [
+    [
+      "Mini Simple Characters_texture.png",
+      [
+        256,
+        256
+      ]
+    ]
+  ],
+  "motion_tests": {
+    "Head/body_head": 0.3161290981850967,
+    "LeftFoot/body_legs": 0.05114978820354352
+  },
+  "actions": []
+}

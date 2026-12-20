@@ -6,14 +6,26 @@ using UnityEngine.InputSystem;
 
 public class DisparoJugador : MonoBehaviour
 {
-    [SerializeField] GameObject _balaPrefab;
-    [SerializeField] Transform _puntoDisparo;
-    [SerializeField] Animator _animatorArma;
-    [SerializeField] LayerMask _capasApuntables;
+    [SerializeField]
+    GameObject _balaPrefab;
 
-    [SerializeField] int _balasPorCargador = 20;
-    [SerializeField] float _tiempoRecarga = 1.5f;
-    [SerializeField] float _tiempoEntreDisparos = 0.4f;
+    [SerializeField]
+    Transform _puntoDisparo;
+
+    [SerializeField]
+    Animator _animatorArma;
+
+    [SerializeField]
+    LayerMask _capasApuntables;
+
+    [SerializeField]
+    int _balasPorCargador = 20;
+
+    [SerializeField]
+    float _tiempoRecarga = 1.5f;
+
+    [SerializeField]
+    float _tiempoEntreDisparos = 0.4f;
 
     private bool _isAttack;
     private int _balas;
@@ -27,16 +39,17 @@ public class DisparoJugador : MonoBehaviour
 
     // MEJORA: capacidad total del cargador
     public int CapacidadCargador =>
-        _balasPorCargador +
-        (_upgrades != null ? _upgrades.ExtraAmmo : 0);
+        _balasPorCargador + (_upgrades != null ? _upgrades.ExtraAmmo : 0);
 
     // MEJORA: tiempo entre disparos según la cadencia
     public float IntervaloDisparo =>
-        _tiempoEntreDisparos /
-        (_upgrades != null ? _upgrades.FireRateMultiplier : 1f);
+        _tiempoEntreDisparos / (_upgrades != null ? _upgrades.FireRateMultiplier : 1f);
 
     // MEJORA: consultar las balas actuales desde otros scripts
     public int BalasActuales => _balas;
+
+    // Consultar si el jugador está recargando
+    public bool EstaRecargando => _recargando > 0;
 
     void Start()
     {
@@ -57,8 +70,7 @@ public class DisparoJugador : MonoBehaviour
         {
             Vector3 v = _controller.velocity;
 
-            _animatorArma.SetBool("Moviendo",
-                new Vector3(v.x, 0f, v.z).magnitude > 0.1f);
+            _animatorArma.SetBool("Moviendo", new Vector3(v.x, 0f, v.z).magnitude > 0.1f);
         }
 
         // RECARGANDO, no se puede disparar hasta que acabe
@@ -79,7 +91,6 @@ public class DisparoJugador : MonoBehaviour
 
             if (_balas > 0 && _espera <= 0)
                 Fire();
-
             else if (_balas <= 0)
                 Recargar();
         }
@@ -100,21 +111,18 @@ public class DisparoJugador : MonoBehaviour
     {
         // Rayo desde el centro de la pantalla
         Ray ray = Camera.main.ScreenPointToRay(
-            new Vector3(Screen.width / 2f, Screen.height / 2f, 0f));
+            new Vector3(Screen.width / 2f, Screen.height / 2f, 0f)
+        );
 
         _objetivo = ray.GetPoint(100f);
 
-        if (Physics.Raycast(ray, out RaycastHit hit,
-                            1000, _capasApuntables))
+        if (Physics.Raycast(ray, out RaycastHit hit, 1000, _capasApuntables))
         {
             _objetivo = hit.point;
         }
 
-        BalaJugador bala = Instantiate(
-            _balaPrefab,
-            _puntoDisparo.position,
-            _puntoDisparo.rotation
-        ).GetComponent<BalaJugador>();
+        BalaJugador bala = Instantiate(_balaPrefab, _puntoDisparo.position, _puntoDisparo.rotation)
+            .GetComponent<BalaJugador>();
 
         bala.transform.LookAt(_objetivo);
 
