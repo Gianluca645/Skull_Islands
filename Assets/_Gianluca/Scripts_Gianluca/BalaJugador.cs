@@ -16,6 +16,8 @@ public class BalaJugador : MonoBehaviour
     [SerializeField]
     float _damage = 25f; // 4 disparos mata a un enemigo de 100 de vida
 
+    public bool esDelEnemigo = false;           // true = la ha disparado un enemigo
+
     private float _damageMultiplier = 1f;
 
     BotController botController;
@@ -42,6 +44,8 @@ public class BalaJugador : MonoBehaviour
         // Impacto contra un enemigo
         if (other.CompareTag("Enemy"))
         {
+            if (esDelEnemigo) return;              // así las balas de los enemigos atraviesan a los otros enemigos
+
             if (JugadorFueraDeLaZonaDe(other.transform.position))
             {
                 Destroy(gameObject);

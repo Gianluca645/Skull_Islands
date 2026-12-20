@@ -127,6 +127,59 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
+--- !u!1 &8027805328346531774
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4692469251528582218}
+  - component: {fileID: 803881365665259223}
+  m_Layer: 0
+  m_Name: Collider
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4692469251528582218
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8027805328346531774}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0, z: -0, w: 1}
+  m_LocalPosition: {x: -0.00315, y: 0.00355, z: 0.00611}
+  m_LocalScale: {x: 0.01, y: 0.01, z: 0.01}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 23682366899901610}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &803881365665259223
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8027805328346531774}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5071273, y: 0.3098595, z: 0.42076296}
+  m_Center: {x: -0.10613319, y: 0.032589436, z: 0.09644504}
 --- !u!1001 &567061584740823873
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -149,7 +202,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bab8fd76d62e9d94084670c9a0bc9140, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 16.330322
+      value: 15.704478
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bab8fd76d62e9d94084670c9a0bc9140, type: 3}
       propertyPath: m_LocalPosition.y
@@ -157,19 +210,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bab8fd76d62e9d94084670c9a0bc9140, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 18.7211
+      value: 18.635527
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bab8fd76d62e9d94084670c9a0bc9140, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 1
+      value: 0.93235624
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bab8fd76d62e9d94084670c9a0bc9140, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bab8fd76d62e9d94084670c9a0bc9140, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0
+      value: 0.361541
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bab8fd76d62e9d94084670c9a0bc9140, type: 3}
       propertyPath: m_LocalRotation.z
@@ -181,7 +234,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bab8fd76d62e9d94084670c9a0bc9140, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
+      value: 42.39
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bab8fd76d62e9d94084670c9a0bc9140, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
@@ -213,6 +266,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: bab8fd76d62e9d94084670c9a0bc9140, type: 3}
       insertIndex: -1
       addedObject: {fileID: 651364389140972846}
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: bab8fd76d62e9d94084670c9a0bc9140, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4692469251528582218}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: bab8fd76d62e9d94084670c9a0bc9140, type: 3}
       insertIndex: -1
@@ -220,6 +276,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: bab8fd76d62e9d94084670c9a0bc9140, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2366437902339812542}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: bab8fd76d62e9d94084670c9a0bc9140, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4767601523339406570}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: bab8fd76d62e9d94084670c9a0bc9140, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 971745403490888180}
   m_SourcePrefab: {fileID: 100100000, guid: bab8fd76d62e9d94084670c9a0bc9140, type: 3}
 --- !u!4 &23682366899901610 stripped
 Transform:
@@ -295,3 +357,43 @@ MonoBehaviour:
   amplitude: 0.2
   frecuency: 2
   speed: 40
+--- !u!114 &4767601523339406570
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 801625684646694416}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db525881c1d88644d903017ff9456a94, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ContadorMonedas
+  valor: 50
+--- !u!54 &971745403490888180
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 801625684646694416}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0

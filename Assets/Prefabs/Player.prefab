@@ -523,8 +523,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1025911629859185707}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 94.66907, y: 2.11269, z: 76.27168}
+  m_LocalRotation: {x: 0, y: 0.999351, z: 0, w: -0.036021553}
+  m_LocalPosition: {x: -12.952172, y: 1.5147381, z: 67.63263}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1499,7 +1499,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: -100.8999}
   m_SizeDelta: {x: 230, y: 230}
   m_Pivot: {x: 1, y: 1}
 --- !u!222 &7962329055108240819
@@ -1568,7 +1568,7 @@ Transform:
   m_GameObject: {fileID: 4131090060942834723}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -6.7962437, y: 1.5147375, z: 0.50266266}
+  m_LocalPosition: {x: -6.7962437, y: 1.5147381, z: 0.50266266}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2844,9 +2844,9 @@ GameObject:
   - component: {fileID: 6912018244082854746}
   - component: {fileID: 3372722061253199350}
   - component: {fileID: 5385921241066856264}
-  - component: {fileID: 1106720546975140062}
-  - component: {fileID: 9127505684147904457}
-  - component: {fileID: 4081584038554264075}
+  - component: {fileID: 8525143305824804614}
+  - component: {fileID: 5570544981425162869}
+  - component: {fileID: 6559392251566853430}
   m_Layer: 6
   m_Name: PlayerCapsule
   m_TagString: Player
@@ -3098,7 +3098,34 @@ MonoBehaviour:
   _balasPorCargador: 20
   _tiempoRecarga: 1.5
   _tiempoEntreDisparos: 0.4
---- !u!114 &1106720546975140062
+--- !u!114 &8525143305824804614
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6912018244082854742}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6121f52fb070d4683b94def0da2bbfb2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShopInteractor
+  _playerCamera: {fileID: 1025911629859185705}
+  _interactionDistance: 3
+--- !u!114 &5570544981425162869
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6912018244082854742}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8408999ca1d5c45c28ca63e1b35e78d7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerWallet
+  _coins: 100
+--- !u!114 &6559392251566853430
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -3119,33 +3146,6 @@ MonoBehaviour:
   _fireRateIncrease: 0.15
   _armorIncrease: 0.1
   _ammoIncrease: 5
---- !u!114 &9127505684147904457
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6912018244082854742}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8408999ca1d5c45c28ca63e1b35e78d7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerWallet
-  _coins: 5000
---- !u!114 &4081584038554264075
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6912018244082854742}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6121f52fb070d4683b94def0da2bbfb2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ShopInteractor
-  _playerCamera: {fileID: 1025911629859185705}
-  _interactionDistance: 3
 --- !u!1 &6927257278964009149
 GameObject:
   m_ObjectHideFlags: 0
@@ -3227,7 +3227,7 @@ MeshRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7106813417757572928}
-  m_Enabled: 0
+  m_Enabled: 1
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_DynamicOccludee: 1
