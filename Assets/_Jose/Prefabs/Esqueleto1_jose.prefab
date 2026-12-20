@@ -596,15 +596,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 400001, guid: bf1466a2ce914004bb288b0eeecde4b3, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.00045
+      value: -0.0002
       objectReference: {fileID: 0}
     - target: {fileID: 400001, guid: bf1466a2ce914004bb288b0eeecde4b3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.00644
+      value: 0.00537
       objectReference: {fileID: 0}
     - target: {fileID: 400001, guid: bf1466a2ce914004bb288b0eeecde4b3, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.00221
+      value: 0.0074
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -765,11 +765,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyNavigator
   animator: {fileID: 0}
-  changeTime: 3
+  changeTime: 10
   moveDistance: 12
   detectionRange: 30
   attackRange: 15
-  fireRate: 3
+  fireRate: 2
   bala: {fileID: 1566630488973516105, guid: a513de97788fa3949947d29c3c7f7b3b, type: 3}
   RocketSpawnPoint: {fileID: 822960904783901191}
 --- !u!114 &5342703485962715788

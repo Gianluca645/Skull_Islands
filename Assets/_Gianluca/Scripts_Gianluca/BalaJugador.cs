@@ -41,6 +41,7 @@ public class BalaJugador : MonoBehaviour
 
     void OnTriggerEnter(Collider other)
     {
+        
         // Impacto contra un enemigo
         if (other.CompareTag("Enemy"))
         {

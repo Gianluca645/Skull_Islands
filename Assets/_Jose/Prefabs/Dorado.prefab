@@ -586,6 +586,10 @@ PrefabInstance:
       propertyPath: m_Controller
       value: 
       objectReference: {fileID: 9100000, guid: e3e7e7e0e56a34c4b88b11b566dfd31e, type: 2}
+    - target: {fileID: 5866666021909216657, guid: 4b081aa4014ec4c4f97b8fbbdac8cd2b, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: 126399784958867254, guid: 4b081aa4014ec4c4f97b8fbbdac8cd2b, type: 3}
@@ -643,9 +647,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyNavigator
   animator: {fileID: 7164585422457252941}
   changeTime: 10
-  moveDistance: 3
-  detectionRange: 20
-  attackRange: 10
+  moveDistance: 6
+  detectionRange: 40
+  attackRange: 30
   fireRate: 2
   bala: {fileID: 1566630488973516105, guid: a513de97788fa3949947d29c3c7f7b3b, type: 3}
   RocketSpawnPoint: {fileID: 8579399029289335106}
@@ -663,7 +667,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
   health: 100
   bloodParticles: {fileID: 8420793268282972463, guid: 6afd143bd804a6540b4144e634e7d98f, type: 3}
-  doblon: {fileID: 4528139633840660352, guid: 56dac3e50c374a34698986e78de046db, type: 3}
+  doblon: {fileID: 992509908114147170, guid: d9ab85cb7b95e493b820217f93c03279, type: 3}
   slider: {fileID: 944722679072265468}
 --- !u!195 &842959550657705084
 NavMeshAgent:
@@ -786,15 +790,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 400001, guid: bf1466a2ce914004bb288b0eeecde4b3, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.004999869
+      value: 0.0103
       objectReference: {fileID: 0}
     - target: {fileID: 400001, guid: bf1466a2ce914004bb288b0eeecde4b3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.004189085
+      value: 0.00304
       objectReference: {fileID: 0}
     - target: {fileID: 400001, guid: bf1466a2ce914004bb288b0eeecde4b3, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.0050000716
+      value: 0.0066
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
