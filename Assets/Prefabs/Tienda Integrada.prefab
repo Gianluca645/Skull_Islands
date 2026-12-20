@@ -1,0 +1,224 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &1917922551933083168
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 198252077479638497, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+      propertyPath: m_Name
+      value: Mejora_armadura
+      objectReference: {fileID: 0}
+    - target: {fileID: 1838225811226316712, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -114.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1838225811226316712, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -6.72
+      objectReference: {fileID: 0}
+    - target: {fileID: 1838225811226316712, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -24.61
+      objectReference: {fileID: 0}
+    - target: {fileID: 1838225811226316712, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.70155275
+      objectReference: {fileID: 0}
+    - target: {fileID: 1838225811226316712, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1838225811226316712, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.7126175
+      objectReference: {fileID: 0}
+    - target: {fileID: 1838225811226316712, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1838225811226316712, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1838225811226316712, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -90.897
+      objectReference: {fileID: 0}
+    - target: {fileID: 1838225811226316712, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2418910719828974361, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+      propertyPath: m_Name
+      value: Botiquin
+      objectReference: {fileID: 0}
+    - target: {fileID: 4055303920818269472, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+      propertyPath: m_Name
+      value: Mejora_cadencia
+      objectReference: {fileID: 0}
+    - target: {fileID: 5057085578232046505, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+      propertyPath: m_Name
+      value: Mejora_municion
+      objectReference: {fileID: 0}
+    - target: {fileID: 5364578008432697363, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+      propertyPath: m_Name
+      value: Tienda Integrada
+      objectReference: {fileID: 0}
+    - target: {fileID: 7990689795394550363, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+      propertyPath: m_Name
+      value: "Mejora_Da\xF1o"
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7990689795394550363, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1809962575621318043}
+    - targetCorrespondingSourceObject: {fileID: 4055303920818269472, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1604739893180853059}
+    - targetCorrespondingSourceObject: {fileID: 198252077479638497, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1708079321996595740}
+    - targetCorrespondingSourceObject: {fileID: 5057085578232046505, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4168292565380710775}
+    - targetCorrespondingSourceObject: {fileID: 2418910719828974361, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5749982491473664475}
+  m_SourcePrefab: {fileID: 100100000, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+--- !u!1 &1755701614377085889 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 198252077479638497, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+  m_PrefabInstance: {fileID: 1917922551933083168}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1708079321996595740
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1755701614377085889}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 580846849f0b3442e85351107ae35065, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShopItem
+  _itemName: Armadura
+  _itemType: 3
+  _price: 100
+  _repeatable: 1
+  _priceIncrease: 50
+  _healAmount: 50
+  _onPurchase:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!1 &2511461614212985600 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4055303920818269472, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+  m_PrefabInstance: {fileID: 1917922551933083168}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1604739893180853059
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2511461614212985600}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 580846849f0b3442e85351107ae35065, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShopItem
+  _itemName: Mejora Cadencia
+  _itemType: 2
+  _price: 100
+  _repeatable: 1
+  _priceIncrease: 50
+  _healAmount: 50
+  _onPurchase:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!1 &4254888026597279033 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2418910719828974361, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+  m_PrefabInstance: {fileID: 1917922551933083168}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &5749982491473664475
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4254888026597279033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 580846849f0b3442e85351107ae35065, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShopItem
+  _itemName: Medkit
+  _itemType: 5
+  _price: 100
+  _repeatable: 1
+  _priceIncrease: 50
+  _healAmount: 50
+  _onPurchase:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!1 &6679881598292934025 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5057085578232046505, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+  m_PrefabInstance: {fileID: 1917922551933083168}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &4168292565380710775
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6679881598292934025}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 580846849f0b3442e85351107ae35065, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShopItem
+  _itemName: "Munici\xF3n m\xE1xima"
+  _itemType: 4
+  _price: 100
+  _repeatable: 1
+  _priceIncrease: 50
+  _healAmount: 50
+  _onPurchase:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!1 &8392869597320717435 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7990689795394550363, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+  m_PrefabInstance: {fileID: 1917922551933083168}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1809962575621318043
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8392869597320717435}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 580846849f0b3442e85351107ae35065, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShopItem
+  _itemName: "Mejora de da\xF1o"
+  _itemType: 1
+  _price: 100
+  _repeatable: 1
+  _priceIncrease: 150
+  _healAmount: 50
+  _onPurchase:
+    m_PersistentCalls:
+      m_Calls: []

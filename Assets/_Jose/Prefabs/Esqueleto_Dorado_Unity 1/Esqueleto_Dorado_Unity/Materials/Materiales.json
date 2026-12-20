@@ -1,0 +1,79 @@
+{
+  "Oro envejecido": {
+    "base_color_linear": [
+      0.7799999713897705,
+      0.4300000071525574,
+      0.07500000298023224,
+      1.0
+    ],
+    "metallic": 0.7200000286102295,
+    "roughness": 0.3799999952316284,
+    "textures": []
+  },
+  "Oro oscuro - detalles": {
+    "base_color_linear": [
+      0.12999999523162842,
+      0.06499999761581421,
+      0.01600000075995922,
+      1.0
+    ],
+    "metallic": 0.44999998807907104,
+    "roughness": 0.5199999809265137,
+    "textures": []
+  },
+  "ReyEsqueleto_Metal_negro": {
+    "base_color_linear": [
+      0.02800000086426735,
+      0.023000000044703484,
+      0.032999999821186066,
+      1.0
+    ],
+    "metallic": 0.550000011920929,
+    "roughness": 0.3400000035762787,
+    "textures": []
+  },
+  "ReyEsqueleto_Ribete_oro": {
+    "base_color_linear": [
+      0.8199999928474426,
+      0.46000000834465027,
+      0.08500000089406967,
+      1.0
+    ],
+    "metallic": 0.699999988079071,
+    "roughness": 0.3100000023841858,
+    "textures": []
+  },
+  "ReyEsqueleto_Rubi": {
+    "base_color_linear": [
+      0.5299999713897705,
+      0.014000000432133675,
+      0.02500000037252903,
+      1.0
+    ],
+    "metallic": 0.25,
+    "roughness": 0.18000000715255737,
+    "textures": []
+  },
+  "ReyEsqueleto_Terciopelo_granate": {
+    "base_color_linear": [
+      0.23000000417232513,
+      0.008999999612569809,
+      0.02800000086426735,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.8199999928474426,
+    "textures": []
+  },
+  "ReyEsqueleto_Forro_burdeos": {
+    "base_color_linear": [
+      0.08500000089406967,
+      0.006000000052154064,
+      0.019999999552965164,
+      1.0
+    ],
+    "metallic": 0.0,
+    "roughness": 0.75,
+    "textures": []
+  }
+}

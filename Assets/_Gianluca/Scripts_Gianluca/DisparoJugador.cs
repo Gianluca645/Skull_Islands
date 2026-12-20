@@ -1,39 +1,75 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-// Diferencia: en primera persona el ratón está bloqueado en el centro, por lo tanto el rayo sale del centro de la pantalla.
+// Diferencia: en primera persona el ratón está bloqueado en el centro,
+// por lo tanto el rayo sale del centro de la pantalla.
+
 public class DisparoJugador : MonoBehaviour
 {
-    [SerializeField] GameObject _balaPrefab;        // prefab BalaJugador
-    [SerializeField] Transform _puntoDisparo;       // objeto vacío en la punta del cañón de la pistola
-    [SerializeField] Animator _animatorArma;        // Animator del objeto "Arma" (Disparo, Recarga y Caminar)
-    [SerializeField] LayerMask _capasApuntables;    // todo menos Player, Weapon e Ignore Raycast
+    [SerializeField]
+    GameObject _balaPrefab;
 
-    [SerializeField] int _balasPorCargador = 20;
-    [SerializeField] float _tiempoRecarga = 1.5f;        // igual que lo que dura la animación Recarga
-    [SerializeField] float _tiempoEntreDisparos = 0.4f;
+    [SerializeField]
+    Transform _puntoDisparo;
+
+    [SerializeField]
+    Animator _animatorArma;
+
+    [SerializeField]
+    LayerMask _capasApuntables;
+
+    [SerializeField]
+    int _balasPorCargador = 20;
+
+    [SerializeField]
+    float _tiempoRecarga = 1.5f;
+
+    [SerializeField]
+    float _tiempoEntreDisparos = 0.4f;
 
     private bool _isAttack;
     private int _balas;
-    private float _recargando;      // tiempo de recarga que queda
-    private float _espera;          // tiempo que queda hasta poder volver a disparar
+    private float _recargando;
+    private float _espera;
     private Vector3 _objetivo;
-    private CharacterController _controller;    // el que mueve al jugador en Starter Assets
+    private CharacterController _controller;
+
+    // MEJORA: referencia a las mejoras del jugador
+    private PlayerUpgrades _upgrades;
+
+    // MEJORA: capacidad total del cargador
+    public int CapacidadCargador =>
+        _balasPorCargador + (_upgrades != null ? _upgrades.ExtraAmmo : 0);
+
+    // MEJORA: tiempo entre disparos según la cadencia
+    public float IntervaloDisparo =>
+        _tiempoEntreDisparos / (_upgrades != null ? _upgrades.FireRateMultiplier : 1f);
+
+    // MEJORA: consultar las balas actuales desde otros scripts
+    public int BalasActuales => _balas;
+
+    // Consultar si el jugador está recargando
+    public bool EstaRecargando => _recargando > 0;
 
     void Start()
     {
-        _balas = _balasPorCargador;
+        _upgrades = GetComponentInParent<PlayerUpgrades>();
+
+        _balas = CapacidadCargador;
+
         _controller = GetComponent<CharacterController>();
     }
 
     void Update()
     {
-        if (_espera > 0) _espera -= Time.deltaTime;
+        if (_espera > 0)
+            _espera -= Time.deltaTime;
 
-        // BALANCEO, para que el arma sube y baja mientras el jugador anda, es el parámetro Moviendo del Animator
+        // BALANCEO del arma mientras el jugador anda
         if (_animatorArma && _controller)
         {
             Vector3 v = _controller.velocity;
+
             _animatorArma.SetBool("Moviendo", new Vector3(v.x, 0f, v.z).magnitude > 0.1f);
         }
 
@@ -41,15 +77,22 @@ public class DisparoJugador : MonoBehaviour
         if (_recargando > 0)
         {
             _recargando -= Time.deltaTime;
-            if (_recargando <= 0) _balas = _balasPorCargador;
+
+            // MEJORA: recargar teniendo en cuenta la capacidad
+            if (_recargando <= 0)
+                _balas = CapacidadCargador;
+
             return;
         }
 
         if (_isAttack)
         {
-            _isAttack = false;                            // una bala por clic como hicimos en tinyshooter
-            if (_balas > 0 && _espera <= 0) Fire();
-            else if (_balas <= 0) Recargar();             // para que sin balas ya recarga sola
+            _isAttack = false; // Una bala por clic
+
+            if (_balas > 0 && _espera <= 0)
+                Fire();
+            else if (_balas <= 0)
+                Recargar();
         }
     }
 
@@ -60,35 +103,63 @@ public class DisparoJugador : MonoBehaviour
 
     public void OnReload(InputValue value)
     {
-        if (value.isPressed) Recargar();
+        if (value.isPressed)
+            Recargar();
     }
 
     private void Fire()
     {
-        // Rayo desde la cámara por el centro de la pantalla (donde apunta el jugador)
-        Ray ray = Camera.main.ScreenPointToRay(new Vector3(Screen.width / 2f, Screen.height / 2f, 0f));
-        _objetivo = ray.GetPoint(100f);                                   // para que si no da a nada, apunta lejos
-        if (Physics.Raycast(ray, out RaycastHit hit, 1000, _capasApuntables)) _objetivo = hit.point; // raycast checkea hasta 1000m
+        // Rayo desde el centro de la pantalla
+        Ray ray = Camera.main.ScreenPointToRay(
+            new Vector3(Screen.width / 2f, Screen.height / 2f, 0f)
+        );
 
-        BalaJugador bala = Instantiate(_balaPrefab, _puntoDisparo.position, _puntoDisparo.rotation).GetComponent<BalaJugador>();
+        _objetivo = ray.GetPoint(100f);
+
+        if (Physics.Raycast(ray, out RaycastHit hit, 1000, _capasApuntables))
+        {
+            _objetivo = hit.point;
+        }
+
+        BalaJugador bala = Instantiate(_balaPrefab, _puntoDisparo.position, _puntoDisparo.rotation)
+            .GetComponent<BalaJugador>();
+
         bala.transform.LookAt(_objetivo);
 
+        // MEJORA: aplicar multiplicador de daño
+        if (_upgrades != null)
+        {
+            bala.SetDamageMultiplier(_upgrades.DamageMultiplier);
+        }
+
         _balas--;
-        _espera = _tiempoEntreDisparos;
-        if (_animatorArma) _animatorArma.Play("Disparo", 0, 0f);       // así lanzo una animación desde codigo
+
+        // MEJORA: aplicar cadencia mejorada
+        _espera = IntervaloDisparo;
+
+        if (_animatorArma)
+            _animatorArma.Play("Disparo", 0, 0f);
     }
 
     private void Recargar()
     {
-        if (_recargando > 0 || _balas == _balasPorCargador) return;   // ya estará recargando o el cargador estará lleno
+        // MEJORA: comprobar la nueva capacidad del cargador
+        if (_recargando > 0 || _balas >= CapacidadCargador)
+            return;
+
         _recargando = _tiempoRecarga;
-        if (_animatorArma) _animatorArma.Play("Recarga", 0, 0f);
+
+        if (_animatorArma)
+            _animatorArma.Play("Recarga", 0, 0f);
     }
 
     private void OnDrawGizmos()
     {
         Gizmos.color = Color.aquamarine;
-        if (_puntoDisparo) Gizmos.DrawLine(_puntoDisparo.position, _objetivo);
+
+        if (_puntoDisparo)
+            Gizmos.DrawLine(_puntoDisparo.position, _objetivo);
+
         Gizmos.DrawWireSphere(_objetivo, 0.10f);
     }
 }

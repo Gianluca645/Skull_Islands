@@ -9,43 +9,117 @@ public class ShopUI : MonoBehaviour
     [SerializeField] private PlayerWallet _wallet;
     [SerializeField] private ShopInteractor _interactor;
 
+    private PlayerUpgrades _upgrades;
+    private PlayerHealth _health;
+
+    void Start()
+    {
+        _upgrades = _wallet.GetComponentInParent<PlayerUpgrades>();
+        _health = _wallet.GetComponentInParent<PlayerHealth>();
+
+        _interactionText.gameObject.SetActive(false);
+    }
+
     void LateUpdate()
     {
         UpdateCoins();
         UpdateInteraction();
     }
 
+    // Actualizar contador de monedas
     void UpdateCoins()
     {
         _coinsText.text = "Monedas: " + _wallet.Coins;
     }
 
+    // Actualizar informacion del producto
     void UpdateInteraction()
     {
         ShopItem item = _interactor.CurrentItem;
 
-        if (item != null && item.isActiveAndEnabled)
+        if (item == null || !item.isActiveAndEnabled)
         {
-            _interactionText.gameObject.SetActive(true);
+            _interactionText.gameObject.SetActive(false);
+            return;
+        }
 
-            if (_wallet.Coins >= item.Price)
+        _interactionText.gameObject.SetActive(true);
+
+        string text = item.ItemName + "\n";
+
+        // PRODUCTOS DE MEJORA
+        if (item.IsUpgrade)
+        {
+            if (_upgrades == null)
             {
-                _interactionText.text =
-                    item.ItemName + "\n" +
-                    "<color=yellow>" + item.Price + " monedas</color>\n" +
-                    "[E] Comprar";
+                _interactionText.text = "Mejora no disponible";
+                return;
+            }
+
+            text += "Nivel " + item.GetLevel(_upgrades) +
+                    "/" + _upgrades.MaxLevel + "\n";
+
+            if (!item.CanBuy(_wallet))
+            {
+                _interactionText.text = text +
+                    "<color=green>NIVEL MAXIMO</color>";
+
+                return;
+            }
+        }
+
+        // BOTIQUINES
+        if (item.Type == ShopItem.ItemType.Medkit)
+        {
+            if (_health == null)
+            {
+                _interactionText.text = "Botiquin no disponible";
+                return;
+            }
+
+            if (_health.CurrentHealth >= _health.MaxHealth)
+            {
+                _interactionText.text = text +
+                    "<color=green>VIDA COMPLETA</color>";
+
+                return;
+            }
+
+            if (!item.CanBuy(_wallet))
+            {
+                _interactionText.text = text +
+                    "<color=red>No disponible</color>";
+
+                return;
+            }
+
+            text += "Recupera hasta " + item.HealAmount +
+                    " de vida\n";
+        }
+
+        // PRECIO DEL PRODUCTO
+        int price = item.GetPrice(_wallet);
+
+        text += "<color=yellow>" + price +
+                " monedas</color>\n";
+
+        // COMPROBAR DINERO
+        if (_wallet.Coins >= price)
+        {
+            if (item.IsUpgrade)
+            {
+                text += "[E] Mejorar";
             }
             else
             {
-                _interactionText.text =
-                    item.ItemName + "\n" +
-                    "<color=yellow>" + item.Price + " monedas</color>\n" +
-                    "<color=red>Dinero insuficiente</color>";
+                text += "[E] Comprar";
             }
         }
         else
         {
-            _interactionText.gameObject.SetActive(false);
+            text += "<color=red>Dinero insuficiente</color>";
         }
+
+        _interactionText.text = text;
     }
 }
