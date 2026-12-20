@@ -4,8 +4,6 @@ using UnityEngine.UI;
 
 public class EnemyHealth : MonoBehaviour
 {
-
-
     [SerializeField]
     float health = 100f;
     BarController barController;
@@ -13,16 +11,26 @@ public class EnemyHealth : MonoBehaviour
     [SerializeField]
     GameObject bloodParticles;
 
-
     [SerializeField]
     GameObject doblon;
-
 
     [SerializeField]
     Slider slider;
     Animator animator;
 
     private bool muerto = false;
+
+    // Información para la interfaz de los bosses
+    private float maxHealth;
+
+    public float CurrentHealth => health;
+    public float MaxHealth => maxHealth;
+    public bool IsDead => muerto;
+
+    void Awake()
+    {
+        maxHealth = health;
+    }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -33,14 +41,10 @@ public class EnemyHealth : MonoBehaviour
 
         barController.UpdateBar(health);
         animator.SetBool("Die", false);
-
     }
 
     // Update is called once per frame
-    void Update()
-    {
-
-    }
+    void Update() { }
 
     public void TakeDamage(float damage)
     {
@@ -48,7 +52,6 @@ public class EnemyHealth : MonoBehaviour
         if (muerto)
         {
             return;
-
         }
 
         health = Mathf.Max(0, health - damage);
@@ -69,8 +72,7 @@ public class EnemyHealth : MonoBehaviour
             muerto = true;
 
             // Generar recompensa una única vez
-            Instantiate(doblon, transform.position + Vector3.up,
-                doblon.transform.rotation);
+            Instantiate(doblon, transform.position + Vector3.up, doblon.transform.rotation);
 
             // Detener movimiento y ataques
             GetComponent<EnemyNavigator>().enabled = false;
@@ -84,7 +86,4 @@ public class EnemyHealth : MonoBehaviour
             Destroy(gameObject, 5f);
         }
     }
-
-
-
 }
