@@ -54315,6 +54315,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 833323074655588840, guid: 90b09b3bedd06614988a21b12f0f7bbc, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 6f797ddf6b3364a28999d4123e47f796, type: 3}
+    - target: {fileID: 833323074655588840, guid: 90b09b3bedd06614988a21b12f0f7bbc, type: 3}
+      propertyPath: m_PreserveAspect
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1025911629859185710, guid: 90b09b3bedd06614988a21b12f0f7bbc, type: 3}
       propertyPath: m_LocalPosition.x
       value: -6.959999
@@ -54474,6 +54482,10 @@ PrefabInstance:
     - target: {fileID: 4265741649924919363, guid: 90b09b3bedd06614988a21b12f0f7bbc, type: 3}
       propertyPath: m_Name
       value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 5570544981425162869, guid: 90b09b3bedd06614988a21b12f0f7bbc, type: 3}
+      propertyPath: _coins
+      value: 5000
       objectReference: {fileID: 0}
     - target: {fileID: 6100050190505587180, guid: 90b09b3bedd06614988a21b12f0f7bbc, type: 3}
       propertyPath: m_LocalPosition.x
@@ -57056,6 +57068,10 @@ PrefabInstance:
       propertyPath: m_ApplyRootMotion
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7513599333066604086, guid: 6ffe49b16f0a946529087762bd61eead, type: 3}
+      propertyPath: doblon
+      value: 
+      objectReference: {fileID: 4528139633840660352, guid: 703a56b1112b54db29b7a72c93328ee7, type: 3}
     - target: {fileID: 7513599333066604086, guid: 6ffe49b16f0a946529087762bd61eead, type: 3}
       propertyPath: health
       value: 1500
