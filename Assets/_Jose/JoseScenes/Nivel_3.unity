@@ -40636,6 +40636,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossController
   zonaBoss: {fileID: 649596555}
+  recuperarVidaAlSalir: 1
+  volverAlOrigen: 1
+  alDerrotarBoss:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &580099084 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4254034594053553025, guid: ca9d51da4f622488097ed9a05b6d5f32, type: 3}
@@ -54494,6 +54499,10 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8153331721317006162, guid: 90b09b3bedd06614988a21b12f0f7bbc, type: 3}
+      propertyPath: m_AdditionalShaderChannelsFlag
+      value: 25
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -56959,6 +56968,14 @@ PrefabInstance:
       propertyPath: m_AngularSpeed
       value: 150
       objectReference: {fileID: 0}
+    - target: {fileID: 944722679072265468, guid: 6ffe49b16f0a946529087762bd61eead, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2071411465379750546, guid: 6ffe49b16f0a946529087762bd61eead, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2596865537144696522, guid: 6ffe49b16f0a946529087762bd61eead, type: 3}
       propertyPath: fireRate
       value: 1.5
@@ -57045,23 +57062,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7613996160849440747, guid: 6ffe49b16f0a946529087762bd61eead, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7613996160849440747, guid: 6ffe49b16f0a946529087762bd61eead, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9021781570078600559, guid: 6ffe49b16f0a946529087762bd61eead, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9021781570078600559, guid: 6ffe49b16f0a946529087762bd61eead, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9021781570078600559, guid: 6ffe49b16f0a946529087762bd61eead, type: 3}
       propertyPath: m_AnchorMin.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
