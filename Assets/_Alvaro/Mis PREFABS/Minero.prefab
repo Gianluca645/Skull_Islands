@@ -720,6 +720,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 4986aaf482932ca4ba71bda0c3738797, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1629729501563128011}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 4986aaf482932ca4ba71bda0c3738797, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5302118696403995742}
   m_SourcePrefab: {fileID: 100100000, guid: 4986aaf482932ca4ba71bda0c3738797, type: 3}
 --- !u!4 &1420243318673181690 stripped
 Transform:
@@ -747,6 +750,7 @@ MonoBehaviour:
   bloodParticles: {fileID: 8420793268282972463, guid: 6afd143bd804a6540b4144e634e7d98f, type: 3}
   doblon: {fileID: 4755946400487231047, guid: a9bac44f605cd364e8e7ea841be7345d, type: 3}
   slider: {fileID: 1835745951433489473}
+  grito: {fileID: 8300000, guid: 7546aa810e4afec4aaffb3b99fc86328, type: 3}
 --- !u!114 &3642051828768060998
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -767,6 +771,7 @@ MonoBehaviour:
   fireRate: 2
   bala: {fileID: 1566630488973516105, guid: a513de97788fa3949947d29c3c7f7b3b, type: 3}
   RocketSpawnPoint: {fileID: 3700487500477319636}
+  sonidoDisparo: {fileID: 8300000, guid: d5d14e424d3b3c84d9fe23ae4e208fb8, type: 3}
 --- !u!136 &8068831752584148664
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -812,6 +817,103 @@ NavMeshAgent:
   m_BaseOffset: 0
   m_WalkableMask: 4294967295
   m_ObstacleAvoidanceType: 4
+--- !u!82 &5302118696403995742
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1800990608418099520}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 0.252
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!4 &9022858161987059028 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -1654880405483515579, guid: 4986aaf482932ca4ba71bda0c3738797, type: 3}
