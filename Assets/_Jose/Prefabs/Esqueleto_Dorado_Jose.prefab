@@ -651,6 +651,7 @@ MonoBehaviour:
   bloodParticles: {fileID: 8420793268282972463, guid: 6afd143bd804a6540b4144e634e7d98f, type: 3}
   doblon: {fileID: 4528139633840660352, guid: 703a56b1112b54db29b7a72c93328ee7, type: 3}
   slider: {fileID: 944722679072265468}
+  grito: {fileID: 8300000, guid: d2c2d123b1796e34b97bab86ea882e44, type: 3}
 --- !u!195 &842959550657705084
 NavMeshAgent:
   m_ObjectHideFlags: 0

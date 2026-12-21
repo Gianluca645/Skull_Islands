@@ -36512,6 +36512,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3830520768725133370, guid: f733c32cdcd094a7f8c8bd321036612a, type: 3}
+      propertyPath: bossName
+      value: El Capataz
+      objectReference: {fileID: 0}
+    - target: {fileID: 3830520768725133370, guid: f733c32cdcd094a7f8c8bd321036612a, type: 3}
       propertyPath: bossZone
       value: 
       objectReference: {fileID: 9192464439954409378}
