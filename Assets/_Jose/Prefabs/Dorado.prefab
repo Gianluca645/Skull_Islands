@@ -648,7 +648,7 @@ MonoBehaviour:
   animator: {fileID: 7164585422457252941}
   changeTime: 10
   moveDistance: 6
-  detectionRange: 40
+  detectionRange: 60
   attackRange: 30
   fireRate: 2
   bala: {fileID: 1566630488973516105, guid: a513de97788fa3949947d29c3c7f7b3b, type: 3}
@@ -665,7 +665,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5b22d788f9eef6744bcbf0024fe0d835, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  health: 100
+  health: 200
   bloodParticles: {fileID: 8420793268282972463, guid: 6afd143bd804a6540b4144e634e7d98f, type: 3}
   doblon: {fileID: 992509908114147170, guid: d9ab85cb7b95e493b820217f93c03279, type: 3}
   slider: {fileID: 944722679072265468}

@@ -766,9 +766,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyNavigator
   animator: {fileID: 0}
   changeTime: 10
-  moveDistance: 12
-  detectionRange: 30
-  attackRange: 15
+  moveDistance: 15
+  detectionRange: 100
+  attackRange: 40
   fireRate: 2
   bala: {fileID: 1566630488973516105, guid: a513de97788fa3949947d29c3c7f7b3b, type: 3}
   RocketSpawnPoint: {fileID: 822960904783901191}

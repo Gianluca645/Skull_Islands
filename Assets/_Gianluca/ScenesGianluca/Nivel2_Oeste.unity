@@ -58499,6 +58499,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZonaCombate
   jugadorDentro: 0
+  textoEntrar: HAS ENTRADO EN LA HORDA
+  textoSalir: "EST\xC1S FUERA DE LA ZONA HORDA"
+  duracionAviso: 2.5
 --- !u!1 &7849574430504527126
 GameObject:
   m_ObjectHideFlags: 0
@@ -61538,6 +61541,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZonaCombate
   jugadorDentro: 0
+  textoEntrar: HAS ENTRADO EN LA ZONA DE BOSS
+  textoSalir: "EST\xC1S FUERA DE LA ZONA DE BOSS"
+  duracionAviso: 2.5
 --- !u!33 &9220835284199496247
 MeshFilter:
   m_ObjectHideFlags: 0
