@@ -12,6 +12,8 @@ GameObject:
   - component: {fileID: 9143590598168124248}
   - component: {fileID: 6413258350552248210}
   - component: {fileID: 8043092907097046450}
+  - component: {fileID: 3325927752755410712}
+  - component: {fileID: 4724833291699859434}
   m_Layer: 0
   m_Name: UI_Gold
   m_TagString: Untagged
@@ -107,6 +109,39 @@ MonoBehaviour:
   amplitude: 0.2
   frecuency: 2
   speed: 40
+--- !u!114 &3325927752755410712
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4755946400487231047}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cf6f30d27c7e5041a9447e5d522dab6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TesoroPicker
+--- !u!65 &4724833291699859434
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4755946400487231047}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.39961213, y: 0.41682518, z: 0.41394484}
+  m_Center: {x: 0.047489285, y: 0.0021446645, z: 0.025295325}
 --- !u!1 &7373276251798343134
 GameObject:
   m_ObjectHideFlags: 0
