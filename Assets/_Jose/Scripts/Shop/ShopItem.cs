@@ -10,7 +10,8 @@ public class ShopItem : MonoBehaviour
         FireRateUpgrade,
         ArmorUpgrade,
         AmmoUpgrade,
-        Medkit
+        Medkit,
+        MaxHealthUpgrade
     }
 
     [Header("Configuracion del producto")]
@@ -21,6 +22,9 @@ public class ShopItem : MonoBehaviour
 
     [Header("Configuracion de mejoras")]
     [SerializeField] private int _priceIncrease = 50;
+
+    [Header("Precios de vida maxima")]
+    [SerializeField] private int[] _maxHealthPrices = { 150, 300, 500, 750, 1000 };
 
     [Header("Configuracion del botiquin")]
     [SerializeField] private int _healAmount = 50;
@@ -59,6 +63,9 @@ public class ShopItem : MonoBehaviour
             case ItemType.AmmoUpgrade:
                 return upgrades.AmmoLevel;
 
+            case ItemType.MaxHealthUpgrade:
+                return upgrades.MaxHealthLevel;
+
             default:
                 return 0;
         }
@@ -69,6 +76,16 @@ public class ShopItem : MonoBehaviour
     {
         PlayerUpgrades upgrades =
             wallet.GetComponentInParent<PlayerUpgrades>();
+
+        if (_itemType == ItemType.MaxHealthUpgrade)
+        {
+            int level = GetLevel(upgrades);
+
+            if (_maxHealthPrices == null || level < 0 || level >= _maxHealthPrices.Length)
+                return 0;
+
+            return _maxHealthPrices[level];
+        }
 
         return _price + GetLevel(upgrades) * _priceIncrease;
     }
@@ -99,6 +116,13 @@ public class ShopItem : MonoBehaviour
             case ItemType.AmmoUpgrade:
                 return upgrades != null &&
                        upgrades.CanUpgradeAmmo();
+
+            case ItemType.MaxHealthUpgrade:
+                return upgrades != null &&
+                       health != null &&
+                       health.CurrentHealth > 0 &&
+                       upgrades.CanUpgradeMaxHealth() &&
+                       GetPrice(wallet) > 0;
 
             case ItemType.Medkit:
                 return health != null &&
@@ -152,6 +176,14 @@ public class ShopItem : MonoBehaviour
 
             case ItemType.AmmoUpgrade:
                 upgrades.UpgradeAmmo();
+                break;
+
+            case ItemType.MaxHealthUpgrade:
+                if (!health.TryUpgradeMaxHealth())
+                {
+                    wallet.AddCoins(price);
+                    return;
+                }
                 break;
 
             case ItemType.Medkit:

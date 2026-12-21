@@ -1724,6 +1724,7 @@ MonoBehaviour:
   detectionRange: 20
   attackRange: 10
   fireRate: 2
+  damage: 15
   bala: {fileID: 1566630488973516105, guid: a513de97788fa3949947d29c3c7f7b3b, type: 3}
   RocketSpawnPoint: {fileID: 1543204395624456978}
   sonidoDisparo: {fileID: 8300000, guid: 09b82c95d879dc04c8137daa23a8b16e, type: 3}
@@ -1739,10 +1740,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5b22d788f9eef6744bcbf0024fe0d835, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  health: 100
+  health: 80
   bloodParticles: {fileID: 8420793268282972463, guid: 6afd143bd804a6540b4144e634e7d98f, type: 3}
   doblon: {fileID: 4718143953200179798, guid: 322333bf2d176144ab3e7d1851ce2224, type: 3}
   slider: {fileID: 1068824348904287035}
+  grito: {fileID: 0}
 --- !u!136 &6873107161499538356
 CapsuleCollider:
   m_ObjectHideFlags: 0

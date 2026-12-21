@@ -9,13 +9,13 @@ EditorBuildSettings:
     path: Assets/_Alvaro/Scene Beginning.unity
     guid: 667724ff7c1120c458103f1677d87bab
   - enabled: 1
-    path: Assets/_Alvaro/Nivel1_Aldea.unity
+    path: Assets/Scenes/Nivel1_Aldea.unity
     guid: 6f828733f877d7644a7e0c2d68683e1d
   - enabled: 1
-    path: Assets/_Gianluca/ScenesGianluca/Nivel2_Oeste.unity
+    path: Assets/Scenes/Nivel2_Oeste.unity
     guid: c524a2a0371992d489c756c5a16c80e5
   - enabled: 1
-    path: Assets/_Jose/JoseScenes/Nivel_3.unity
+    path: Assets/Scenes/Nivel_3.unity
     guid: 93b97832c72db400d8d1f767954df504
   - enabled: 1
     path: Assets/_Jose/JoseScenes/WinnerScene.unity

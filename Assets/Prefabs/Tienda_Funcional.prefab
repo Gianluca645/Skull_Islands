@@ -91,6 +91,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2418910719828974361, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6310437112106195811}
+    - targetCorrespondingSourceObject: {fileID: 6549293829588712076, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 820022942488093004}
   m_SourcePrefab: {fileID: 100100000, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
 --- !u!1 &1476182913446034866 stripped
 GameObject:
@@ -111,9 +114,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ShopItem
   _itemName: Armadura
   _itemType: 3
-  _price: 100
+  _price: 50
   _repeatable: 1
-  _priceIncrease: 50
+  _priceIncrease: 150
+  _maxHealthPrices: 960000002c010000f4010000ee020000e8030000i
   _healAmount: 50
   _onPurchase:
     m_PersistentCalls:
@@ -139,7 +143,8 @@ MonoBehaviour:
   _itemType: 2
   _price: 100
   _repeatable: 1
-  _priceIncrease: 50
+  _priceIncrease: 200
+  _maxHealthPrices: 960000002c010000f4010000ee020000e8030000i
   _healAmount: 50
   _onPurchase:
     m_PersistentCalls:
@@ -165,7 +170,35 @@ MonoBehaviour:
   _itemType: 5
   _price: 100
   _repeatable: 1
-  _priceIncrease: 50
+  _priceIncrease: 0
+  _maxHealthPrices: 960000002c010000f4010000ee020000e8030000i
+  _healAmount: 50
+  _onPurchase:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!1 &5503369843796177631 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6549293829588712076, guid: 7a2363ec8225c9648ac153c70b108141, type: 3}
+  m_PrefabInstance: {fileID: 1638221469439461459}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &820022942488093004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5503369843796177631}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 580846849f0b3442e85351107ae35065, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShopItem
+  _itemName: 
+  _itemType: 6
+  _price: 200
+  _repeatable: 1
+  _priceIncrease: 0
+  _maxHealthPrices: 960000002c010000f4010000ee020000e8030000i
   _healAmount: 50
   _onPurchase:
     m_PersistentCalls:
@@ -191,7 +224,8 @@ MonoBehaviour:
   _itemType: 4
   _price: 100
   _repeatable: 1
-  _priceIncrease: 50
+  _priceIncrease: 150
+  _maxHealthPrices: 960000002c010000f4010000ee020000e8030000i
   _healAmount: 50
   _onPurchase:
     m_PersistentCalls:
@@ -217,7 +251,8 @@ MonoBehaviour:
   _itemType: 1
   _price: 100
   _repeatable: 1
-  _priceIncrease: 150
+  _priceIncrease: 200
+  _maxHealthPrices: 960000002c010000f4010000ee020000e8030000i
   _healAmount: 50
   _onPurchase:
     m_PersistentCalls:

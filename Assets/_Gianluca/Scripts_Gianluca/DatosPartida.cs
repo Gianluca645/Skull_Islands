@@ -1,17 +1,21 @@
 using UnityEngine;
 
-// Guarda el progreso del jugador entre escenas: niveles de mejora y monedas
-// y así no se borra al cargar el siguiente nivel ni al reiniciar el nivel.
+// Guarda el progreso del jugador entre escenas
 public class DatosPartida : MonoBehaviour
 {
-    public static DatosPartida instance;   // Singleton, solo puede haber una instancia de esta clase. Unity destruye cada objeto asi que ve que si uno existe, se destruye y sino se asigna instance 
+    public static DatosPartida instance;
 
-    public bool hayDatos;                  // está a false hasta que se guarda algo por primera vez
+    public bool hayDatos;
     public int nivelDanio;
     public int nivelCadencia;
     public int nivelArmadura;
     public int nivelMunicion;
+    public int nivelVidaMaxima;
     public int monedas;
+
+    // VIDA: guarda la vida restante del jugador
+    // -1 indica que debe comenzar con la vida máxima
+    public float vidaGuardada = -1f;
 
     private void Awake()
     {
@@ -26,14 +30,22 @@ public class DatosPartida : MonoBehaviour
         }
     }
 
-    // Esto guarda las mejoras actuales y las monedas que se quieran conservar
-    public void Guardar(PlayerUpgrades mejoras, int monedasAGuardar)
+    // Guarda las mejoras, las monedas y la vida
+    public void Guardar(PlayerUpgrades mejoras,
+                        int monedasAGuardar,
+                        float vidaAGuardar = -1f)
     {
         hayDatos = true;
+
         nivelDanio = mejoras.DamageLevel;
         nivelCadencia = mejoras.FireRateLevel;
         nivelArmadura = mejoras.ArmorLevel;
         nivelMunicion = mejoras.AmmoLevel;
+        nivelVidaMaxima = mejoras.MaxHealthLevel;
+
         monedas = monedasAGuardar;
+
+        // VIDA: guardar la vida restante
+        vidaGuardada = vidaAGuardar;
     }
 }

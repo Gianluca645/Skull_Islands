@@ -867,6 +867,7 @@ MonoBehaviour:
   detectionRange: 20
   attackRange: 10
   fireRate: 2
+  damage: 30
   bala: {fileID: 1566630488973516105, guid: a513de97788fa3949947d29c3c7f7b3b, type: 3}
   RocketSpawnPoint: {fileID: 3700487500477319636}
   sonidoDisparo: {fileID: 8300000, guid: d5d14e424d3b3c84d9fe23ae4e208fb8, type: 3}

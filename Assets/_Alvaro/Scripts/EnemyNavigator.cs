@@ -1,11 +1,12 @@
+using StarterAssets;
 using UnityEngine;
 using UnityEngine.AI;
-using StarterAssets;
 
 public class EnemyNavigator : MonoBehaviour
 {
     NavMeshAgent agent;
     FirstPersonController player;
+
     [SerializeField]
     Animator animator;
 
@@ -22,22 +23,23 @@ public class EnemyNavigator : MonoBehaviour
     //public Transform RocketSpawnPoint;
     public float fireRate = 4f;
 
+    // BALANCEO: daño configurable para cada enemigo
+    [SerializeField]
+    [Min(0)]
+    private int damage = 25;
+
     private float timer;
     private float fireTimer;
 
+    [SerializeField]
+    BalaJugador bala;
 
-    [SerializeField] BalaJugador bala;
-    [SerializeField] public Transform RocketSpawnPoint;
+    [SerializeField]
+    public Transform RocketSpawnPoint;
 
-
-    [SerializeField] AudioClip sonidoDisparo;
+    [SerializeField]
+    AudioClip sonidoDisparo;
     AudioSource audioSource;
-
-
-
-
-
-
 
     void Start()
     {
@@ -53,7 +55,6 @@ public class EnemyNavigator : MonoBehaviour
 
     void Update()
     {
-
         if (agent == null || !agent.isOnNavMesh)
             return;
 
@@ -61,10 +62,7 @@ public class EnemyNavigator : MonoBehaviour
 
         if (player != null)
         {
-            float distance = Vector3.Distance(
-                transform.position,
-                player.transform.position
-            );
+            float distance = Vector3.Distance(transform.position, player.transform.position);
 
             if (distance <= detectionRange)
             {
@@ -87,13 +85,8 @@ public class EnemyNavigator : MonoBehaviour
             Patrullar();
         }
 
-        animator.SetBool("IsWalking",
-            agent.velocity.sqrMagnitude > 0.05f);
+        animator.SetBool("IsWalking", agent.velocity.sqrMagnitude > 0.05f);
     }
-
-
-
-
 
     void Patrullar()
     {
@@ -108,10 +101,6 @@ public class EnemyNavigator : MonoBehaviour
         }
     }
 
-
-
-
-
     void Perseguir()
     {
         agent.isStopped = false;
@@ -120,9 +109,6 @@ public class EnemyNavigator : MonoBehaviour
 
         timer = changeTime;
     }
-
-
-
 
     void Disparar()
     {
@@ -133,12 +119,16 @@ public class EnemyNavigator : MonoBehaviour
 
         Vector3 direccion = objetivo - RocketSpawnPoint.position;
 
-        BalaJugador nuevaBala = Instantiate(bala, RocketSpawnPoint.position, Quaternion.LookRotation(direccion));
-        nuevaBala.esDelEnemigo = true; // para que no haga daño a otros enemigos
+        BalaJugador nuevaBala = Instantiate(
+            bala,
+            RocketSpawnPoint.position,
+            Quaternion.LookRotation(direccion)
+        );
+        nuevaBala.esDelEnemigo = true;
 
-
+        // BALANCEO: asignar el daño correspondiente a este enemigo
+        nuevaBala.SetEnemyDamage(damage); // para que no haga daño a otros enemigos
     }
-
 
     void Atacar()
     {
@@ -153,7 +143,6 @@ public class EnemyNavigator : MonoBehaviour
         }
     }
 
-
     void MirarAlJugador()
     {
         Vector3 objetivo = player.transform.position;
@@ -162,33 +151,26 @@ public class EnemyNavigator : MonoBehaviour
         transform.LookAt(objetivo);
     }
 
-
-
-
     void MoveRandomly()
     {
-        Vector2 direction =
-            Random.insideUnitCircle.normalized;
+        Vector2 direction = Random.insideUnitCircle.normalized;
 
-        Vector3 target = transform.position +
-            new Vector3(direction.x, 0, direction.y)
-            * moveDistance;
+        Vector3 target =
+            transform.position + new Vector3(direction.x, 0, direction.y) * moveDistance;
 
-        if (NavMesh.SamplePosition(
-            target, out NavMeshHit hit, 3f, agent.areaMask))
+        if (NavMesh.SamplePosition(target, out NavMeshHit hit, 3f, agent.areaMask))
         {
             NavMeshPath path = new NavMeshPath();
 
-            if (agent.CalculatePath(hit.position, path) &&
-                path.status == NavMeshPathStatus.PathComplete)
+            if (
+                agent.CalculatePath(hit.position, path)
+                && path.status == NavMeshPathStatus.PathComplete
+            )
             {
                 agent.SetDestination(hit.position);
             }
         }
     }
-
-
-
 
     /*
         void OnDrawGizmosSelected()

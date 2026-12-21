@@ -260,6 +260,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1000014099110386, guid: e097dc1b761606040a141ca558e64088, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2175792022564622045}
+    - targetCorrespondingSourceObject: {fileID: 1000014099110386, guid: e097dc1b761606040a141ca558e64088, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5441527109493323802}
   m_SourcePrefab: {fileID: 100100000, guid: e097dc1b761606040a141ca558e64088, type: 3}
 --- !u!4 &6027548609879534023 stripped
 Transform:
@@ -298,6 +301,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5cf6f30d27c7e5041a9447e5d522dab6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TesoroPicker
+  textoTesoro: "\xA1YA TIENES EL TESORO, HUYE AL BARCO!"
+  duracionAviso: 3
 --- !u!135 &2175792022564622045
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -319,3 +324,16 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.66
   m_Center: {x: 0.16572809, y: 0.0020999913, z: 0.33042637}
+--- !u!114 &5441527109493323802
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6029088423393970411}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db525881c1d88644d903017ff9456a94, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ContadorMonedas
+  valor: 300

@@ -261,7 +261,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: db525881c1d88644d903017ff9456a94, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ContadorMonedas
-  valor: 50
+  valor: 300
 --- !u!4 &992509908114250562 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 400000, guid: 633bb19b63c14eb5be773da6367b187b, type: 3}
