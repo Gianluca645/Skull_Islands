@@ -16772,6 +16772,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Puerto
       objectReference: {fileID: 0}
+    - target: {fileID: 1701439314517605481, guid: 34e969805c4c7824b8fd9a5511a3b20b, type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
     - target: {fileID: 3290246766754805979, guid: 34e969805c4c7824b8fd9a5511a3b20b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 157.46901
@@ -70899,6 +70903,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8903058273634951509, guid: f1fc5bb90ac285e4486771552d63bcb8, type: 3}
   m_PrefabInstance: {fileID: 1043526372}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &1043666697 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4349560681783290714, guid: f16ebb7c9e2f66042bd97e5da586ff69, type: 3}
+  m_PrefabInstance: {fileID: 1055073602}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1044730576 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3313149858599433583, guid: 494f6d43e170e9145bc7865d243ee00b, type: 3}
@@ -70926,11 +70935,6 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 7852103032475761981, guid: 6c890c97a154a474082af84a379dffce, type: 3}
---- !u!4 &1043666697 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 4349560681783290714, guid: f16ebb7c9e2f66042bd97e5da586ff69, type: 3}
-  m_PrefabInstance: {fileID: 1055073602}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1045033392 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4203487331839533559, guid: e289bf5debb17f6459818c207d781953, type: 3}
