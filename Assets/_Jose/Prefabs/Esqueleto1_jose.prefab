@@ -771,8 +771,9 @@ MonoBehaviour:
   changeTime: 10
   moveDistance: 15
   detectionRange: 100
-  attackRange: 40
+  attackRange: 15
   fireRate: 2
+  damage: 20
   bala: {fileID: 1566630488973516105, guid: a513de97788fa3949947d29c3c7f7b3b, type: 3}
   RocketSpawnPoint: {fileID: 822960904783901191}
   sonidoDisparo: {fileID: 8300000, guid: 6917f5a0a8c431347b6363c0e0d3c350, type: 3}
@@ -792,6 +793,7 @@ MonoBehaviour:
   bloodParticles: {fileID: 8420793268282972463, guid: 6afd143bd804a6540b4144e634e7d98f, type: 3}
   doblon: {fileID: 992509908114147170, guid: d9ab85cb7b95e493b820217f93c03279, type: 3}
   slider: {fileID: 1551781709116441621}
+  grito: {fileID: 0}
 --- !u!136 &9151678421691400151
 CapsuleCollider:
   m_ObjectHideFlags: 0

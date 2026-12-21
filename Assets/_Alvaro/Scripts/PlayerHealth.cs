@@ -32,7 +32,34 @@ public class PlayerHealth : MonoBehaviour
 
         _upgrades = GetComponentInParent<PlayerUpgrades>();
 
-        currentHealth = maxHealth;
+        // VIDA MÁXIMA: aplicar la mejora antes de recuperar la vida guardada
+        if (_upgrades != null)
+        {
+            if (DatosPartida.instance != null && DatosPartida.instance.hayDatos)
+                _upgrades.RestoreMaxHealthLevel(DatosPartida.instance.nivelVidaMaxima);
+
+            maxHealth += _upgrades.ExtraHealth;
+        }
+
+        // VIDA: recuperar la vida del nivel anterior
+        if (DatosPartida.instance != null &&
+            DatosPartida.instance.hayDatos &&
+            DatosPartida.instance.vidaGuardada > 0f)
+        {
+            currentHealth = Mathf.Clamp(
+                DatosPartida.instance.vidaGuardada,
+                0f,
+                maxHealth
+            );
+
+            Debug.Log("Vida recuperada del nivel anterior: "
+                + currentHealth);
+        }
+        else
+        {
+            // VIDA: partida nueva o reinicio por muerte
+            currentHealth = maxHealth;
+        }
 
         if (slider != null)
             slider.maxValue = maxHealth;
@@ -92,6 +119,22 @@ public class PlayerHealth : MonoBehaviour
 
         Debug.Log("Vida actual: " + currentHealth);
 
+        return true;
+    }
+
+    // VIDA MÁXIMA: solo curamos al comprar, nunca al cargar la partida
+    public bool TryUpgradeMaxHealth()
+    {
+        if (currentHealth <= 0 || _upgrades == null || !_upgrades.TryUpgradeMaxHealth())
+            return false;
+
+        maxHealth += _upgrades.HealthIncrease;
+        currentHealth = Mathf.Min(currentHealth + _upgrades.HealthIncrease, maxHealth);
+
+        if (slider != null)
+            slider.maxValue = maxHealth;
+
+        updateLiveBar();
         return true;
     }
 }

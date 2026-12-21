@@ -59,6 +59,19 @@ public class ShopUI : MonoBehaviour
             text += "Nivel " + item.GetLevel(_upgrades) +
                     "/" + _upgrades.MaxLevel + "\n";
 
+            // VIDA MÁXIMA
+            if (item.Type == ShopItem.ItemType.MaxHealthUpgrade &&
+                _upgrades.MaxHealthLevel < _upgrades.MaxLevel)
+            {
+                if (!item.CanBuy(_wallet))
+                {
+                    _interactionText.text = text + "<color=red>No disponible</color>";
+                    return;
+                }
+
+                text += "+" + _upgrades.HealthIncrease + " de vida actual y máxima\n";
+            }
+
             if (!item.CanBuy(_wallet))
             {
                 _interactionText.text = text +
