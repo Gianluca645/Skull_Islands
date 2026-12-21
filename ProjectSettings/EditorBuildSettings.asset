@@ -6,7 +6,7 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/_Alvaro/Scene Beginning.unity
+    path: Assets/Scenes/Scene Beginning.unity
     guid: 667724ff7c1120c458103f1677d87bab
   - enabled: 1
     path: Assets/Scenes/Nivel1_Aldea.unity

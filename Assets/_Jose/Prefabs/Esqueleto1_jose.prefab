@@ -771,7 +771,7 @@ MonoBehaviour:
   changeTime: 10
   moveDistance: 15
   detectionRange: 100
-  attackRange: 40
+  attackRange: 15
   fireRate: 2
   damage: 20
   bala: {fileID: 1566630488973516105, guid: a513de97788fa3949947d29c3c7f7b3b, type: 3}
