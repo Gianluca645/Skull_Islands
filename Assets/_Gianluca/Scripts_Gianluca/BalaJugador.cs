@@ -22,6 +22,11 @@ public class BalaJugador : MonoBehaviour
 
     BotController botController;
 
+
+
+
+
+
     public void SetDamageMultiplier(float multiplier)
     {
         _damageMultiplier = multiplier;
@@ -36,12 +41,13 @@ public class BalaJugador : MonoBehaviour
     {
         _rigidbody.linearVelocity = transform.forward * _speed;
         botController = GetComponent<BotController>();
+
         Destroy(this.gameObject, _lifeTime); // se rompe sola a los 3 segundos
     }
 
     void OnTriggerEnter(Collider other)
     {
-        
+
         // Impacto contra un enemigo
         if (other.CompareTag("Enemy"))
         {

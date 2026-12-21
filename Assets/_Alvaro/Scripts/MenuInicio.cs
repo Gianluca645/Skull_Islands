@@ -7,28 +7,14 @@ public class MenuInicio : MonoBehaviour
 
     void Start()
     {
-        levelController = GetComponent<LevelController>();
+        levelController = FindAnyObjectByType<LevelController>();
     }
 
-    void Update()
+    public void OnEmpezarPartida(InputValue value)
     {
-        // Botón START del mando
-        if (Gamepad.current != null &&
-            Gamepad.current.startButton.wasPressedThisFrame)
+        if (value.isPressed)
         {
-            EmpezarPartida();
+            levelController.LoadNextLevel();
         }
-
-        // Tecla ENTER del teclado
-        else if (Keyboard.current != null &&
-                 Keyboard.current.enterKey.wasPressedThisFrame)
-        {
-            EmpezarPartida();
-        }
-    }
-
-    public void EmpezarPartida()
-    {
-        levelController.LoadNextLevel();
     }
 }

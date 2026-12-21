@@ -30,6 +30,9 @@ public class EnemyNavigator : MonoBehaviour
     [SerializeField] public Transform RocketSpawnPoint;
 
 
+    [SerializeField] AudioClip sonidoDisparo;
+    AudioSource audioSource;
+
 
 
 
@@ -42,6 +45,7 @@ public class EnemyNavigator : MonoBehaviour
 
         player = FindAnyObjectByType<FirstPersonController>();
         animator = GetComponentInChildren<Animator>();
+        audioSource = GetComponent<AudioSource>();
         timer = changeTime;
 
         agent.stoppingDistance = attackRange - 0.5f;
@@ -123,6 +127,7 @@ public class EnemyNavigator : MonoBehaviour
     void Disparar()
     {
         animator.SetTrigger("Shoot");
+        audioSource.PlayOneShot(sonidoDisparo);
 
         Vector3 objetivo = player.transform.position + Vector3.up;
 

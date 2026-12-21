@@ -27,6 +27,15 @@ public class EnemyHealth : MonoBehaviour
     public float MaxHealth => maxHealth;
     public bool IsDead => muerto;
 
+
+    [SerializeField] AudioClip grito;
+    AudioSource audioSource;
+
+
+
+
+
+
     void Awake()
     {
         maxHealth = health;
@@ -36,6 +45,7 @@ public class EnemyHealth : MonoBehaviour
     {
         animator = GetComponentInChildren<Animator>();
         barController = GetComponentInChildren<BarController>();
+        audioSource = GetComponent<AudioSource>();
 
         // Permitir enemigos sin barra de vida flotante
         if (barController != null)
@@ -111,6 +121,8 @@ public class EnemyHealth : MonoBehaviour
             {
                 animator.SetBool("IsWalking", false);
                 animator.SetBool("Die", true);
+
+                audioSource.PlayOneShot(grito);
             }
 
             // Destruir enemigo después de la animación
