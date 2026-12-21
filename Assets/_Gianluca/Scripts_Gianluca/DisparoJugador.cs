@@ -51,6 +51,12 @@ public class DisparoJugador : MonoBehaviour
     // Consultar si el jugador está recargando
     public bool EstaRecargando => _recargando > 0;
 
+
+    [SerializeField] AudioClip sonidoDisparo;
+    AudioSource audioSource;
+
+
+
     void Start()
     {
         _upgrades = GetComponentInParent<PlayerUpgrades>();
@@ -58,6 +64,10 @@ public class DisparoJugador : MonoBehaviour
         _balas = CapacidadCargador;
 
         _controller = GetComponent<CharacterController>();
+
+        audioSource = GetComponent<AudioSource>();
+
+
     }
 
     void Update()
@@ -138,7 +148,12 @@ public class DisparoJugador : MonoBehaviour
         _espera = IntervaloDisparo;
 
         if (_animatorArma)
+        {
             _animatorArma.Play("Disparo", 0, 0f);
+            audioSource.PlayOneShot(sonidoDisparo);
+        }
+
+
     }
 
     private void Recargar()

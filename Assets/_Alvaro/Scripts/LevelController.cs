@@ -36,7 +36,8 @@ public class LevelController : MonoBehaviour
     {
         int currentScene = SceneManager.GetActiveScene().buildIndex;
         SceneManager.LoadScene(currentScene);
-       
+
+
         //Guarda en currentScene la escena actual en la que estamos
         //Luego la carga
 
@@ -46,7 +47,6 @@ public class LevelController : MonoBehaviour
     public void LoadNextLevel()
     {
         int currentScene = SceneManager.GetActiveScene().buildIndex;
-       
         SceneManager.LoadScene((currentScene + 1) % SceneManager.sceneCountInBuildSettings);
 
     }
