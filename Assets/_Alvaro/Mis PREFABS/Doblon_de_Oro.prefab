@@ -191,10 +191,10 @@ PrefabInstance:
       addedObject: {fileID: 3835645258047548996}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c4ead446d0c1ade43b87f4218700e175, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1605488368710980141}
+      addedObject: {fileID: 530057652743373748}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c4ead446d0c1ade43b87f4218700e175, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 530057652743373748}
+      addedObject: {fileID: 8838781958043654260}
   m_SourcePrefab: {fileID: 100100000, guid: c4ead446d0c1ade43b87f4218700e175, type: 3}
 --- !u!1 &4718143953200179798 stripped
 GameObject:
@@ -216,18 +216,6 @@ MonoBehaviour:
   amplitude: 0.2
   frecuency: 2
   speed: 40
---- !u!114 &1605488368710980141
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4718143953200179798}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 13e8f034632af90439d9b0308d3e1a25, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GoldPicker
 --- !u!135 &530057652743373748
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -249,6 +237,19 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.0015328669
   m_Center: {x: -0.0000063131447, y: 0, z: -0.0000130733215}
+--- !u!114 &8838781958043654260
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4718143953200179798}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db525881c1d88644d903017ff9456a94, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ContadorMonedas
+  valor: 50
 --- !u!4 &5346307403322700012 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: c4ead446d0c1ade43b87f4218700e175, type: 3}
