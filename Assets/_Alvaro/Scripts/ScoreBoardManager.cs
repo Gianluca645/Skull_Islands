@@ -24,7 +24,7 @@ public class ScoreBoardManager : MonoBehaviour
     {
         GameSceneManager.instance.point += amount;
         scoreboard.text = GameSceneManager.instance.point.ToString();
-        //Debug.Log(GameSceneManager.instance.point + " " + scoreboard.text);
+        Debug.Log(GameSceneManager.instance.point + " " + scoreboard.text);
     }
 
     //Añado esta función que devuelve la puntuación para el final
