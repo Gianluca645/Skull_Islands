@@ -201,31 +201,19 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 100000, guid: 2a24a02df2844b6b9c4b1d7dc5978822, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 366972730586708151}
-    - targetCorrespondingSourceObject: {fileID: 100000, guid: 2a24a02df2844b6b9c4b1d7dc5978822, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 8660253868079363172}
     - targetCorrespondingSourceObject: {fileID: 100000, guid: 2a24a02df2844b6b9c4b1d7dc5978822, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7607100901846297296}
+    - targetCorrespondingSourceObject: {fileID: 100000, guid: 2a24a02df2844b6b9c4b1d7dc5978822, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7677154303856725433}
   m_SourcePrefab: {fileID: 100100000, guid: 2a24a02df2844b6b9c4b1d7dc5978822, type: 3}
 --- !u!1 &4528139633840660352 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 100000, guid: 2a24a02df2844b6b9c4b1d7dc5978822, type: 3}
   m_PrefabInstance: {fileID: 4528139633840691488}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &366972730586708151
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4528139633840660352}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 13e8f034632af90439d9b0308d3e1a25, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GoldPicker
 --- !u!114 &8660253868079363172
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -256,12 +244,24 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
   m_Size: {x: 0.008143691, y: 0.008429217, z: 0.0048338245}
   m_Center: {x: -0.000018288196, y: 0.000101489124, z: 0.0026169121}
+--- !u!114 &7677154303856725433
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4528139633840660352}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cf6f30d27c7e5041a9447e5d522dab6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TesoroPicker
 --- !u!4 &4528139633841079200 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 400000, guid: 2a24a02df2844b6b9c4b1d7dc5978822, type: 3}
