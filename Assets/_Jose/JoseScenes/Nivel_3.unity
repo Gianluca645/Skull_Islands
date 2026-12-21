@@ -14340,7 +14340,7 @@ Transform:
   m_GameObject: {fileID: 203019000}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -51.83, y: 0.46, z: -39.42}
+  m_LocalPosition: {x: -47.64, y: 0.46, z: -17.57}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -47768,8 +47768,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 30.755959, y: 18.12699, z: 24.573547}
-  m_Center: {x: -0.60689926, y: 8.00711, z: -0.1788559}
+  m_Size: {x: 30.755959, y: 18.12699, z: 25.101807}
+  m_Center: {x: -0.60689926, y: 8.00711, z: 0.08527374}
 --- !u!114 &649596555
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -47783,6 +47783,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZonaCombate
   jugadorDentro: 0
+  textoEntrar: HAS ENTRADO EN ZONA DE BOSS
+  textoSalir: "EST\xC1S FUERA DE LA ZONA DE BOSS"
+  duracionAviso: 2.5
 --- !u!1 &649618597 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3794862045058975776, guid: ca9d51da4f622488097ed9a05b6d5f32, type: 3}
@@ -51376,6 +51379,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZonaCombate
   jugadorDentro: 0
+  textoEntrar: HAS ENTRADO EN LA HORDA
+  textoSalir: "EST\xC1S FUERA DE LA ZONA HORDA"
+  duracionAviso: 2.5
 --- !u!65 &700058981
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -52823,15 +52829,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1507636620937791777, guid: 7097ba7ba649e1f41bba232312bdcbd8, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 109.71706
+      value: 97.5
       objectReference: {fileID: 0}
     - target: {fileID: 1507636620937791777, guid: 7097ba7ba649e1f41bba232312bdcbd8, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.81315
+      value: 0.6
       objectReference: {fileID: 0}
     - target: {fileID: 1507636620937791777, guid: 7097ba7ba649e1f41bba232312bdcbd8, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 135.76532
+      value: 66.7
       objectReference: {fileID: 0}
     - target: {fileID: 1507636620937791777, guid: 7097ba7ba649e1f41bba232312bdcbd8, type: 3}
       propertyPath: m_LocalRotation.w
@@ -79205,7 +79211,7 @@ Transform:
   m_GameObject: {fileID: 1092919239}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 50.72, y: 0.46, z: -46.04}
+  m_LocalPosition: {x: 50.27, y: 0.46, z: -44.25}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -84455,6 +84461,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZonaCombate
   jugadorDentro: 0
+  textoEntrar: HAS ENTRADO EN LA HORDA
+  textoSalir: "EST\xC1S FUERA DE LA ZONA HORDA"
+  duracionAviso: 2.5
 --- !u!65 &1157453857
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -104426,7 +104435,7 @@ Transform:
   m_GameObject: {fileID: 1425896372}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 49.19, y: 0.46, z: -16.57}
+  m_LocalPosition: {x: 48.69, y: 0.46, z: -18.98}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -150173,7 +150182,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1507636620937791777, guid: 7097ba7ba649e1f41bba232312bdcbd8, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.8
+      value: -0.2
       objectReference: {fileID: 0}
     - target: {fileID: 1507636620937791777, guid: 7097ba7ba649e1f41bba232312bdcbd8, type: 3}
       propertyPath: m_LocalPosition.z

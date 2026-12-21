@@ -4,36 +4,39 @@ using UnityEngine;
 // se mueve con un CharacterController y no genera OnCollisionEnter.
 public class BarcoSalida : MonoBehaviour
 {
-    public bool tieneTesoro;                          // pone a true TesoroPicker
-    [SerializeField] GameObject mensajeFaltaTesoro;   // panel "Te falta el tesoro"
+    public bool tieneTesoro; // pone a true TesoroPicker
 
-    void Start()
-    {
-        if (mensajeFaltaTesoro) mensajeFaltaTesoro.SetActive(false);
-    }
+    [SerializeField]
+    string textoFalta = "¡TE FALTA EL TESORO, NO PUEDES HUIR AÚN!"; // aviso rojo (AvisoPantalla)
+
+    [SerializeField]
+    float duracionAviso = 3f;
+
+    void Start() { }
 
     private void OnTriggerEnter(Collider other)
     {
-        if (!other.CompareTag("Player")) return;
+        if (!other.CompareTag("Player"))
+            return;
 
         if (tieneTesoro)
         {
             // Guardo las mejoras y monedas para el siguiente nivel
             ProgresoJugador progreso = other.GetComponentInParent<ProgresoJugador>();
-            if (progreso) progreso.GuardarAlSalir();
+            if (progreso)
+                progreso.GuardarAlSalir();
 
             LevelController levelController = FindAnyObjectByType<LevelController>();
-            if (levelController) levelController.LoadNextLevel();   // Carga el siguiente nivel
+            if (levelController)
+                levelController.LoadNextLevel(); // Carga el siguiente nivel
         }
         else
         {
             Debug.Log("TE FALTA EL TESORO");
-            if (mensajeFaltaTesoro) mensajeFaltaTesoro.SetActive(true);
-        }
-    }
 
-    private void OnTriggerExit(Collider other)
-    {
-        if (other.CompareTag("Player") && mensajeFaltaTesoro) mensajeFaltaTesoro.SetActive(false);
+            AvisoPantalla aviso = FindAnyObjectByType<AvisoPantalla>();
+            if (aviso)
+                aviso.Mostrar(textoFalta, duracionAviso);
+        }
     }
 }
