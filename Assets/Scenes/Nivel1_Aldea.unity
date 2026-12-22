@@ -34076,7 +34076,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6912018244082854742, guid: 90b09b3bedd06614988a21b12f0f7bbc, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1180810185}
   m_SourcePrefab: {fileID: 100100000, guid: 90b09b3bedd06614988a21b12f0f7bbc, type: 3}
 --- !u!114 &535058401 stripped
 MonoBehaviour:
@@ -34089,6 +34092,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
+--- !u!1 &535058402 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6912018244082854742, guid: 90b09b3bedd06614988a21b12f0f7bbc, type: 3}
+  m_PrefabInstance: {fileID: 535058400}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &535138586 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1507636620937791836, guid: 7097ba7ba649e1f41bba232312bdcbd8, type: 3}
@@ -80933,7 +80941,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5570544981425162869, guid: 90b09b3bedd06614988a21b12f0f7bbc, type: 3}
   m_PrefabInstance: {fileID: 535058400}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 535058402}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8408999ca1d5c45c28ca63e1b35e78d7, type: 3}
@@ -80944,12 +80952,24 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8525143305824804614, guid: 90b09b3bedd06614988a21b12f0f7bbc, type: 3}
   m_PrefabInstance: {fileID: 535058400}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 535058402}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 6121f52fb070d4683b94def0da2bbfb2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShopInteractor
+--- !u!114 &1180810185
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 535058402}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 42860fde959580042bac233921274fca, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SalirJuego
 --- !u!1001 &1180868296
 PrefabInstance:
   m_ObjectHideFlags: 0
